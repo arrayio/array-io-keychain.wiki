@@ -20,3 +20,8 @@ Sign command
     "keyname": "test1"
   }
 }
+
+List command
+{
+  "command": "CMD_LIST"
+}
