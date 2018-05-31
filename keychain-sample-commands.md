@@ -1,5 +1,4 @@
 Create command
-
 {
   "command": "CMD_CREATE",
   "params":
@@ -13,7 +12,6 @@ Create command
 ==========
 
 Sign command
-
 {
     "command": "CMD_SIGN",
   "params":
@@ -26,7 +24,6 @@ Sign command
 ==========
 
 List command
-
 {
   "command": "CMD_LIST"
 }
