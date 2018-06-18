@@ -20,7 +20,7 @@ The keychain is running fork() inside itself, and changes credentials in the  ch
 
 The child process is then replaced by GUI app:
 
-exec("./GUI");
+`exec("./GUI");`
 
 And now GUI runs with the same credentials:
 
