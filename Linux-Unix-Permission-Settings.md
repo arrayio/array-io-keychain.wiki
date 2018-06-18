@@ -30,3 +30,6 @@ And now GUI runs with the same credentials:
 * uid=user
 * saveduid=user
 
+## Motivation
+
+Privilege separation isolates encryption keys from the user and GUI process. It will reduce the attack surface in case a user is compromised or there is an exploitable bug that allows gaining user privileges.
