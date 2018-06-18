@@ -1,5 +1,3 @@
-# Keychain Linux/Unix recommended security settings
-
 First we install the keychain app with the following permissions:
 
 ```shell
