@@ -1,17 +1,31 @@
-Run keychain. Its credentials:
+#Keychain Linux/Unix recommended security settings
+
+First we install the keychain app with the following permissions:
+
+```shell
+chown keychain /usr/bin/keychain
+chmod 4755 /usr/bin/keychain
+```
+
+Now we have a suid bit on, and upon execution of keychain app it will run with the following credentials:
+
 * euid=keychain
 * uid=user
 * saveduid=keychain
 
-Then run fork(), and by calling setresuid() change credentials in the  child process:  
+
+The keychain is running fork() inside itself, and changes credentials in the  child process by calling setresuid():
+
 * euid=user
 * uid=user
 * saveduid=user
 
-Then run GUI:
+The child process is then replaced by GUI app:
+
 exec("./GUI");
 
-GUI credentials:
+And now GUI runs with the same credentials:
+
 * euid=user
 * uid=user
 * saveduid=user
