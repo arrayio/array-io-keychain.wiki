@@ -12,8 +12,6 @@ Create command
 }
 ***
 
---
-
 Sign command
 
 {
@@ -25,14 +23,14 @@ Sign command
     "keyname": "test1"
   }
 }
---
+***
 
 List command
 
 {
   "command": "CMD_LIST"
 }
---
+***
 
 Remove command
 
@@ -43,10 +41,9 @@ Remove command
     "keyname": "test1"
   }
 }
+***
 
---
-
-Remove command
+Public_key command
 
 { 
   "command": "CMD_PUBLIC_KEY",
