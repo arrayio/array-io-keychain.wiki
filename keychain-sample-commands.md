@@ -1,15 +1,15 @@
 Create command
 
-{
-  "command": "CMD_CREATE",
-  "params":
-    {
-	"keyname": "test1",
-	"encrypted": true,
-	"algo": "CIPHER_AES256",
-	"curve": "CURVE_SECP256K1"
-  }
-}
+`{`
+  `"command": "CMD_CREATE",`
+  `"params":`
+    `{`
+	`"keyname": "test1",`
+	`"encrypted": true,`
+	`"algo": "CIPHER_AES256",`
+	`"curve": "CURVE_SECP256K1"`
+  `}`
+`}`
 --
 
 Sign command
