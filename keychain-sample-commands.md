@@ -15,7 +15,7 @@ Create command
 Sign command
 
 {
-    "command": "CMD_SIGN",
+  "command": "CMD_SIGN",
   "params":
   {
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
@@ -31,3 +31,25 @@ List command
   "command": "CMD_LIST"
 }
 --
+
+Remove command
+
+{ 
+  "command": "CMD_REMOVE",
+  "params": 
+  {
+    "keyname": "test1"
+  }
+}
+
+--
+
+Remove command
+
+{ 
+  "command": "CMD_PUBLIC_KEY",
+  "params": 
+  {
+    "keyname": "test1"
+  }
+}
