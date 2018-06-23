@@ -1,7 +1,7 @@
 Create command
 
 {
-  "command": "CMD_CREATE",
+  "command": "create",
   "params":
    {
       "keyname": "test1",
@@ -15,7 +15,7 @@ Create command
 Sign command
 
 {
-  "command": "CMD_SIGN",
+  "command": "sign",
   "params":
   {
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
@@ -28,14 +28,14 @@ Sign command
 List command
 
 {
-  "command": "CMD_LIST"
+  "command": "list"
 }
 ***
 
 Remove command
 
 { 
-  "command": "CMD_REMOVE",
+  "command": "remove",
   "params": 
   {
     "keyname": "test1"
@@ -46,7 +46,7 @@ Remove command
 Public_key command
 
 { 
-  "command": "CMD_PUBLIC_KEY",
+  "command": "public_key",
   "params": 
   {
     "keyname": "test1"
