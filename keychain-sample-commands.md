@@ -6,7 +6,7 @@ Create command
    {
       "keyname": "test1",
       "encrypted": true,
-      "algo": "CIPHER_AES256",
+      "cipher": "aes256",
       "curve": "CURVE_SECP256K1"
   }
 }
