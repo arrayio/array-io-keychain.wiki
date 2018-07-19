@@ -7,7 +7,7 @@ Create command
       "keyname": "test1",
       "encrypted": true,
       "cipher": "aes256",
-      "curve": "CURVE_SECP256K1"
+      "curve": "secp256k1"
   }
 }
 ***
