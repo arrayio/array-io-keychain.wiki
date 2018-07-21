@@ -1,40 +1,43 @@
-Create command
-
+### Create command
+```json
 {
   "command": "create",
   "params":
    {
       "keyname": "test1",
-      "encrypted": true,
+      "encrypted": true, /* duplicate: since cipher is stated below, it presumes encryption with cipher */
       "cipher": "aes256",
       "curve": "secp256k1"
   }
 }
+```
 
 ### Sign command
 
 ```json
 {
   "command": "sign",
+  "kind": "bitshares",
+  "keyname": "test1",
   "params":
   {
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
-    "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
-    "keyname": "test1",
-    "kind": "bitshares"
+    "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000"
   }
 }
 ```
 
-List command
-
+### List command
+```json
 {
   "command": "list"
 }
-***
+```
 
-Remove command
+### Remove command
 
+```json
+// lets not implement for now
 { 
   "command": "remove",
   "params": 
@@ -42,14 +45,17 @@ Remove command
     "keyname": "test1"
   }
 }
-***
+```
 
-Public_key command
+### Public_key command
 
+```json
 { 
   "command": "public_key",
+  "kind": "bitshares", // optional
   "params": 
   {
     "keyname": "test1"
   }
 }
+```
