@@ -5,7 +5,8 @@
   "params":
    {
       "keyname": "test1",
-      "encrypted": true, /* duplicate: since cipher is stated below, it presumes encryption with cipher */
+//    "encrypted" is a duplicate: since cipher is stated below, it presumes encryption with cipher
+      "encrypted": true, 
       "cipher": "aes256",
       "curve": "secp256k1"
   }
