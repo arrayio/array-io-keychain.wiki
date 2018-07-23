@@ -1,17 +1,20 @@
 ### Create command
 ```json
-// "encrypted" is a duplicate: since cipher is stated below, it presumes encryption with cipher
+// I have removed "cipher' parameter as a user does not need to state it explicitly as the parameter, keychain will decide it for the user, so that if someone writes an instruction how to use this parameter when creating key, another user would read the instruction when it gets outdated and choose an outdated cipher for securing her keys.
 {
   "command": "create",
   "params":
    {
       "keyname": "test1",
-      "encrypted": true, 
-      "cipher": "aes256",
+      "encrypted": true,
       "curve": "secp256k1"
   }
 }
+
 ```
+
+Params `curve` and `cipher` are saved in the key file during creation. So later when the key file is used compatibility of `curve` with `kind` is compared during `sign`, `public_key` commands, etc.
+
 
 ### Sign command
 
