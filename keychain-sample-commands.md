@@ -26,7 +26,7 @@ Params `curve` and `cipher` are saved in the key file during creation. So later 
   {
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
-    "kind": "bitshares",
+    "blockchain_type": "bitshares",
     "keyname": "test1",
   }
 }
