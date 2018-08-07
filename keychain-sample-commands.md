@@ -7,7 +7,8 @@
    {
       "keyname": "test1",
       "encrypted": true,
-      "curve": "secp256k1"
+      "curve": "secp256k1",
+      "cipher": "aes256"
   }
 }
 
