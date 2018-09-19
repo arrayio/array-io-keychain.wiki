@@ -5,3 +5,6 @@ Building a Transaction By Hand
 https://klmoney.wordpress.com/bitcoin-dissecting-transactions-part-2-building-a-transaction-by-hand/
 
 https://habr.com/post/335906/
+
+Cryptography
+https://www.adjoint.io/docs/cryptography.html
