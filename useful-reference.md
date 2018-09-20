@@ -8,3 +8,6 @@ https://habr.com/post/335906/
 
 Cryptography
 https://www.adjoint.io/docs/cryptography.html
+
+Default nonce function
+https://www.reddit.com/r/Bitcoin/comments/1mwzo2/what_is_rfc6979/
