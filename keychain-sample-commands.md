@@ -15,7 +15,7 @@
 ```
 
 Params `curve` and `cipher` are saved in the key file during creation. So later when the key file is used compatibility of `curve` with `kind` is compared during `sign`, `public_key` commands, etc.
-List values of blockchain_type: bitshares, array, ethereum, bitcoin
+List values of blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
 
 
 ### Sign command
