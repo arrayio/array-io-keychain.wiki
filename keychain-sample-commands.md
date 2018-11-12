@@ -22,7 +22,7 @@ List values of blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
 
 ```json
 {
-  "command": "sign",
+  "command": "sign_hex",
   "params":
   {
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
