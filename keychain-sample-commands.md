@@ -18,8 +18,7 @@ Params `curve` and `cipher` are saved in the key file during creation. So later 
 List values of blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
 
 
-### Sign command
-
+### Sign transaction from hex form command
 ```json
 {
   "command": "sign_hex",
@@ -28,6 +27,20 @@ List values of blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
     "blockchain_type": "array",
+    "keyname": "test1"
+  }
+}
+```
+
+### Sign some hash (possible hash of transaction) command
+
+```json
+{
+  "command": "sign_hash",
+  "params":
+  {
+    "sign_type": "canonical",//defaul non-canonical
+    "hash": "fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "keyname": "test1"
   }
 }
