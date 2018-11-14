@@ -39,12 +39,20 @@ List values of blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
   "command": "sign_hash",
   "params":
   {
-    "sign_type": "canonical",//defaul non-canonical
+    "sign_type": "VRS_canonical",//default RSV_noncanonical
     "hash": "fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "keyname": "test1"
   }
 }
 ```
+Parameter sign_type determines signature struct and whether the signature is canonical.
+List of values sign_type:
+ `VRS_canonical` ,
+ `RSV_noncanonical` - default value.
+
+Prefix `RSV`/`VRS` means signature struct:
+`[R, S, v]` or `[v, R, S]`
+
 
 ### List command
 ```json
