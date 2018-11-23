@@ -27,7 +27,7 @@ List values of blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
     "blockchain_type": "array",
-    "keyname": "test1"
+    "keyname": "test1@be5f6e75878b84ba"
   }
 }
 ```
@@ -41,7 +41,7 @@ List values of blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
   {
     "sign_type": "VRS_canonical",//default RSV_noncanonical
     "hash": "fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
-    "keyname": "test1"
+    "keyname": "test1@be5f6e75878b84ba"
   }
 }
 ```
@@ -69,7 +69,7 @@ Prefix `RSV`/`VRS` means signature struct:
   "command": "remove",
   "params": 
   {
-    "keyname": "test1"
+    "keyname": "test1@be5f6e75878b84ba"
   }
 }
 ```
@@ -82,7 +82,47 @@ Prefix `RSV`/`VRS` means signature struct:
   "kind": "bitshares", // optional
   "params": 
   {
-    "keyname": "test1"
+    "keyname": "test1@be5f6e75878b84ba"
   }
 }
 ```
+
+### Set_unlock_time command
+
+```
+{
+  "command": "set_unlock_time", 
+  "params": 
+  {
+    "seconds": 100
+  }
+}
+```
+This command set unlock time for unlocked keys. 
+After passphrase entry the decrypted private key stored in memory  during this time.
+Default unlock time = 0.
+
+### unlock command
+
+```
+{  
+  "command": "unlock", 
+  "params": 
+  { 
+    "keyname": "test1@e08a1dee52cc68ee"
+  }
+}
+```
+Unlock private key. This allow sing transaction without password entry.
+For this, you must first perform command set_unlock_time command to set nonzero unlock time.
+Also, implicit unlock will be performed after commands sign_hex and sign_hash.
+
+### lock command
+
+```
+{  
+  "command": "lock"
+}
+```
+Locking all unlocked keys.
+
