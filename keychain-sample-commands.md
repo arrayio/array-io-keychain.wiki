@@ -102,7 +102,7 @@ This command set unlock time for unlocked keys.
 After passphrase entry the decrypted private key stored in memory  during this time.
 Default unlock time = 0.
 
-### unlock command
+### Unlock command
 
 ```
 {  
@@ -113,11 +113,11 @@ Default unlock time = 0.
   }
 }
 ```
-Unlock private key. This allow sing transaction without password entry.
+Unlock private key. This allow sing transaction without passphrase entry.
 For this, you must first perform command set_unlock_time command to set nonzero unlock time.
 Also, implicit unlock will be performed after commands sign_hex and sign_hash.
 
-### lock command
+### Lock command
 
 ```
 {  
