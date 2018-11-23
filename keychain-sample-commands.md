@@ -107,7 +107,6 @@ Prefix `RSV`/`VRS` means signature struct:
 ```json
 { 
   "command": "public_key",
-  "kind": "bitshares", // optional
   "params": 
   {
     "keyname": "test1@be5f6e75878b84ba"
