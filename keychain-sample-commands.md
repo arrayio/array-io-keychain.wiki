@@ -53,6 +53,23 @@ List of values sign_type:
 Prefix `RSV`/`VRS` means signature struct:
 `[R, S, v]` or `[v, R, S]`
 
+### Lock command
+```json
+{
+  "command": "lock"
+}
+```
+
+### Unlist command
+```json
+{
+  "command": "unlock"
+  "params":
+  {
+    "keyname": "test1@be5f6e75878b84ba"
+  }
+}
+```
 
 ### List command
 ```json
