@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 
 **KeyChain** is a standalone app for signing transactions and generating key pairs. It stores private keys in an isolated environment with three-layer security protection making it extremely difficult for loggers, debuggers or spyware to intercept them.
 KeyChain supports transactions from/to various blockchains, including Ethereum and Ethereum classic, Litecoin, Bitcoin, and Bitshares. 
@@ -15,9 +15,9 @@ For Linux installation, follow the steps:
 
 Protocol
 --------------------------------------------------------------------------------------------------------------------------------
-####Generate a key pair
+#### Generate a key pair
  
-######JSON request
+###### JSON request
 ```javascript
 {
   "command": "create",
@@ -30,9 +30,9 @@ Protocol
   }
 }
 ```
-######Command
+###### Command
 create
-######Query parameters
+###### Query parameters
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
 encrypted|```string```|Requests encryption of the key|```true```
@@ -40,7 +40,7 @@ curve|```string```|Keychain uses elliptic curve algorithm|```secp256k1```
 keyname|```string```|Create a name for your key. This will be a mnemonic label of the key - not the actual key|```my_key```
 cipher|```string```|Specifies encryption type (we use ```aes```) and the size of the key in bits|```aes256``` 
 
-######Response example
+###### Response example
 
 ```javascript
 {"id":0,"result":"my_key@f9a1554e3f5e30c8"}
