@@ -60,7 +60,7 @@ Prefix `RSV`/`VRS` means signature struct:
 }
 ```
 
-### Unlist command
+### Unlost command
 ```json
 {
   "command": "unlock"
@@ -70,6 +70,18 @@ Prefix `RSV`/`VRS` means signature struct:
   }
 }
 ```
+
+### Set unlock time command
+```json
+{
+  "command": "set_unlock_time"
+  "params":
+  {
+    "seconds": "300"
+  }
+}
+```
+
 
 ### List command
 ```json
