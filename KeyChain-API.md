@@ -46,9 +46,9 @@ cipher|```string```|Specifies encryption type (we use ```aes```) and the size of
 {"id":0,"result":"my_key@f9a1554e3f5e30c8"}
 ```
 
-####Sign transaction in hex format
+#### Sign transaction in hex format
 **NB:** You can sign transactions in hex or hash format.
-######JSON Request
+###### JSON Request
 ```javascript
 {
   "command": "sign_hex",
@@ -61,9 +61,9 @@ cipher|```string```|Specifies encryption type (we use ```aes```) and the size of
   }
 }
 ```
-######Command
+###### Command
 sign_hex
-######Query parameters
+###### Query parameters
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
 chainid|```string```|Optional parameter for Array and Bitshares-like blockchains. Chainid is the hash of a genesis file used to identify the chain.|```de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1```
@@ -71,11 +71,11 @@ transaction|```string```|Hex representation of the transaction|```871689d060721b
 blockchain_type|```string```|Inserts the name of blockchain you’re using. Possible options: Array, Bitcoin, Ethereum, Bitshares.|```array```
 keyname|```string```|Inserts the mnemonic label of your key|```my_key``` 
 
-######Response example
+###### Response example
 ```javascript
 {"id":0,"result":"6cc47faa3778d15efeb470cd4154fdceb80633beaed15f0816d93951ffd7629a5fae3fe83c030f5f8a0cea82c1907f85418b93e820ea3b043c116053afae20a300"}
 ```
-######Error example
+###### Error example
 ```javascript
 {"id":0,"error":"Error: keyfile could not found by keyname"}
 ```
@@ -84,8 +84,8 @@ keyname|```string```|Inserts the mnemonic label of your key|```my_key```
 {"id":0,"error":"Parse Error"}
 ```
 
-####Sign transaction in hash format
-######JSON Request
+#### Sign transaction in hash format
+###### JSON Request
 ```javascript
 {
   "command": "sign_hash",
@@ -97,38 +97,38 @@ keyname|```string```|Inserts the mnemonic label of your key|```my_key```
   }
 }
 ```
-######Command
+###### Command
 sign_hash
-######Query parameters
+###### Query parameters
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
 sign-type |```string```|Customizes the way secp256 library is used by choosing one of its arguments through sign-type parameter. It has two possible value options: RSV_noncanonical and VRS_canonical. Default value is RSV_noncanonical. Prefix RSV/VRS means signature struct: [R, S, v] or [v, R, S].|```VRS_canonical```
 hash |```string```|Hash calculated from the transaction. It can be the result of the first calculation or the second - depending on the type of the blockchain. For example, Bitcoin uses two calculations: to sign a bitcoin transaction you need to transmit the final (second) hash. Ethereum and Array make only one calculation to get the hash.|```fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1```keyname|```string```|Inserts the mnemonic label of your key|```my_key``` 
-######Response example
+###### Response example
 ```javascript
 {"id":0,"result":"62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01"}
 ```
 ```javascript
 {"id":0,"error":"Error: keyfile could not found by keyname"}
 ```
-####List all transactions in JSON format
-######JSON Request
+#### List all transactions in JSON format
+###### JSON Request
 ```javascript
 {
   "command": "list"
 }
 ```
-######Command
+###### Command
 list
-######Query parameters
+###### Query parameters
 -
 
-######Response example
+###### Response example
 ```javascript
 {"id":0,"result":["my_key@47f926e22f376478","my_key@e67871253c263de0","my_key@e755d5b98b6ed747","my_key@f9a1554e3f5e30c8"]}
 ```
-####Delete a key 
-######JSON Request
+#### Delete a key 
+###### JSON Request
 ```javascript
 { 
   "command": "remove",
@@ -138,18 +138,18 @@ list
   }
 }
 ```
-######Command
+###### Command
 remove
-######Query parameters
+###### Query parameters
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
 keyname|```string```|Inserts the name of the key you want to delete|```my_key``` 
-######Response example
+###### Response example
 ```javascript
 {"id":0,"result":true}
 ```
-####Calculate public key from private key
-######JSON Request
+#### Calculate public key from private key
+###### JSON Request
 ```javascript
 { 
   "command": "public_key",
@@ -160,38 +160,38 @@ keyname|```string```|Inserts the name of the key you want to delete|```my_key```
   }
 }
 ```
-######Command
+###### Command
 public_key
-######Query parameters
+###### Query parameters
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
 keyname|```string```|Inserts the name of the key from which you want to calculate|```my_key```
 
-######Response example
+###### Response example
 ```javascript
 {"id":0,"result":"a7aea4bd112706655cb7014282d2a54658924e69c68f5a54f2cd5f35c6fcba9b610d6ae8549f960ae96e23ffc017f305c1d8664978c8ba8a1cc656fd9d068ef5"}
 ```
-####Lock all unlocked keys 
+#### Lock all unlocked keys 
 This command protects you from any hostile intervention into the KeyChain while you have left your computer without supervision.
 
-######JSON Request
+###### JSON Request
 ```javascript
 {
   "command": "lock"
 }
 ```
-######Command
+###### Command
 lock
-######Query parameters
+###### Query parameters
 -
-######Response example
+###### Response example
 ```javascript
 {"id":0,"result":true}
 ```
-####Unlock private key
+#### Unlock private key
 Unlock your key when you are ready to use it. It will stay active for a certain time which you can specify under ‘set_unlock_time’ command (see below). The active mode set by ‘set_unlock_time’ command allows to make transactions without entering a passphrase.
 **NB:** ‘Sign_hex’ and ‘sign_hash’ commands assume implicit unlocking of your keys. 
-######JSON Request
+###### JSON Request
 ```javascript
 {
   "command": "unlock"
@@ -201,23 +201,23 @@ Unlock your key when you are ready to use it. It will stay active for a certain 
   }
 }
 ```
-######Command
+###### Command
 
 unlock 
 
-######Query parameters
+###### Query parameters
 
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
 keyname|```string```|Inserts the name of the key from which you want to calculate|```my_key```
 
-######Response example
+###### Response example
 
 ```javascript
 {"id":0,"result":true}
 ```
 
-####Set active timeout 
+#### Set active timeout 
 
 The keys are locked by default. However, you can unlock them for a particular time. This time can be specified under ‘set_unlock_command’.
 ```javascript
@@ -230,24 +230,24 @@ The keys are locked by default. However, you can unlock them for a particular ti
 }
 ```
 
-######Command
+###### Command
 
 set_unlock_time
 
-######Query parameters
+###### Query parameters
 
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
 seconds|```integer```|Specifies the time of active key mode in seconds|```300```
 
-######Response example
+###### Response example
 ```javascript
 {"id":0,"result":true}
 ```
 
-##Integration guides
+## Integration guides
 
-####Pipe integration guide
+#### Pipe integration guide
 
 Open stream input to start sending JSON requests through STDIN - STDOUT pipes.
  
@@ -256,8 +256,8 @@ Here you will find an example of KeyChain integration using Node.js
 
 For descriptions of all the commands and parameters, see Protocol.
 
-####WebSocket integration guide
-#####JavaScript integration
+#### WebSocket integration guide
+##### JavaScript integration
 Install KeyChain → 
 
 To start integrating KeyChain through WebSocket, you will need to install KeyChain from our source [INSERT LINK]. For more detailed instructions , go to Installation guides. 
@@ -305,19 +305,19 @@ Below is an example of how to write a simple HTML page in JavaScript.
 Open this page through localhost:
 http://localhost:8080/count.html
 
-#####Python integration 
+##### Python integration 
 
-######Requirements
+###### Requirements
 
 Python ≥ 3.6
 
 **NB:** This documentation is written for Python ≥ 3.6.
 
-######1. Install websocket with: 
+###### 1. Install websocket with: 
 
 Pip install websockets
 
-######Response example 
+###### Response example 
 
 `Successfully installed websockets-7.0`
 
@@ -325,10 +325,10 @@ Pip install websockets
 
 
 
-####Installation guides
+#### Installation guides
 
 *Download KeyChain and run the graphic installer for Windows or MacOs. For Linux, run the commands that you find in the Linux installation guide after downloading the KeyChain package.*
-######Linux
+###### Linux
 
 1. There is an official KeyChain repository that is protected with the key. To download and install KeyChain, first you need to get the key
 ```
@@ -341,13 +341,13 @@ $ sudo apt-get update
 $ sudo apt-get install keychain
 ``` 
 
-######MacOs
+###### MacOs
 
 Follow the steps of the graphic installer. All you will need to do is choose a folder and wait until the KeyChain is successfully installed.
 
 [add images to Github and link here]
 
-######Windows
+###### Windows
 Run the installer and follow the steps. 
 [The work is in progress]
 [need screenshots of the installer]
