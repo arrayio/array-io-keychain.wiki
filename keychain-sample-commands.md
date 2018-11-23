@@ -64,7 +64,6 @@ Prefix `RSV`/`VRS` means signature struct:
 ### Remove command
 
 ```json
-// lets not implement for now
 { 
   "command": "remove",
   "params": 
@@ -89,7 +88,7 @@ Prefix `RSV`/`VRS` means signature struct:
 
 ### Set_unlock_time command
 
-```
+```json
 {
   "command": "set_unlock_time", 
   "params": 
@@ -104,7 +103,7 @@ Default unlock time = 0.
 
 ### Unlock command
 
-```
+```json
 {  
   "command": "unlock", 
   "params": 
@@ -119,7 +118,7 @@ Also, implicit unlock will be performed after commands sign_hex and sign_hash.
 
 ### Lock command
 
-```
+```json
 {  
   "command": "lock"
 }
