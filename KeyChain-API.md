@@ -1,6 +1,4 @@
-# KeyChain API
-
-##Introduction
+#Introduction
 
 **KeyChain** is a standalone app for signing transactions and generating key pairs. It stores private keys in an isolated environment with three-layer security protection making it extremely difficult for loggers, debuggers or spyware to intercept them.
 KeyChain supports transactions from/to various blockchains, including Ethereum and Ethereum classic, Litecoin, Bitcoin, and Bitshares. 
