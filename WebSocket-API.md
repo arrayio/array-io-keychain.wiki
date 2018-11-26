@@ -1,11 +1,11 @@
 **KeyChain** contains a WebSocket API. This API can be used to stream information from a KeyChain instance to any client that implements WebSockets. Implementations in different languages:
 
-- JavaScript
+- NodeJS
 - Python
 - JavaScript/HTML
 - etc
 
-Connect your WebSocket implementation to **ws://localhost:8123/api/websocket**.
+Connect your WebSocket implementation to `ws://localhost:8123/api/websocket`
 
 ## Message format
 
