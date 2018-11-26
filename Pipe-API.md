@@ -6,7 +6,7 @@ For detailed description of the process, see How it works section in the [KeyCha
 
 ## Message format
 
-Each WebSocket API message is a JSON serialized object containing a command with the corresponding parameters.
+Each Pipe API message is a JSON serialized object containing a command with the corresponding parameters.
 
 For full comprehensive descriptions of the commands, acceptable parameters and values, go to the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol).
 
