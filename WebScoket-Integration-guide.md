@@ -4,7 +4,7 @@
 
 Before you proceed with the integration, you need to download and [install KeyChain](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides). 
 
-After installing KeyChain you will need to create a web page that connects to WebSocket. Connect your WebSocket implementation to ws://localhost:8123/api/websocket.
+After installing KeyChain you will need to create a web page that connects to WebSocket. Connect your WebSocket implementation to **ws://localhost:8123/api/websocket**.
 
 Below is an example of how to write a simple HTML page in JavaScript. 
 [Write our own example in JS]
