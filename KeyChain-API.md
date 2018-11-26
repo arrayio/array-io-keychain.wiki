@@ -1,17 +1,26 @@
 # Introduction
 
 **KeyChain** is a standalone app for signing transactions and generating key pairs. It stores private keys in an isolated environment with three-layer security protection making it extremely difficult for loggers, debuggers or spyware to intercept them.
-KeyChain supports transactions from/to various blockchains, including Ethereum and Ethereum classic, Litecoin, Bitcoin, and Bitshares. 
+**KeyChain** supports transactions from/to various blockchains, including Ethereum and Ethereum classic, Litecoin, Bitcoin, and Bitshares. 
 
-You can integrate KeyChain into your project as a service through ```pipe``` or ```websocket```. For quick step-by-step guides see Pipe integration guide and WebSocket integration guide. For simple installation tutorials for Windows, MacOs, and Linux go to Installation guides. 
+You can integrate **KeyChain** into your project as a service through ```pipe``` or ```websocket```. For quick step-by-step guides see [Pipe integration guide](#pipe-integration-guide) and [WebSocket integration guide](#websocket-integration-guide). For simple installation tutorials for Windows, MacOs, and Linux go to [Installation guides](#installation-guides). 
 Getting started
 
-Download KeyChain [insert link] and follow the installation guides for Linux, MacOs, and Windows [insert links].
+Download KeyChain and follow the [installation guides](#installation-guides) for Linux, MacOs, and Windows.
 
 Windows and MacOs provide graphic installers.
 
 For Linux installation, follow the steps:
-[need the commands]
+
+1. There is an official KeyChain repository that is protected with the key. To download and install KeyChain, first you need to get the key
+```
+$ wget -q -O - https://array.io/keychain/keychain_signing_key.pub | Sudo apt-key add -
+``` 
+2. Install KeyChain from our repository and install it
+```
+$ sudo sh -c 'echo "deb http://array.io/keychain/deb/ stable main" >> /etc/apt/sources.list.d/array.list'
+$ sudo apt-get update
+$ sudo apt-get install keychain
 
 Protocol
 --------------------------------------------------------------------------------------------------------------------------------
