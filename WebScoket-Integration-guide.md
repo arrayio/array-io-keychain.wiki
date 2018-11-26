@@ -2,7 +2,7 @@
 
 ## JavaScript integration
 
-Before you proceed with the inetgration, you need to download and [install KeyChain](#installation-guides). 
+Before you proceed with the integration, you need to download and [install KeyChain](#installation-guides). 
 
 After installing KeyChain you will need to create a web page that connects to WebSocket.
 
