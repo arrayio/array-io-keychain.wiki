@@ -46,7 +46,7 @@ Below is an example of how to write a simple HTML page in JavaScript.
 Open this page through localhost:
 http://localhost:8080/count.html
 
-##### Python integration 
+## Python integration 
 
 ###### Requirements
 
