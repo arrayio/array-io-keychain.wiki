@@ -198,7 +198,7 @@ lock
 {"id":0,"result":true}
 ```
 #### Unlock private key
-Unlock your key when you are ready to use it. It will stay active for a certain time which you can specify under ‘set_unlock_time’ command (see below). The active mode set by ‘set_unlock_time’ command allows to make transactions without entering a passphrase.
+Unlock your key when you are ready to use it. It will stay active for a certain time which you can specify under ‘set_unlock_time’ command (see below). The active mode set by ‘set_unlock_time’ command allows to make transactions without entering a passphrase only within the same visit.
 **NB:** ‘Sign_hex’ and ‘sign_hash’ commands assume implicit unlocking of your keys. 
 ###### JSON Request
 ```javascript
@@ -218,7 +218,7 @@ unlock
 
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
-keyname|```string```|Inserts the name of the key from which you want to calculate|```my_key```
+keyname|```string```|Inserts the name of the key you want to unlock|```my_key```
 
 ###### Response example
 
