@@ -137,27 +137,7 @@ list
 ```javascript
 {"id":0,"result":["my_key@47f926e22f376478","my_key@e67871253c263de0","my_key@e755d5b98b6ed747","my_key@f9a1554e3f5e30c8"]}
 ```
-#### Delete a key 
-###### JSON Request
-```javascript
-{ 
-  "command": "remove",
-  "params": 
-  {
-    "keyname": "my_key"
-  }
-}
-```
-###### Command
-remove
-###### Query parameters
-**Parameter**|**Type**|**Description**|**Value example**
----|---|---|---
-keyname|```string```|Inserts the name of the key you want to delete|```my_key``` 
-###### Response example
-```javascript
-{"id":0,"result":true}
-```
+
 #### Calculate public key from private key
 ###### JSON Request
 ```javascript
