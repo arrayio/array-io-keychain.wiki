@@ -4,7 +4,7 @@
 **KeyChain** supports transactions from/to various blockchains, including Ethereum and Ethereum classic, Litecoin, Bitcoin, and Bitshares. 
 
 You can integrate **KeyChain** into your project as a service through ```pipe``` or ```websocket```. For quick step-by-step guides see [Pipe integration guide](https://github.com/arrayio/array-io-keychain/wiki/Pipe-integration-guide) and [WebSocket integration guide](https://github.com/arrayio/array-io-keychain/wiki/WebScoket-Integration-guide). For simple installation tutorials for Windows, MacOs, and Linux go to [Installation guides](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides). 
-Getting started
+## Getting started
 
 Download KeyChain and follow the [installation guides](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides) for Linux, MacOs, and Windows.
 
