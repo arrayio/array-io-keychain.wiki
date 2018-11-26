@@ -21,8 +21,9 @@ $ wget -q -O - https://array.io/keychain/keychain_signing_key.pub | Sudo apt-key
 $ sudo sh -c 'echo "deb http://array.io/keychain/deb/ stable main" >> /etc/apt/sources.list.d/array.list'
 $ sudo apt-get update
 $ sudo apt-get install keychain
-
-Protocol
+``` 
+ 
+## Protocol
 --------------------------------------------------------------------------------------------------------------------------------
 #### Generate a key pair
  
