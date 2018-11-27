@@ -40,8 +40,8 @@ keychain.on('close', (code) => {
 ```javascript 
 const listCommand = { command: "list" };
 keychain.stdin.write(JSON.stringify(listCommand));
-
-
+```
+```javascript 
 const unlockCommandTime = {
   "command": "set_unlock_time", 
   "params": 
@@ -59,7 +59,6 @@ const unlockCommand = {
   }
 };
 keychain.stdin.write(JSON.stringify(unlockCommand));
-
 
 const signCommand = {
   "command": "sign_hex",
