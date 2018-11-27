@@ -12,7 +12,7 @@ Read full [KeyChain Protocol](https://github.com/arrayio/array-io-keychain/wiki/
 
 You can find the detailed technical specification of the KeyChain system below if you refer to [Three security layers of KeyChain](#three-security-layers-of-keychain) section. 
 
-## KeyChain security
+## About KeyChain security
 
 Choosing a means of storing keys is an important and responsible task that everybody needs to address when considering making **transactions** - irrespective of the type of  blockchain they use. That is why here we show you the **detailed structure** of our KeyChain - so that your choice of key storage is an informed decision based on real knowledge of what stands behind the system.
 
