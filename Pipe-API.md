@@ -18,6 +18,67 @@ When the installation is complete, you can open stream input to start sending JS
  
 Here you will find an example of KeyChain integration using Node.js
 
-[need Node.js request stdin]
+```javascript
+const { spawn } = require('child_process');
+const path = require('path');
+const keychain = spawn(path.join(__dirname, 'keychain'));
 
+keychain.stdout.on('data', (data) => {
+  console.log(`keychain data: ${data.toString()}`);
+});
+
+keychain.stderr.on('data', (data) => {
+  console.log(`keychain stderr: ${data}`);
+});
+
+keychain.on('close', (code) => {
+  if (code !== 0) {
+    console.log(`keychain process exited with code ${code}`);
+  }
+});
+```
+```javascript 
+const listCommand = { command: "list" };
+keychain.stdin.write(JSON.stringify(listCommand));
+
+
+const unlockCommandTime = {
+  "command": "set_unlock_time", 
+  "params": 
+  {
+    "seconds": 10000
+  }
+}; 
+keychain.stdin.write(JSON.stringify(unlockCommandTime));
+
+const unlockCommand = {  
+  "command": "unlock", 
+  "params": 
+  { 
+    "keyname": "test1@d073edf782dec758"
+  }
+};
+keychain.stdin.write(JSON.stringify(unlockCommand));
+
+
+const signCommand = {
+  "command": "sign_hex",
+  "params":
+  {
+    "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
+    "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
+    "blockchain_type": "array",
+    "keyname": "test1@d073edf782dec758"
+  }
+};
+
+keychain.stdin.write(JSON.stringify(signCommand));
+
+const lockCommand = {  
+  "command": "lock"
+};
+keychain.stdin.write(JSON.stringify(lockCommand));
+
+keychain.stdin.write(JSON.stringify(signCommand));
+``` 
 For descriptions of all the commands and parameters, see [KeyChain API](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-API).
