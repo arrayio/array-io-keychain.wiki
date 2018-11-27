@@ -23,7 +23,7 @@ After installing KeyChain you will need to create a web page that connects to We
 
 Below is an example of how to write a simple HTML page in JavaScript. 
 
-```javascript
+```html
 <!DOCTYPE html>
 <html>
   <head>
@@ -106,7 +106,11 @@ Below is an example of how to write a simple HTML page in JavaScript.
         </div>
       </div>
     </div>
-    
+```
+
+###### Connect WebSocket implementation
+
+```javascript    
     <script>
       const ws = new WebSocket('ws://user-host:16384/');
 
@@ -196,13 +200,12 @@ Below is an example of how to write a simple HTML page in JavaScript.
         });
       }
     </script>
-```   
   </body>
 </html>
 ```
 
 Open this page through localhost:
-ws://localhost:8123/api/websocket
+ws://localhost:16384/api/websocket
 
 ### Python integration 
 
