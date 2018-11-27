@@ -10,9 +10,19 @@ You can integrate **KeyChain** as a service through `pipe` or `websocket` method
 
 Read full [KeyChain Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol) with comprehensive descriptions of JSON requests broken down into simple commands and parameters. 
 
-You can find the detailed technical specification of the KeyChain system below if you refer to *How it works* section. 
+You can find the detailed technical specification of the KeyChain system below if you refer to [Three security layers of KeyChain](#three-security-layers-of-keychain) section. 
 
-## How it works
+## KeyChain security
+
+Choosing a means of storing keys is an important and responsible task that everybody needs to address when considering making **transactions** - irrespective of the type of  blockchain they use. That is why here we show you the **detailed structure** of our KeyChain - so that your choice of key storage is an informed decision based on real knowledge of what stands behind the system.
+
+## How KeyChain ensures safe key storage
+
+KeyChain encrypts private keys using AES256 algorithm and stores the keys in an isolated environment that is protected with [three security layers](#three-security-layers-of-keychain). 
+
+**AES256** was first adopted by the U.S. government and now is used worldwide as a secure and reliable way of protecting information. It stands for **Advanced Encryption Standard** which handles **256-bit keys**. This is a symmetric encryption algorithm that creates an output (ciphertext) from the input (plaintext) in 14 rounds which involve several steps of encryption. These steps combine the procedures of other symmetric encryption algorithms: substitution cipher with a reference table, adding round key,  shifting rows, and mixing columns - all performed multiple times. 
+
+## Three security layers of KeyChain
 
 ![Three-layer security](https://github.com/arrayio/array-io-keychain/blob/master/img/Diagram%20Keychain%20fin%201.png)
 
