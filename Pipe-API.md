@@ -37,10 +37,15 @@ keychain.on('close', (code) => {
   }
 });
 ```
+###### See all your keys
+
 ```javascript 
 const listCommand = { command: "list" };
 keychain.stdin.write(JSON.stringify(listCommand));
 ```
+###### Sign transaction
+To sign a transaction, first you need to set the timeout value for your key. While it is unlocked, you can sign the transaction without entering a passphrase during this visit. Upon finishing the transaction, lock your keys.
+
 ```javascript 
 const unlockCommandTime = {
   "command": "set_unlock_time", 
