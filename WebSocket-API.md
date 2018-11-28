@@ -15,7 +15,7 @@ For full comprehensive descriptions of the commands, acceptable parameters and v
 
 ## WebSocket integration guide
 
-### JavaScript integration
+### JavaScript integration example
 
 Before you proceed with the integration, you need to download and [install KeyChain](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides). 
 
@@ -205,7 +205,7 @@ Below is an example of how to write a simple HTML page in JavaScript.
 ```
 Save to demo.html and open this page through the browser. 
 
-### Python integration 
+### Python integration example
 
 ###### Requirements
 
