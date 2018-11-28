@@ -24,13 +24,13 @@ For full comprehensive descriptions of the commands, acceptable parameters and v
 The following will show the usage of websocket connections. We make use of the `wscat` application available via npm:
 
 ```
-npm install -g wscat
+$ npm install -g wscat
 ```
 
 A simple call would take the form:
 
 ```
-wscat -c ws://127.0.0.1:16384
+$ wscat -c ws://127.0.0.1:16384
 > { "command": "list"}
 ```
 
