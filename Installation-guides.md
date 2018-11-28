@@ -1,19 +1,6 @@
 # Installation guides
 
-Download KeyChain and run the graphic installer for [Windows](#windows) or [MacOs](#macos). For [Linux](#linux), run the commands that you find in the Linux installation guide after downloading the KeyChain package.
-
-## Linux
-
-1. There is an official KeyChain repository that is protected with the key. To download and install KeyChain, first you need to get the key
-```
-$ wget -q -O - https://array.io/keychain/keychain_signing_key.pub | Sudo apt-key add -
-``` 
-2. [Download](https://github.com/arrayio/array-io-keychain/releases/download/0.3/keychain_linux.zip) KeyChain from our repository and install it
-```
-$ sudo sh -c 'echo "deb http://array.io/keychain/deb/ stable main" >> /etc/apt/sources.list.d/array.list'
-$ sudo apt-get update
-$ sudo apt-get install keychain
-``` 
+Download KeyChain and run the graphic installer for [Windows](#windows) or [MacOs](#macos). [Linux](#linux) installer is coming soon.
 
 ## MacOs
 
