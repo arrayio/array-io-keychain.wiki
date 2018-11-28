@@ -4,27 +4,7 @@
 **KeyChain** supports transactions from/to various blockchains, including Ethereum and Ethereum classic, Litecoin, Bitcoin, and Bitshares. 
 
 You can integrate **KeyChain** into your project as a service through ```pipe``` or ```websocket```. For quick step-by-step guides see [Pipe integration guide](https://github.com/arrayio/array-io-keychain/wiki/Pipe-integration-guide) and [WebSocket integration guide](https://github.com/arrayio/array-io-keychain/wiki/WebSocket-API) which can be found in the corresponding API. For simple installation tutorials for Windows, MacOs, and Linux go to [Installation guides](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides). 
-## Getting started
 
-Download KeyChain and follow the [installation guides](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides) for Linux, MacOs, and Windows.
-
-Windows and MacOs provide graphic installers.
-
-[Install KeyChain for MacOs.](https://github.com/arrayio/array-io-keychain/tree/master/installer/macOS)
-
-For Linux installation, follow the steps:
-
-1. There is an official KeyChain repository that is protected with the key. To download and install KeyChain, first you need to get the key
-```
-$ wget -q -O - https://array.io/keychain/keychain_signing_key.pub | Sudo apt-key add -
-``` 
-2. Install KeyChain from our repository and install it
-```
-$ sudo sh -c 'echo "deb http://array.io/keychain/deb/ stable main" >> /etc/apt/sources.list.d/array.list'
-$ sudo apt-get update
-$ sudo apt-get install keychain
-``` 
- 
 ## Protocol
 --------------------------------------------------------------------------------------------------------------------------------
 #### Generate a key pair
