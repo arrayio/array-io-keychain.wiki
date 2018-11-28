@@ -19,6 +19,44 @@ For full comprehensive descriptions of the commands, acceptable parameters and v
 
 ## WebSocket integration guide
 
+### NodeJS integration example
+
+The following will show the usage of websocket connections. We make use of the wscat application available via npm:
+
+`npm install -g wscat`
+A non-restricted call against a full-node would take the form:
+
+`wscat -c ws://127.0.0.1:8090`
+`> {"id":1, "method":"call", "params":[0,"get_accounts",[["1.2.0"]]]}`
+
+#### Successful Calls
+The API will return a properly JSON formated response carrying the same id as the request to distinguish subsequent calls.
+
+```json
+{
+ "id":1,
+ "result":  ..data..
+}
+```
+
+#### Errors
+In case of an error, the resulting answer will carry an error attribute and a detailed description:
+
+```json
+{
+  "id": 0
+  "error": {
+    "data": {
+      "code": error-code,
+      "name": " .. name of exception .."
+      "message": " .. message of exception ..",
+      "stack": [ .. stack trace .. ],
+    },
+    "code": 1,
+  },
+}
+```
+
 ### JavaScript integration example
 
 Before you proceed with the integration, you need to download and [install KeyChain](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides). 
@@ -110,11 +148,7 @@ Below is an example of how to write a simple HTML page in JavaScript.
         </div>
       </div>
     </div>
-```
-
-###### Connect WebSocket implementation
-
-```javascript    
+ 
     <script>
       const ws = new WebSocket('ws://localhost:16384/');
 
@@ -207,7 +241,7 @@ Below is an example of how to write a simple HTML page in JavaScript.
   </body>
 </html>
 ```
-Save to demo.html and open this page through the browser. 
+Save to demo.html and open this page through the browser. Or you can fin
 
 ### Python integration example
 
