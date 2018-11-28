@@ -34,7 +34,7 @@ cipher|```string```|Specifies encryption type (we use ```aes```) and the size of
 
 ###### Response example
 
-When you pass a short key name in the create command, you get a long name which consists of the prefix and first 8 bytes of the hash. 
+When you pass a short key name in the create command, you get an exended name which consists of the prefix and first 8 bytes of the hash. 
 
 ```javascript
 {"result":"my_key@f9a1554e3f5e30c8"}
