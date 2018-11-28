@@ -10,6 +10,8 @@ Download KeyChain and follow the [installation guides](https://github.com/arrayi
 
 Windows and MacOs provide graphic installers.
 
+[Install KeyChain for MacOs.](https://github.com/arrayio/array-io-keychain/tree/master/installer/macOS)
+
 For Linux installation, follow the steps:
 
 1. There is an official KeyChain repository that is protected with the key. To download and install KeyChain, first you need to get the key
