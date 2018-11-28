@@ -28,11 +28,11 @@ Follow the steps of the graphic installer.
 
 Run the installer and follow the steps. 
 
-1. [Click "next" to prepare installation](https://github.com/arrayio/array-io-keychain/blob/master/img/win1.png)
-2. [Accept the terms of the License and click "next"](https://github.com/arrayio/array-io-keychain/blob/master/img/win2.png)
-3. [Choose a folder, click "next"](https://github.com/arrayio/array-io-keychain/blob/master/img/win3.png)
-4. [Click "install" for installation to start](
+1. ![Click "next" to prepare installation](https://github.com/arrayio/array-io-keychain/blob/master/img/win1.png)
+2. ![Accept the terms of the License and click "next"](https://github.com/arrayio/array-io-keychain/blob/master/img/win2.png)
+3. ![Choose a folder, click "next"](https://github.com/arrayio/array-io-keychain/blob/master/img/win3.png)
+4. ![Click "install" for installation to start](
 https://github.com/arrayio/array-io-keychain/blob/master/img/win4.png)
-5. [Wait until the setup is done](https://github.com/arrayio/array-io-keychain/blob/master/img/win5.png)
+5. ![Wait until the setup is done](https://github.com/arrayio/array-io-keychain/blob/master/img/win5.png)
 
 After successful installation you will be returned to the web page or app you started from. The WebSocket server will be ready to work.
