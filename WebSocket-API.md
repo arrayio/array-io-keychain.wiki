@@ -5,7 +5,7 @@
 - JavaScript/HTML
 - etc
 
-Connect your WebSocket implementation to `ws://localhost:8123/api/websocket`
+Connect your WebSocket implementation to `ws://localhost:16384/`
 
 ## Message format
 
@@ -112,7 +112,7 @@ Below is an example of how to write a simple HTML page in JavaScript.
 
 ```javascript    
     <script>
-      const ws = new WebSocket('ws://user-host:16384/');
+      const ws = new WebSocket('ws://localhost:16384/');
 
       ws.onopen = function() {
         document.body.style.backgroundColor = '#cfc';
@@ -203,9 +203,7 @@ Below is an example of how to write a simple HTML page in JavaScript.
   </body>
 </html>
 ```
-
-Open this page through localhost:
-ws://localhost:16384/api/websocket
+Save to demo.html and open this page through the browser. 
 
 ### Python integration 
 
