@@ -21,7 +21,7 @@ For full comprehensive descriptions of the commands, acceptable parameters and v
 
 ### NodeJS integration example
 
-The following will show the usage of websocket connections. We make use of the wscat application available via npm:
+The following will show the usage of websocket connections. We make use of the `wscat` application available via npm:
 
 ```
 npm install -g wscat
