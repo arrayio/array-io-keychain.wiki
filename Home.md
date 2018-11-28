@@ -30,7 +30,7 @@ Apps or websites send requests to the KeyChain through two types of communicatio
 The architecture of the KeyChain software consists of the three independent layers:
 
 1. **API layer** which integrates with your app, website or any external application. It is language-neutral. The protocol for the terminal application operates with the JSON format in synchronous request/response way. The main function of the **API layer** is to transmit and parse commands for given API. 
-Each request carries information about commands, the type of key user wants to use to sign transactions and other relevant parameters which you can find in the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-API). 
+Each request carries information about commands, the type of key user wants to use to sign transactions and other relevant parameters which you can find in the [Protocol]https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol). 
 
 2. **Security layer** receives the commands from the API layer and acts as an OS-specific  protection mechanism for the **interface window** (third layer). It serves as a shield from potential attacks at sensitive data and information. **Security layer** is tailored for the Mac OS, Linux, and Windows OS and operates only with permitted files (through admin access). 
 The request, transmitted to the **Signing module** which holds the private keys, works simultaneously with the Secured input module that uses OS-specific mechanism. The **Secured input module** protects the passphrase from key grabbers and malware.
