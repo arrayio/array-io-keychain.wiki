@@ -7,7 +7,7 @@
 
 Connect your WebSocket implementation to `ws://localhost:16384/`.
 
-###### Demo page
+#### Demo page
 
 [Here](https://github.com/arrayio/array-io-keychain/blob/master/demo/index.html) you will find a demo page that connects to WebSocket.
 
