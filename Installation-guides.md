@@ -8,7 +8,7 @@ Download KeyChain and run the graphic installer for [Windows](#windows) or [MacO
 ```
 $ wget -q -O - https://array.io/keychain/keychain_signing_key.pub | Sudo apt-key add -
 ``` 
-2. Install KeyChain from our repository and install it
+2. [Download](https://github.com/arrayio/array-io-keychain/releases/download/0.3/keychain_linux.zip) KeyChain from our repository and install it
 ```
 $ sudo sh -c 'echo "deb http://array.io/keychain/deb/ stable main" >> /etc/apt/sources.list.d/array.list'
 $ sudo apt-get update
