@@ -17,7 +17,7 @@ $ sudo apt-get install keychain
 
 ## MacOs
 
-Download MacOs installer from our [release page](https://github.com/arrayio/array-io-keychain/releases/download/0.3/keychain.zip).
+Download MacOs installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.3/keychain.zip).
 
 Follow the steps of the graphic installer. All you will need to do is choose a folder and wait until the KeyChain is successfully installed.
 
