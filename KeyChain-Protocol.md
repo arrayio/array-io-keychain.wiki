@@ -235,7 +235,7 @@ seconds|```integer```|Specifies the time of active key mode in seconds|```300```
 
 #### Error examples
 
-The key was not found. You inserted the key that is not listed on KeyChain. You might need to create a key with this name.
+1. The key was not found. You inserted the key that is not listed on KeyChain. You might need to create a key with this name.
 
 ```javascript
 {"error":"Error: keyfile could not found by keyname"}
