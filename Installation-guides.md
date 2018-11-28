@@ -1,6 +1,6 @@
 # Installation guides
 
-Download KeyChain and run the graphic installer for Windows or MacOs. For Linux, run the commands that you find in the Linux installation guide after downloading the KeyChain package.
+Download KeyChain and run the graphic installer for [Windows](#windows) or [MacOs](#macos). For [Linux](#linux), run the commands that you find in the Linux installation guide after downloading the KeyChain package.
 
 ## Linux
 
@@ -17,7 +17,7 @@ $ sudo apt-get install keychain
 
 ## MacOs
 
-Download MacOs installer from our [source](https://github.com/arrayio/array-io-keychain/tree/master/installer/macOS).
+Download MacOs installer from our [release page](https://github.com/arrayio/array-io-keychain/releases/download/0.3/keychain.zip).
 
 Follow the steps of the graphic installer. All you will need to do is choose a folder and wait until the KeyChain is successfully installed.
 
