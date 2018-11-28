@@ -37,4 +37,8 @@ https://github.com/arrayio/array-io-keychain/blob/master/img/win4.png)
 
 ![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/win5.png)
 
+## Linux
+
+Coming soon
+
 After successful installation you will be returned to the web page or app you started from. The WebSocket server will be ready to work.
