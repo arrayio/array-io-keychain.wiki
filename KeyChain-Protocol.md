@@ -34,12 +34,17 @@ cipher|```string```|Specifies encryption type (we use ```aes```) and the size of
 
 ###### Response example
 
+When you pass a short key name in the create command, you get a long name which consists of the prefix and first 8 bytes of the hash. 
+
 ```javascript
-{"id":0,"result":"my_key@f9a1554e3f5e30c8"}
+{"result":"my_key@f9a1554e3f5e30c8"}
 ```
 
 #### Sign transaction in hex format
-**NB:** You can sign transactions in hex or hash format.
+
+**NB:** You can sign transactions in hex or hash format. 
+For example, for Ethereum transaction, you do not need to pass `chain-id` as a parameter because it is incorporated in the hex. 
+
 ###### JSON Request
 ```javascript
 {
@@ -64,19 +69,17 @@ blockchain_type|```string```|Inserts the name of blockchain you’re using. Poss
 keyname|```string```|Inserts the mnemonic label of your key|```my_key``` 
 
 ###### Response example
+
+65-byte singature in hex-string format
+
 ```javascript
-{"id":0,"result":"6cc47faa3778d15efeb470cd4154fdceb80633beaed15f0816d93951ffd7629a5fae3fe83c030f5f8a0cea82c1907f85418b93e820ea3b043c116053afae20a300"}
-```
-###### Error example
-```javascript
-{"id":0,"error":"Error: keyfile could not found by keyname"}
-```
-```javascript
-{"id":0,"error":"4 parse_error_exception: Parse Error\nExpected '\"' but read '�'\n    {\"char\":\"�\"}\n    json.cpp:98 stringFromStream\nwhile parsing token ''\n    {\"token\":\"\"}\n    json.cpp:122 stringFromStream\nError parsing object\n    {}\n    json.cpp:217 objectFromStream\n\n    {\"str\":\"{\\n  \\\"command\\\": \\\"sign_hex\\\",\\n  \\\"params\\\":\\n  {\\n    \\\"chainid\\\": \\\"de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1\\\",\\n    \\\"transaction\\\": \\\"871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000\\\",\\n    \\\"blockchain_type\\\": \\\"array\\\",\\n    \\\"keyname\\\": \\\"my swap online key@e755d5b98b6ed747\\\"\\n  }\\n�}\"}\n    json.cpp:479 from_string"}
-{"id":0,"error":"Parse Error"}
+{"result":"6cc47faa3778d15efeb470cd4154fdceb80633beaed15f0816d93951ffd7629a5fae3fe83c030f5f8a0cea82c1907f85418b93e820ea3b043c116053afae20a300"}
 ```
 
-#### Sign transaction in hash format
+#### Sign hash of transaction
+
+This request is suited best for advanced users who are eager to work on a low level. You should have knowledge of how to calculate hash of transaction, given the type of blockchain, and know the type of signature and its packaging.
+
 ###### JSON Request
 ```javascript
 {
@@ -96,14 +99,19 @@ sign_hash
 ---|---|---|---
 sign-type |```string```|Customizes the way secp256 library is used by choosing one of its arguments through sign-type parameter. It has two possible value options: RSV_noncanonical and VRS_canonical. Default value is RSV_noncanonical. Prefix RSV/VRS means signature struct: [R, S, v] or [v, R, S].|```VRS_canonical```
 hash |```string```|Hash calculated from the transaction. It can be the result of the first calculation or the second - depending on the type of the blockchain. For example, Bitcoin uses two calculations: to sign a bitcoin transaction you need to transmit the final (second) hash. Ethereum and Array make only one calculation to get the hash.|```fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1```keyname|```string```|Inserts the mnemonic label of your key|```my_key``` 
+
 ###### Response example
+
+65-byte signature in hex format
+
 ```javascript
-{"id":0,"result":"62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01"}
+{"result":"62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01"}
 ```
-```javascript
-{"id":0,"error":"Error: keyfile could not found by keyname"}
-```
-#### List all transactions in JSON format
+
+#### List all key names
+
+All full key names of the private keys that are kept on your computer.
+
 ###### JSON Request
 ```javascript
 {
@@ -116,16 +124,17 @@ list
 -
 
 ###### Response example
+
 ```javascript
-{"id":0,"result":["my_key@47f926e22f376478","my_key@e67871253c263de0","my_key@e755d5b98b6ed747","my_key@f9a1554e3f5e30c8"]}
+{"result":["my_key@47f926e22f376478","my_key@e67871253c263de0","my_key@e755d5b98b6ed747","my_key@f9a1554e3f5e30c8"]}
 ```
 
 #### Calculate public key from private key
+
 ###### JSON Request
 ```javascript
 { 
   "command": "public_key",
-  "kind": "bitshares", // optional
   "params": 
   {
     "keyname": "my_key"
@@ -140,9 +149,12 @@ public_key
 keyname|```string```|Inserts the name of the key from which you want to calculate|```my_key```
 
 ###### Response example
+64-byte public key. The length of the public key depends on the type of the blockchain. For example, in Ethereum, the length of a public key is 64 bytes.
+
 ```javascript
-{"id":0,"result":"a7aea4bd112706655cb7014282d2a54658924e69c68f5a54f2cd5f35c6fcba9b610d6ae8549f960ae96e23ffc017f305c1d8664978c8ba8a1cc656fd9d068ef5"}
+{"result":"a7aea4bd112706655cb7014282d2a54658924e69c68f5a54f2cd5f35c6fcba9b610d6ae8549f960ae96e23ffc017f305c1d8664978c8ba8a1cc656fd9d068ef5"}
 ```
+
 #### Lock all unlocked keys 
 This command protects you from any hostile intervention into the KeyChain while you have left your computer without supervision.
 
@@ -157,11 +169,13 @@ lock
 ###### Query parameters
 -
 ###### Response example
+
 ```javascript
-{"id":0,"result":true}
+{"result":true}
 ```
+
 #### Unlock private key
-Unlock your key when you are ready to use it. It will stay active for a certain time which you can specify under ‘set_unlock_time’ command (see below). The active mode set by ‘set_unlock_time’ command allows to make transactions without entering a passphrase only within the same visit.
+Unlock your key when you are ready to use it. It will stay active for a certain time which you can specify under ‘set_unlock_time’ command (see below). The active mode set by ‘set_unlock_time’ command allows to make transactions without entering a passphrase only within the same visit. This is done separately for each particular key.
 **NB:** ‘Sign_hex’ and ‘sign_hash’ commands assume implicit unlocking of your keys. 
 ###### JSON Request
 ```javascript
@@ -186,12 +200,13 @@ keyname|```string```|Inserts the name of the key you want to unlock|```my_key```
 ###### Response example
 
 ```javascript
-{"id":0,"result":true}
+{"result":true}
 ```
 
 #### Set active timeout 
 
-The keys are locked by default. However, you can unlock them for a particular time. This time can be specified under ‘set_unlock_command’.
+The keys are locked by default. However, you can unlock them for a particular time. This time can be specified under ‘set_unlock_command’. 
+
 ```javascript
 {
   "command": "set_unlock_time"
@@ -213,7 +228,26 @@ set_unlock_time
 seconds|```integer```|Specifies the time of active key mode in seconds|```300```
 
 ###### Response example
+
 ```javascript
-{"id":0,"result":true}
+{"result":true}
+```
+
+#### Error examples
+
+The key was not found. You inserted the key that is not listed on KeyChain. You might need to create a key with this name.
+
+```javascript
+{"error":"Error: keyfile could not found by keyname"}
+```
+
+2. Syntactic error - unsupported symbols. 
+
+```javascript
+{"error":"Parse Error"}
+```
+
+```javascript
+{"error":"Error: keyfile could not found by keyname"}
 ```
 
