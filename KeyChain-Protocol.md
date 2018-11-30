@@ -247,7 +247,3 @@ seconds|```integer```|Specifies the time of active key mode in seconds|```300```
 {"error":"Parse Error"}
 ```
 
-```javascript
-{"error":"Error: keyfile could not found by keyname"}
-```
-
