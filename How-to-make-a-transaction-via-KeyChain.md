@@ -1,8 +1,6 @@
 
 # How to make a transaction via KeyChain
-1. Download and install KeyChain
-
-For Mac Os: https://github.com/arrayio/array-io-keychain/releases/tag/0.5
+1. Download and install KeyChain for [MacOs](https://github.com/arrayio/array-io-keychain/releases/tag/0.5)
 
 2. Generate the key 
 
