@@ -1,4 +1,4 @@
-# How to make a transaction via KeyChain
+# How to sign Ethereum transaction via KeyChain
 
 1. Download and install KeyChain
 
