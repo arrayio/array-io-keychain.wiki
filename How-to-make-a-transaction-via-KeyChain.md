@@ -59,8 +59,6 @@ web3.eth.getBalance(fromAdd)
 
 Example code here: https://gist.github.com/cypherpunk99/3e1314f8cc62cd675fa5c8f7bbe97923
 
-7. Check Etherscan 
-
-https://ropsten.etherscan.io/address/0x1ba05dad1abe91fdea3afffe9676b59076ce0ece
+7. [Check Etherscan](https://ropsten.etherscan.io/address/0x1ba05dad1abe91fdea3afffe9676b59076ce0ece)
 
 ![text](https://github.com/arrayio/array-io-keychain/blob/master/img/Screen%20Shot%202018-11-30%20at%2019.19.52.png)
