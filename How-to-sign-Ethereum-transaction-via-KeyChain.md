@@ -1,5 +1,5 @@
 
-# How to sign Ethereum transaction via KeyChain
+Here you can find instruction how to sign Ethereum transaction with KeyChain
 
 1. Download and install KeyChain for [MacOs](https://github.com/arrayio/array-io-keychain/releases/tag/0.5)
 
