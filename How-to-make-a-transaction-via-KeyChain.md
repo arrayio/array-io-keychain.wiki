@@ -5,7 +5,7 @@
 2. Generate the key 
 
 start with command `wscat -c ws://localhost:16384/`
-and send command to generate key
+and send the `create` command to generate the key
 
 ```javascript
 {
@@ -20,7 +20,7 @@ and send command to generate key
 }
 ```
 
-then request public key via
+then request a public key via
 
 ```javascript
 { 
@@ -34,7 +34,7 @@ then request public key via
 
 change `KEY_NAME` to yours.
 
-3. Calculate address from publicKey
+3. Calculate the address from the publicKey
 
 ```javascript
 const ethUtil = require('ethereumjs-util');
@@ -42,9 +42,9 @@ const publicKey = 'YOUR_PUBLIC_KEY';
 const fromAdd = ethUtil.publicToAddress(publicKey).toString('hex');
 ```
 
-4. Transfer money to the address correspond to public key
+4. Transfer money to the address corresponding to the public key
 
-In case if you work with ropsten
+In case if you work with ropsten - 
 https://faucet.ropsten.be/
 
 5. Check balance for address, it should have enough ether for success transfer.
@@ -55,7 +55,7 @@ web3.eth.getBalance(fromAdd)
 
 ```
 
-6. Sign transaction with the key that you generated
+6. Sign transaction with the key that you have generated
 
 Example code here: https://gist.github.com/cypherpunk99/3e1314f8cc62cd675fa5c8f7bbe97923
 
