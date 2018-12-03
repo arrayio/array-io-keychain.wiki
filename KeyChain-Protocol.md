@@ -58,7 +58,7 @@ For example, for Ethereum transaction, you do not need to pass `chain-id` as a p
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
     "blockchain_type": "array",
-    "keyname": "my_key"
+    "keyname": "my_key@f9a1554e3f5e30c8"
   }
 }
 ```
@@ -70,7 +70,7 @@ sign_hex
 chainid|```string```|Optional parameter for Array and Bitshares-like blockchains. Chainid is the hash of a genesis file used to identify the chain.|```de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1```
 transaction|```string```|Hex representation of the transaction|```871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000```
 blockchain_type|```string```|Inserts the name of blockchain you’re using. Possible options: Array, Bitcoin, Ethereum, Bitshares.|```array```
-keyname|```string```|Inserts the mnemonic label of your key|```my_key``` 
+keyname|```string```|Inserts the mnemonic label of your key|```my_key@f9a1554e3f5e30c8``` 
 
 ###### Response example
 
@@ -92,7 +92,7 @@ This request is suited best for advanced users who are eager to work on a low le
   {
     "sign_type": "VRS_canonical",//default RSV_noncanonical
     "hash": "fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
-    "keyname": "my_key"
+    "keyname": "my_key@f9a1554e3f5e30c8"
   }
 }
 ```
@@ -102,7 +102,7 @@ sign_hash
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
 sign-type |```string```|Customizes the way secp256 library is used by choosing one of its arguments through sign-type parameter. It has two possible value options: RSV_noncanonical and VRS_canonical. Default value is RSV_noncanonical. Prefix RSV/VRS means signature struct: [R, S, v] or [v, R, S].|```VRS_canonical```
-hash |```string```|Hash calculated from the transaction. It can be the result of the first calculation or the second - depending on the type of the blockchain. For example, Bitcoin uses two calculations: to sign a bitcoin transaction you need to transmit the final (second) hash. Ethereum and Array make only one calculation to get the hash.|```fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1```keyname|```string```|Inserts the mnemonic label of your key|```my_key``` 
+hash |```string```|Hash calculated from the transaction. It can be the result of the first calculation or the second - depending on the type of the blockchain. For example, Bitcoin uses two calculations: to sign a bitcoin transaction you need to transmit the final (second) hash. Ethereum and Array make only one calculation to get the hash.|```fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1```keyname|```string```|Inserts the mnemonic label of your key|```my_key@f9a1554e3f5e30c8``` 
 
 ###### Response example
 
@@ -141,7 +141,7 @@ list
   "command": "public_key",
   "params": 
   {
-    "keyname": "my_key"
+    "keyname": "my_key@f9a1554e3f5e30c8"
   }
 }
 ```
@@ -150,7 +150,7 @@ public_key
 ###### Query parameters
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
-keyname|```string```|Inserts the name of the key from which you want to calculate|```my_key```
+keyname|```string```|Inserts the name of the key from which you want to calculate|```my_key@f9a1554e3f5e30c8```
 
 ###### Response example
 64-byte public key. The length of the public key depends on the type of the blockchain. For example, in Ethereum, the length of a public key is 64 bytes.
@@ -199,7 +199,7 @@ unlock
 
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
-keyname|```string```|Inserts the name of the key you want to unlock|```my_key```
+keyname|```string```|Inserts the name of the key you want to unlock|```my_key@f9a1554e3f5e30c8```
 
 ###### Response example
 
