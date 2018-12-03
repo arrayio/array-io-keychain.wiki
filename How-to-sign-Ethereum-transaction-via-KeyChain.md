@@ -20,7 +20,7 @@ and send the `create` command to generate the key
   }
 }
 ```
-You will get an **extended name** of the key which consists of the name you have given it as a prefix and the first 8 bytes of the hash. Note that ```KEY_NAME``` in the following example should be your extended key! 
+You will get an **extended name** of the key which consists of the name you have given it as a prefix and the first 8 bytes of the hash. Note that from now on you should insert the extended key! 
 
 Then request a public key via
 
@@ -29,12 +29,10 @@ Then request a public key via
   "command": "public_key",
   "params": 
   {
-    "keyname": "KEY_NAME"
+    "keyname": "my_key@f9a1554e3f5e30c8"
   }
 }
 ```
-
-change `KEY_NAME` to yours.
 
 3. Calculate the address from the publicKey
 
