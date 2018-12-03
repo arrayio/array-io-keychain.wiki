@@ -12,7 +12,7 @@ Here you  will find some examples of the error messages
 ---|---|---|---
 error|`string`|simple error message|`Error: keyfile could not found by keyname`
 
-```json
+```javascript
 {"error":"Error: keyfile could not found by keyname"}
 ```
 
