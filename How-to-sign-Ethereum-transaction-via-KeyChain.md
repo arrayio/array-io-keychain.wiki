@@ -48,7 +48,7 @@ const fromAdd = ethUtil.publicToAddress(publicKey).toString('hex');
 
 4. Transfer money to the address corresponding to the public key
 
-In case if you work with ropsten - 
+In case you work with ropsten - 
 https://faucet.ropsten.be/
 
 5. Check the balance on the address - it should have enough ether for a successful transfer.
