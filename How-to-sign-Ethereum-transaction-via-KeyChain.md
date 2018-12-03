@@ -13,7 +13,7 @@ and send the `create` command to generate the key
   "command": "create",
   "params":
    {
-      "keyname": "test1",
+      "keyname": "my_key",
       "encrypted": true,
       "curve": "secp256k1",
       "cipher": "aes256"
