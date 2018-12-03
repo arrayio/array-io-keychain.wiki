@@ -1,4 +1,4 @@
-# Error Handling
+## Error Handling
 
 If you receive an error message, then the request could not be successfully processed.
 
@@ -28,6 +28,26 @@ error|`string`|simple error message|`Parse Error`
 {"error":"Parse Error"}
 ```
 
-## Troubleshooter
+## Log files
 
-## Log file
+If you are experiencing any trouble working with KeyChain, here you can find locations of the log files:
+
+For MacOs and Linux:
+
+```/var/keychain/logs```
+
+For Windows, log file will be located in the same directory as KeyChain:
+
+```./logs```
+
+## Developer Debug Information
+ 
+If you need help fixing the bugs, please do not hesitate to contact us:
+
+[Twitter](https://twitter.com/ProjectArray)
+
+[Facebook](https://www.facebook.com/Array.IO/)
+
+[Telegram](https://t.me/arrayio)
+
+
