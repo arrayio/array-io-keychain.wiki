@@ -1,5 +1,3 @@
-# KeyChain Pipe API
-
 **KeyChain** has an I/O stream (pipe) integration option. Interaction with **KeyChain** through pipes requires a terminal application as an input module that sends requests (STDIN) to the security layer that shows you the details of your request. When you approve the request through an interative gialogue window, the request goes back through the signing module and gives you an answer (STDOUT). 
 
 For detailed description of the process, see How it works section in the [KeyChain Readme](https://github.com/arrayio/array-io-keychain/blob/master/README.md)
