@@ -2,7 +2,9 @@
 
 If you receive an error message, then the request could not be successfully processed.
 
-Here you  will find some examples of the error messages
+All errors have the following format: name and description.
+
+Here you  will find some examples of the error messages.
 
 ## Error examples
 
@@ -25,3 +27,7 @@ error|`string`|simple error message|`Parse Error`
 ```javascript
 {"error":"Parse Error"}
 ```
+
+## Trouble shooter
+
+## Log file
