@@ -16,7 +16,7 @@ This is a shortcut to the commands that help you interact with KeyChain. You can
 
 ```
 
-Params `curve` and `cipher` are saved in the key file during creation. So later when the key file is used compatibility of `curve` with `kind` is compared during `sign`, `public_key` commands, etc.
+Params `curve` and `cipher` are saved in the key file during creation. So later when the key file is used, compatibility of `curve` with `kind` is compared during `sign`, `public_key` commands, etc.
 List values of blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
 
 
@@ -47,7 +47,7 @@ List values of blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
   }
 }
 ```
-Parameter sign_type determines signature struct and whether the signature is canonical.
+Parameter sign_type determines the signature structure and whether the signature is canonical.
 List of values sign_type:
  `VRS_canonical` ,
  `RSV_noncanonical` - default value.
@@ -98,8 +98,8 @@ Prefix `RSV`/`VRS` means signature struct:
   }
 }
 ```
-This command set unlock time for unlocked keys. 
-After passphrase entry the decrypted private key stored in memory  during this time.
+This command sets unlock time for unlocked keys. 
+After passphrase entry the decrypted private key is stored in the memory during this time.
 Default unlock time = 0.
 
 ### Unlock command
@@ -113,9 +113,9 @@ Default unlock time = 0.
   }
 }
 ```
-Unlock private key. This allow sing transaction without passphrase entry.
-For this, you must first perform command set_unlock_time command to set nonzero unlock time.
-Also, implicit unlock will be performed after commands sign_hex and sign_hash.
+Unlock private key. This allows to sign a transaction without passphrase entry.
+For this, you must first perform `set_unlock_time` command to set nonzero unlock time.
+Also, implicit unlocking will be performed after the commands sign_hex and sign_hash.
 
 ### Lock command
 
@@ -124,5 +124,5 @@ Also, implicit unlock will be performed after commands sign_hex and sign_hash.
   "command": "lock"
 }
 ```
-Locking all unlocked keys.
+Locks all unlocked keys.
 
