@@ -13,7 +13,7 @@ and send the `create` command to generate the key
   "command": "create",
   "params":
    {
-      "keyname": "my_key",
+      "keyname": "my key",
       "encrypted": true,
       "curve": "secp256k1",
       "cipher": "aes256"
@@ -33,7 +33,7 @@ Then request a public key via
   "command": "public_key",
   "params": 
   {
-    "keyname": "my_key@f9a1554e3f5e30c8"
+    "keyname": "my key@f9a1554e3f5e30c8"
   }
 }
 ```
