@@ -1,4 +1,4 @@
-If you receive an error message, then the request could not be successfully processed. Here you can find out more about errors, so that you can prevent them next time. If you have trouble dealing with them, please refer to the [log files](#log-files) or [contact us](#developer-debug-info).
+If you receive an error message, then the request could not be successfully processed. Here you can find out more about errors, so that you can prevent them next time. If you have trouble dealing with them, please refer to the [log files](#log-files) or [contact us](#developer-debug-information).
 
 ## Error Handling
 
