@@ -122,6 +122,7 @@ result|`hex string`|65-byte signature in hex format|`62826b9c7b6bbfcd89456c1e806
 
 ```javascript
 {"result":"62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01"}
+```
 
 #### List all key names
 
