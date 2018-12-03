@@ -20,8 +20,9 @@ and send the `create` command to generate the key
   }
 }
 ```
+You will get an extended name of the key which consists of the name you have given it as a prefix and the first 8 bytes of the hash.
 
-then request a public key via
+Then request a public key via
 
 ```javascript
 { 
