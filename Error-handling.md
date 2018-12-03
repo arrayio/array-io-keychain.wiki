@@ -28,6 +28,6 @@ error|`string`|simple error message|`Parse Error`
 {"error":"Parse Error"}
 ```
 
-## Trouble shooter
+## Troubleshooter
 
 ## Log file
