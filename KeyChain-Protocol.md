@@ -7,8 +7,6 @@ You can integrate **KeyChain** into your project as a service through ```pipe```
 
 For simple installation tutorials for Windows, MacOs, and Linux go to [Installation guides](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides). 
 
-Error examples are listed [below](#error-examples).
-
 ## Protocol
 --------------------------------------------------------------------------------------------------------------------------------
 #### Generate a key pair
@@ -230,18 +228,4 @@ seconds|```integer```|Specifies the time of active key mode in seconds|```300```
 ---|---|---|---
 result|`bool`|bool result|`true`
 
-
-#### Error examples
-
-1. The key was not found. You inserted the key that is not listed on KeyChain. You might need to create a key with this name.
-
-```javascript
-{"error":"Error: keyfile could not found by keyname"}
-```
-
-2. Syntactic error - unsupported symbols. 
-
-```javascript
-{"error":"Parse Error"}
-```
 
