@@ -1,3 +1,5 @@
+This is a shortcut to the commands that help you interact with KeyChain. You can find full comprehensive descriptions of all the commands in the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol).
+
 ### Create command
 ```json
 // I have removed "cipher' parameter as a user does not need to state it explicitly as the parameter, keychain will decide it for the user, so that if someone writes an instruction how to use this parameter when creating key, another user would read the instruction when it gets outdated and choose an outdated cipher for securing her keys.
