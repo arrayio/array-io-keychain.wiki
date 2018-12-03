@@ -1,11 +1,11 @@
 
-Here you can find instruction how to sign Ethereum transaction with KeyChain
+Here you can find an instruction on how to sign an Ethereum transaction with KeyChain
 
 1. Download and install KeyChain for [MacOs](https://github.com/arrayio/array-io-keychain/releases/download/0.6/Keychain.Installer.zip)
 
 2. Generate the key 
 
-start with command `wscat -c ws://localhost:16384/`
+Start with the command `wscat -c ws://localhost:16384/`
 and send the `create` command to generate the key
 
 ```javascript
@@ -47,7 +47,7 @@ const fromAdd = ethUtil.publicToAddress(publicKey).toString('hex');
 In case if you work with ropsten - 
 https://faucet.ropsten.be/
 
-5. Check balance for address, it should have enough ether for success transfer.
+5. Check the balance on the address - it should have enough ether for a successful transfer.
 
 ```javascript
 web3.eth.getBalance(fromAdd) 
