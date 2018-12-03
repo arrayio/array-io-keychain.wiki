@@ -1,10 +1,10 @@
+If you receive an error message, then the request could not be successfully processed. Here you can find out more about errors, so that you can prevent them next time. If you have trouble dealing with them, please refer to the [log files](#log-files) or [contact us](#developer-debug-info).
+
 ## Error Handling
 
-If you receive an error message, then the request could not be successfully processed.
+All errors have the following format: ```name``` and ```description```.
 
-All errors have the following format: name and description.
-
-Here you  will find some examples of the error messages.
+Here you will find some examples of the error messages.
 
 ## Error examples
 
