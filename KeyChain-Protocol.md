@@ -55,6 +55,8 @@ result|`string`|extended key name|`my key@f9a1554e3f5e30c8`
 **NB:** You can sign transactions in hex or hash format. 
 For example, for Ethereum transaction, you do not need to pass `chain-id` as a parameter because it is incorporated in the hex. 
 
+**NB:** Please remember that you need to **insert your own key name** in the parameters when copying the requests!
+
 ###### JSON Request
 ```javascript
 {
@@ -92,6 +94,8 @@ result|`hex string`|65-byte singature in hex-string format|`6cc47faa3778d15efeb4
 #### Sign hash of transaction
 
 This request is suited best for advanced users who are eager to work on a low level. You should have knowledge of how to calculate hash of transaction, given the type of blockchain, and know the type of signature and its packaging.
+
+**NB:** Please remember that you need to **insert your own key name** in the parameters when copying the requests!
 
 ###### JSON Request
 ```javascript
@@ -153,6 +157,8 @@ result|`JSON array of strings`|list of key names|```"my key@47f926e22f376478","m
 
 #### Calculate public key from private key
 
+**NB:** Please remember that you need to **insert your own key name** in the parameters when copying the requests!
+
 ###### JSON Request
 ```javascript
 { 
@@ -211,7 +217,10 @@ result|`bool`|bool result|`true`
 
 #### Unlock private key
 Unlock your key when you are ready to use it. It will stay active for a certain time which you can specify under ‘set_unlock_time’ command (see below). The active mode set by ‘set_unlock_time’ command allows to make transactions without entering a passphrase only within the same visit. This is done separately for each particular key.
+
 **NB:** ‘Sign_hex’ and ‘sign_hash’ commands assume implicit unlocking of your keys. 
+
+**NB:** Please remember that you need to **insert your own key name** in the parameters when copying the requests!
 
 ###### JSON Request
 ```javascript
