@@ -12,6 +12,9 @@ Here you  will find some examples of the error messages
 ---|---|---|---
 error|`string`|simple error message|`Error: keyfile could not found by keyname`
 
+```json
+{"error":"Error: keyfile could not found by keyname"}
+```
 
 2. Syntactic error - unsupported symbols. 
 
@@ -19,3 +22,6 @@ error|`string`|simple error message|`Error: keyfile could not found by keyname`
 ---|---|---|---
 error|`string`|simple error message|`Parse Error`
 
+```javascript
+{"error":"Parse Error"}
+```
