@@ -10,6 +10,8 @@ You can integrate **KeyChain** as a service through `pipe` or `websocket` method
 
 Read full [KeyChain Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol) with comprehensive descriptions of JSON requests broken down into simple commands and parameters. 
 
+The section [KeyChain sample commands](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-sample-commands) gives you a shortcut to interacting with KeyChain since there you can find only the examples of the commands with short descriptions.
+
 You can find the detailed technical specification of the KeyChain system below if you refer to [Three security layers of KeyChain](#three-security-layers-of-keychain) section. 
 
 ## About KeyChain security
