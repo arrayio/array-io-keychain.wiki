@@ -85,4 +85,4 @@ keychain.stdin.write(JSON.stringify(lockCommand));
 
 keychain.stdin.write(JSON.stringify(signCommand));
 ``` 
-For descriptions of all the commands and parameters, see [KeyChain API](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol).
+For descriptions of all the commands and parameters, see [KeyChain Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol).
