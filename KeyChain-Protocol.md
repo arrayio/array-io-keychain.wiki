@@ -40,9 +40,9 @@ cipher|```string```|Specifies encryption type (we use ```aes```) and the size of
 
 When you pass a short key name in the create command, you get an exended name which consists of the prefix and first 8 bytes of the hash. After that, you will need to pass it as a value for the ```keyname``` parameter.
 
-```javascript
-{"result":"my_key@f9a1554e3f5e30c8"}
-```
+**Field name**|**Type**|**Description**|**Value example**
+---|---|---|---
+result|`string`|extended key name|`my_key@f9a1554e3f5e30c8`
 
 #### Sign transaction in hex format
 
@@ -73,12 +73,9 @@ blockchain_type|```string```|Inserts the name of blockchain you’re using. Poss
 keyname|```string```|Inserts the mnemonic label of your key|```my_key@f9a1554e3f5e30c8``` 
 
 ###### Response example
-
-65-byte singature in hex-string format
-
-```javascript
-{"result":"6cc47faa3778d15efeb470cd4154fdceb80633beaed15f0816d93951ffd7629a5fae3fe83c030f5f8a0cea82c1907f85418b93e820ea3b043c116053afae20a300"}
-```
+**Field name**|**Type**|**Description**|**Value example**
+---|---|---|---
+result|`hex string`|65-byte singature in hex-string format|`6cc47faa3778d15efeb470cd4154fdceb80633beaed15f0816d93951ffd7629a5fae3fe83c030f5f8a0cea82c1907f85418b93e820ea3b043c116053afae20a300`
 
 #### Sign hash of transaction
 
@@ -105,12 +102,9 @@ sign-type |```string```|Customizes the way secp256 library is used by choosing o
 hash |```string```|Hash calculated from the transaction. It can be the result of the first calculation or the second - depending on the type of the blockchain. For example, Bitcoin uses two calculations: to sign a bitcoin transaction you need to transmit the final (second) hash. Ethereum and Array make only one calculation to get the hash.|```fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1```keyname|```string```|Inserts the mnemonic label of your key|```my_key@f9a1554e3f5e30c8``` 
 
 ###### Response example
-
-65-byte signature in hex format
-
-```javascript
-{"result":"62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01"}
-```
+**Field name**|**Type**|**Description**|**Value example**
+---|---|---|---
+result|`hex string`|65-byte signature in hex format|`62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01`
 
 #### List all key names
 
@@ -128,10 +122,9 @@ list
 -
 
 ###### Response example
-
-```javascript
-{"result":["my_key@47f926e22f376478","my_key@e67871253c263de0","my_key@e755d5b98b6ed747","my_key@f9a1554e3f5e30c8"]}
-```
+**Field name**|**Type**|**Description**|**Value example**
+---|---|---|---
+result|`JSON array of strings`|list of key names|```my key@47f926e22f376478","my  key@e67871253c263de0","my key@e755d5b98b6ed747","my key@f9a1554e3f5e30c8"```
 
 #### Calculate public key from private key
 
@@ -154,10 +147,9 @@ keyname|```string```|Inserts the name of the key from which you want to calculat
 
 ###### Response example
 64-byte public key. The length of the public key depends on the type of the blockchain. For example, in Ethereum, the length of a public key is 64 bytes.
-
-```javascript
-{"result":"a7aea4bd112706655cb7014282d2a54658924e69c68f5a54f2cd5f35c6fcba9b610d6ae8549f960ae96e23ffc017f305c1d8664978c8ba8a1cc656fd9d068ef5"}
-```
+**Field name**|**Type**|**Description**|**Value example**
+---|---|---|---
+result|`hex string`|64-byte public key. The length of the public key depends on the type of the blockchain. For example, in Ethereum, the length of a public key is 64 bytes.|`a7aea4bd112706655cb7014282d2a54658924e69c68f5a54f2cd5f35c6fcba9b610d6ae8549f960ae96e23ffc017f305c1d8664978c8ba8a1cc656fd9d068ef5`
 
 #### Lock all unlocked keys 
 This command protects you from any hostile intervention into the KeyChain while you have left your computer without supervision.
@@ -173,10 +165,10 @@ lock
 ###### Query parameters
 -
 ###### Response example
+**Field name**|**Type**|**Description**|**Value example**
+---|---|---|---
+result|`bool`|bool result|`true`
 
-```javascript
-{"result":true}
-```
 
 #### Unlock private key
 Unlock your key when you are ready to use it. It will stay active for a certain time which you can specify under ‘set_unlock_time’ command (see below). The active mode set by ‘set_unlock_time’ command allows to make transactions without entering a passphrase only within the same visit. This is done separately for each particular key.
@@ -202,10 +194,10 @@ unlock
 keyname|```string```|Inserts the name of the key you want to unlock|```my_key@f9a1554e3f5e30c8```
 
 ###### Response example
+**Field name**|**Type**|**Description**|**Value example**
+---|---|---|---
+result|`bool`|bool result|`true`
 
-```javascript
-{"result":true}
-```
 
 #### Set active timeout 
 
@@ -232,10 +224,10 @@ set_unlock_time
 seconds|```integer```|Specifies the time of active key mode in seconds|```300```
 
 ###### Response example
+**Field name**|**Type**|**Description**|**Value example**
+---|---|---|---
+result|`bool`|bool result|`true`
 
-```javascript
-{"result":true}
-```
 
 #### Error examples
 
