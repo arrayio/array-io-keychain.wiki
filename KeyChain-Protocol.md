@@ -146,7 +146,9 @@ public_key
 keyname|```string```|Inserts the name of the key from which you want to calculate|```my_key@f9a1554e3f5e30c8```
 
 ###### Response example
+
 64-byte public key. The length of the public key depends on the type of the blockchain. For example, in Ethereum, the length of a public key is 64 bytes.
+
 **Field name**|**Type**|**Description**|**Value example**
 ---|---|---|---
 result|`hex string`| 64-byte public key |`a7aea4bd112706655cb7014282d2a54658924e69c68f5a54f2cd5f35c6fcba9b610d6ae8549f960ae96e23ffc017f305c1d8664978c8ba8a1cc656fd9d068ef5`
