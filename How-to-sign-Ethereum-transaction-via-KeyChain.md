@@ -1,7 +1,7 @@
 
 Here you can find instruction how to sign Ethereum transaction with KeyChain
 
-1. Download and install KeyChain for [MacOs](https://github.com/arrayio/array-io-keychain/releases/tag/0.5)
+1. Download and install KeyChain for [MacOs](https://github.com/arrayio/array-io-keychain/releases/download/0.6/Keychain.Installer.zip)
 
 2. Generate the key 
 
