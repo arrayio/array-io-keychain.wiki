@@ -9,7 +9,7 @@ Connect your WebSocket implementation to `http://localhost:16384/`.
 
 #### Demo page
 
-[Here](https://github.com/arrayio/array-io-keychain/blob/master/docs/demo/index.html) you will find a demo page that connects to WebSocket. This page will be automatically installed together with the KeyChain.
+[Here](https://github.com/arrayio/array-io-keychain/tree/master/docs/demo) you will find a demo page that connects to WebSocket. This page will be automatically installed together with the KeyChain.
 
 ## Message format
 
