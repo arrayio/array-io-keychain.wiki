@@ -55,8 +55,8 @@ If you need help fixing the bugs, please do not hesitate to contact us:
 
 - [Telegram](https://t.me/arrayio)
 
-- [Stackoverflow] (https://stackoverflow.com/users/10429540/array-io)
+- [Stackoverflow](https://stackoverflow.com/users/10429540/array-io)
 
-Or you can write us an email to support@array.io
+- Or you can write us an email to support@array.io
 
 We are always happy to hear from you!
