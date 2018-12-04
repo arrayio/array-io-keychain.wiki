@@ -17,6 +17,21 @@ On this [demo page](https://arrayio.github.io/array-io-keychain/demo/) you can t
 
 Each WebSocket API message is a JSON serialized object containing a command with the corresponding parameters.
 
+For example, here is a request for generating keys: 
+
+```javascript
+{
+  "command": "create",
+  "params":
+   {
+      "keyname": "my key",
+      "encrypted": true,
+      "curve": "secp256k1",
+      "cipher": "aes256"
+  }
+}
+```
+
 For full comprehensive descriptions of the commands, acceptable parameters and values, go to the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol). 
 
 ## WebSocket integration guide
