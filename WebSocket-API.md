@@ -15,7 +15,7 @@ On this [demo page](https://arrayio.github.io/array-io-keychain/demo/) you can t
 
 ## Message format
 
-Each WebSocket API message is a JSON serialized object containing a command with the corresponding parameters.
+Each WebSocket API message is a json serialized object containing a command with the corresponding parameters.
 
 For example, here is a request for generating keys: 
 
