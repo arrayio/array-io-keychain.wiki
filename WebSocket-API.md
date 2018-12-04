@@ -114,9 +114,18 @@ You can see if the installation was successful by going to the terminal app, ope
  >cd "C: Program Files\WsKeychain"
  >keychain {"command":"list"}
 ```
-A successful response will 
-```
-{"result":["my key@08515a912d688c2f","my key@551bf194d474d214","my key@f8da1024b08e6e52"]}
+A successful response will take the following format:
+
+###### Response format
+
+**Field name**|**Type**|**Description**|**Value example**
+---|---|---|---
+result|`JSON array of strings`|list of key names|```"my key@47f926e22f376478","my key@e67871253c263de0","my key@e755d5b98b6ed747","my key@f9a1554e3f5e30c8"```
+
+###### Response example
+
+```javascript
+{"result":"my key@47f926e22f376478","my key@e67871253c263de0","my key@e755d5b98b6ed747","my key@f9a1554e3f5e30c8"}
 ```
 
 #### Build a page that connects to WebSocket
