@@ -50,4 +50,8 @@ If you need help fixing the bugs, please do not hesitate to contact us:
 
 [Telegram](https://t.me/arrayio)
 
+Stackoverflow
 
+Or you can write us an email to support@array.io
+
+We are always happy to hear from you!
