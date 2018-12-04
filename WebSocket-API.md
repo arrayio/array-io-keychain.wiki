@@ -78,7 +78,7 @@ In case of an error, the resulting answer will carry an error attribute and a de
 
 Before you proceed with the integration, you need to download and [install KeyChain](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides). 
 
-#### Check in the web
+#### Test in the web
 
 After installing KeyChain, open the browser and connect to the demo page via http://localhost:16384/. 
 
@@ -106,11 +106,26 @@ If the installation was not successful, you will not be able to connect to this 
 
 - Or you can write us an email to support@array.io
 
-#### Check in the CLI
+#### Test from a terminal application:
 
-You can see if the installation was successful by going to the CLI and proceeding through the following steps:
+You can see if the installation was successful by going to the terminal app, opening KeyChain and trying one of the commands that you can take from the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol):
 
+```
+ >cd "C: Program Files\WsKeychain"
+ >keychain {"command":"list"}
+```
+A successful response will 
+```
+{"result":["my key@08515a912d688c2f","my key@551bf194d474d214","my key@f8da1024b08e6e52"]}
+```
 
+#### Build a page that connects to WebSocket
+
+[Here](https://github.com/arrayio/array-io-keychain/blob/master/docs/demo/index.html) you will find an example of how to build a web-page that connects to WebSocket.
+
+Save this to the folder  where you will be running the `websocket` command.
+
+Open this page via localhost: `http://localhost:16384/`
 
 ----
 You can find the code for the demo page and the page itself up in the [Demo pages in JavaScript](#demo-pages-in-javascript) section.
