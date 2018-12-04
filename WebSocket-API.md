@@ -9,9 +9,9 @@ Connect your WebSocket implementation to `http://localhost:16384/`.
 
 ## Demo page in JavaScript
 
-[Here](https://github.com/arrayio/array-io-keychain/tree/master/docs/demo) you will find the **code** of the demo page that connects to WebSocket. This page will be automatically installed together with the KeyChain.
+[Here](https://gist.github.com/cypherpunk99/3e1314f8cc62cd675fa5c8f7bbe97923) you will find the **code** of the demo page for signing transactions. It will be automatically installed together with the KeyChain.
 
-On this [demo page](https://arrayio.github.io/array-io-keychain/demo/) you can test the KeyChain commands.
+On this [demo page](https://arrayio.github.io/array-io-keychain/eth_signer/) you can try out Ethereum transactions with KeyChain.
 
 ## Message format
 
