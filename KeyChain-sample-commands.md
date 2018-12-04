@@ -22,7 +22,7 @@ Please remember that you need to **insert your own key name** in the parameters 
 
 Parameters `curve` and `cipher` are saved in the key file during creation. Later, when the key file is used, compatibility of `curve` with `kind` is compared during `sign`, `public_key` commands, etc.
 
-List values of blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
+Possible values for blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
 
 
 ### `Sign_hex` command
