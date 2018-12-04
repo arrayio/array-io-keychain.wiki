@@ -9,7 +9,9 @@ Connect your WebSocket implementation to `http://localhost:16384/`.
 
 ## Demo page in JavaScript
 
-[Here](https://github.com/arrayio/array-io-keychain/tree/master/docs/demo) you will find a demo page that connects to WebSocket. This page will be automatically installed together with the KeyChain.
+[Here](https://github.com/arrayio/array-io-keychain/tree/master/docs/demo) you will find the **code** of the demo page that connects to WebSocket. This page will be automatically installed together with the KeyChain.
+
+On this [demo page](https://arrayio.github.io/array-io-keychain/demo/) you can test the KeyChain commands.
 
 ## Message format
 
@@ -55,3 +57,4 @@ Before you proceed with the integration, you need to download and [install KeyCh
 
 After installing KeyChain, connect to http://localhost:16384/. When the connection is established, you will see the KeyChain page.
 
+You can find the code for the demo page and the page itself up in the [Demo page in JavaScript](#demo-page-in-javascript) section.
