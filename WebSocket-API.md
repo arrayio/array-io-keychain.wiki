@@ -11,15 +11,15 @@ Connect your WebSocket implementation to `http://localhost:16384/`.
 
 #### For testing the KeyChain commands
 
-On this [demo page](https://arrayio.github.io/array-io-keychain/demo/) you can test all the KeyChain commands.
+- On this [demo page](https://arrayio.github.io/array-io-keychain/demo/) you can test all the KeyChain commands.
 
-[Here](https://github.com/arrayio/array-io-keychain/tree/master/docs/demo) you will find the **code** of the KeyChain demo page. It will be automatically installed together with the KeyChain.
+- [Here](https://github.com/arrayio/array-io-keychain/tree/master/docs/demo) you will find the **code** of the KeyChain demo page. It will be automatically installed together with the KeyChain.
 
 #### For signing transactions
 
-[Here](https://arrayio.github.io/array-io-keychain/eth_signer/) you can try out signing Ethereum transactions with KeyChain.
+- [Here](https://arrayio.github.io/array-io-keychain/eth_signer/) you can try out signing Ethereum transactions with KeyChain.
 
-You can find an example of the code [here](https://gist.github.com/cypherpunk99/3e1314f8cc62cd675fa5c8f7bbe97923).
+- You can find an example of the code [here](https://gist.github.com/cypherpunk99/3e1314f8cc62cd675fa5c8f7bbe97923).
 
 ## Message format
 
