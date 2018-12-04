@@ -4,7 +4,11 @@ Download KeyChain and run the graphic installer for [Windows](#windows) or [MacO
 
 ## MacOs
 
-Download MacOs installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.6/Keychain.Installer.zip).
+###### System requirements
+
+MacOs 10.12 or newer.
+
+###### Download MacOs installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.6/Keychain.Installer.zip).
 
 Follow the steps of the graphic installer. 
 1. Click "next" to start installation
