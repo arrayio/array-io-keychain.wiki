@@ -7,6 +7,8 @@ You can integrate **KeyChain** into your project as a service through ```pipe```
 
 For simple installation tutorials for Windows, MacOs, and Linux go to [Installation guides](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides). 
 
+#### Test the KeyChain commands on the demo page [here](https://arrayio.github.io/array-io-keychain/demo/).
+
 You can find error descriptions in the [Troubleshooting](https://github.com/arrayio/array-io-keychain/wiki/Troubleshooting) section.
 
 ## Protocol
