@@ -94,7 +94,7 @@ If you click on one of the commands on the left panel, you will see its json req
 
 2. Something went wrong
 
-If the installation was not successful, you will not be able to connect to this page. You will see an error message saying "This site can't be reached". You should try to remove the KeyChain software and install it again. If this does not work, contact us via:
+Contact us via:
 
 - [Twitter](https://twitter.com/ProjectArray)
 
