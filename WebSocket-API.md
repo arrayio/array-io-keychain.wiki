@@ -38,10 +38,7 @@ $ wscat -c ws://127.0.0.1:16384
 The API will return a properly JSON formated response carrying the same id as the request to distinguish subsequent calls.
 
 ```json
-{
- "id":1,
- "result":  ..data..
-}
+{"result":  ..data..}
 ```
 
 #### Errors
