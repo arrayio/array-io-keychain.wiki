@@ -4,7 +4,7 @@ Download KeyChain and run the graphic installer for [Windows](#windows) or [MacO
 
 #### System requirements
 
-MacOs 10.12 or newer.
+- MacOs 10.12 or newer.
 
 #### Download MacOs installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.7/KeyChain.Installer.v0.7.zip).
 
@@ -33,7 +33,7 @@ Follow the steps of the graphic installer.
 
 #### System requirements
 
-Windows 7 or newer.
+- Windows 7 or newer.
 
 Run the installer and follow the steps. 
 
