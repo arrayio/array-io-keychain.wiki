@@ -45,21 +45,11 @@ The API will return a properly JSON formated response carrying the same id as th
 ```
 
 #### Errors
-In case of an error, the resulting answer will carry an error attribute and a detailed description:
 
-```json
-{
-  "id": 0
-  "error": {
-    "data": {
-      "code": error-code,
-      "name": " .. name of exception .."
-      "message": " .. message of exception ..",
-      "stack": [ .. stack trace .. ],
-    },
-    "code": 1,
-  },
-}
+In case of an error, the resulting answer will carry an error attribute and a description in human-readable format:
+
+```javascript
+{"error":"Error: keyfile could not found by keyname"}
 ```
 
 ### JavaScript integration example
