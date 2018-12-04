@@ -52,9 +52,9 @@ Possible values for blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`
   }
 }
 ```
-Parameter sign_type determines the signature structure and whether the signature is canonical.
+Parameter `sign_type` determines the signature structure and whether the signature is canonical.
 
-List of values sign_type:
+Possible values for `sign_type`:
 - `VRS_canonical` ,
 - `RSV_noncanonical` - default value.
 
