@@ -78,7 +78,9 @@ In case of an error, the resulting answer will carry an error attribute and a de
 
 Before you proceed with the integration, you need to download and [install KeyChain](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides). 
 
-After installing KeyChain, open the browser and connect to http://localhost:16384/. 
+#### Check in the web
+
+After installing KeyChain, open the browser and connect to the demo page via http://localhost:16384/. 
 
 1. Success scenario
 
@@ -103,6 +105,11 @@ If the installation was not successful, you will not be able to connect to this 
 - [Stackoverflow](https://stackoverflow.com/users/10429540/array-io)
 
 - Or you can write us an email to support@array.io
+
+#### Check in the CLI
+
+You can see if the installation was successful by going to the CLI and proceeding through the following steps:
+
 
 
 ----
