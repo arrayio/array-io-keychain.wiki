@@ -69,8 +69,6 @@ Run the installer and follow the steps.
 
 **Coming soon**
 
-Coming soon
-
 ----
 
 After successful installation you will be returned to the web page or app you started from. The WebSocket server will be ready to work.
