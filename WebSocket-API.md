@@ -96,4 +96,4 @@ If the installation was not successful, you will experience problems connecting 
 
 ![prtscr](https://github.com/arrayio/array-io-keychain/blob/master/img/wrong%20demo.png)
 
-You can find the code for the demo page and the page itself up in the [Demo page in JavaScript](#demo-page-in-javascript) section.
+You can find the code for the demo page and the page itself up in the [Demo pages in JavaScript](#demo-pages-in-javascript) section.
