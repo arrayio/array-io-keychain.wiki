@@ -92,8 +92,18 @@ If you click on one of the commands on the left panel, you will see its json req
 
 2. Something went wrong
 
-If the installation was not successful, you will experience problems connecting to the KeyChain page correctly. It will have white background instead of a green one and - most importantly - you will not be able to see responses in the "Response" box below.
+If the installation was not successful, you will not be able to connect to this page. You will see an error message saying "This site can't be reached". You should try to remove the KeyChain software and install it again. If this does not work, contact us via:
 
-![prtscr](https://github.com/arrayio/array-io-keychain/blob/master/img/wrong%20demo.png)
+- [Twitter](https://twitter.com/ProjectArray)
 
+- [Facebook](https://www.facebook.com/Array.IO/)
+
+- [Telegram](https://t.me/arrayio)
+
+- [Stackoverflow](https://stackoverflow.com/users/10429540/array-io)
+
+- Or you can write us an email to support@array.io
+
+
+----
 You can find the code for the demo page and the page itself up in the [Demo pages in JavaScript](#demo-pages-in-javascript) section.
