@@ -1,5 +1,3 @@
-# Installation guides
-
 Download KeyChain and run the graphic installer for [Windows](#windows) or [MacOs](#macos). [Linux](#linux) installer is coming soon.
 
 ## MacOs
