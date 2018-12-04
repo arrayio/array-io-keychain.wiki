@@ -11,7 +11,7 @@ Connect your WebSocket implementation to `http://localhost:16384/`.
 
 [Here](https://gist.github.com/cypherpunk99/3e1314f8cc62cd675fa5c8f7bbe97923) you will find the **code** of the demo page for signing transactions. It will be automatically installed together with the KeyChain.
 
-On this [demo page](https://arrayio.github.io/array-io-keychain/eth_signer/) you can try out Ethereum transactions with KeyChain.
+On this [demo page](https://arrayio.github.io/array-io-keychain/eth_signer/) you can try out signing Ethereum transactions with KeyChain.
 
 ## Message format
 
