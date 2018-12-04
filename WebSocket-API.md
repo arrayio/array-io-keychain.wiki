@@ -7,13 +7,13 @@
 
 Connect your WebSocket implementation to `http://localhost:16384/`.
 
-## Demo page in JavaScript
+## Demo pages in JavaScript
 
 #### For testing commands
 
-[Here](https://github.com/arrayio/array-io-keychain/tree/master/docs/demo) you will find the **code** of the KeyChain demo page. It will be automatically installed together with the KeyChain.
-
 On this [demo page](https://arrayio.github.io/array-io-keychain/demo/) you can test all the KeyChain commands.
+
+[Here](https://github.com/arrayio/array-io-keychain/tree/master/docs/demo) you will find the **code** of the KeyChain demo page. It will be automatically installed together with the KeyChain.
 
 #### For signing transactions
 
