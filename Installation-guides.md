@@ -65,7 +65,7 @@ Run the installer and follow the steps.
 
 - Debian 9 or newer
 
-- Linux mint 18.3 or newer
+- Linux Mint 18.3 or newer
 
 **Coming soon**
 
