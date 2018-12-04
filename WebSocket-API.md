@@ -9,7 +9,7 @@ Connect your WebSocket implementation to `http://localhost:16384/`.
 
 ## Demo pages in JavaScript
 
-#### For testing commands
+#### For testing the KeyChain commands
 
 On this [demo page](https://arrayio.github.io/array-io-keychain/demo/) you can test all the KeyChain commands.
 
