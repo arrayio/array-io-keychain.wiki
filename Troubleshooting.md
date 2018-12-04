@@ -49,13 +49,13 @@ For Windows, log file will be located in the same directory as KeyChain:
  
 If you need help fixing the bugs, please do not hesitate to contact us:
 
-[Twitter](https://twitter.com/ProjectArray)
+- [Twitter](https://twitter.com/ProjectArray)
 
-[Facebook](https://www.facebook.com/Array.IO/)
+- [Facebook](https://www.facebook.com/Array.IO/)
 
-[Telegram](https://t.me/arrayio)
+- [Telegram](https://t.me/arrayio)
 
-Stackoverflow
+- [Stackoverflow] (https://stackoverflow.com/users/10429540/array-io)
 
 Or you can write us an email to support@array.io
 
