@@ -15,7 +15,7 @@ You can find error descriptions in the [Troubleshooting](https://github.com/arra
 --------------------------------------------------------------------------------------------------------------------------------
 #### Generate a key pair
  
-###### JSON request
+###### JSON Request
 ```javascript
 {
   "command": "create",
