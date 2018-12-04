@@ -111,8 +111,9 @@ Contact us via:
 You can see if the installation was successful by going to the terminal app, opening KeyChain and trying one of the commands that you can take from the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol):
 
 ```
- >cd "C: Program Files\WsKeychain"
- >keychain {"command":"list"}
+c:\Users\User-1>cd "C: Program Files\WsKeychain"
+c:\Program Files\WSKeychain>keychain 
+{"command":"list"}
 ```
 A successful response will take the following format:
 
