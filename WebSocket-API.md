@@ -47,7 +47,7 @@ The API will return a properly JSON formated response carrying the same id as th
 
 In case of an error, the resulting answer will carry an error attribute and a description in human-readable format:
 
-```javascript
+```json
 {"error":"Error: keyfile could not found by keyname"}
 ```
 
