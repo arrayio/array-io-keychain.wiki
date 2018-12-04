@@ -84,7 +84,7 @@ If you click on one of the commands on the left panel, you will see its json req
 
 2. Something went wrong
 
-If the installation was not successful, you will experience problem connecting to the KeyChain page correctly. It will have white background instead of a green one and - most importantly - you will not be able to see responses in the "Response" box below.
+If the installation was not successful, you will experience problems connecting to the KeyChain page correctly. It will have white background instead of a green one and - most importantly - you will not be able to see responses in the "Response" box below.
 
 ![prtscr](https://github.com/arrayio/array-io-keychain/blob/master/img/wrong%20demo.png)
 
