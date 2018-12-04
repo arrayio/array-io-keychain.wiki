@@ -9,9 +9,9 @@ Connect your WebSocket implementation to `http://localhost:16384/`.
 
 ## Demo page in JavaScript
 
-[Here](https://gist.github.com/cypherpunk99/3e1314f8cc62cd675fa5c8f7bbe97923) you will find the **code** of the demo page for signing transactions. It will be automatically installed together with the KeyChain.
+[Here](https://github.com/arrayio/array-io-keychain/tree/master/docs/demo) you will find the **code** of the KeyChain demo page. It will be automatically installed together with the KeyChain.
 
-On this [demo page](https://arrayio.github.io/array-io-keychain/eth_signer/) you can try out signing Ethereum transactions with KeyChain.
+On this [demo page](https://arrayio.github.io/array-io-keychain/demo/) you can test all the KeyChain commands.
 
 ## Message format
 
@@ -70,6 +70,22 @@ In case of an error, the resulting answer will carry an error attribute and a de
 
 Before you proceed with the integration, you need to download and [install KeyChain](https://github.com/arrayio/array-io-keychain/wiki/Installation-guides). 
 
-After installing KeyChain, connect to http://localhost:16384/. When the connection is established, you will see the KeyChain page.
+After installing KeyChain, open the browser and connect to http://localhost:16384/. 
+
+1. Success scenario
+
+When the connection is established, you will see the following KeyChain page:
+
+![prtscr](https://github.com/arrayio/array-io-keychain/blob/master/img/right_demo1.jpg)
+
+If you click on one of the commands on the left panel, you will see its json request and response in the white boxes below:
+
+![prtscr](https://github.com/arrayio/array-io-keychain/blob/master/img/right_demo2.jpg)
+
+2. Something went wrong
+
+If the installation was not successful, you will experience problem connecting to the KeyChain page correctly. It will have white background instead of a green one and - most importantly - you will not be able to see responses in the "Response" box below.
+
+![prtscr](https://github.com/arrayio/array-io-keychain/blob/master/img/wrong%20demo.png)
 
 You can find the code for the demo page and the page itself up in the [Demo page in JavaScript](#demo-page-in-javascript) section.
