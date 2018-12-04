@@ -2,6 +2,7 @@ If you receive an error message, then the request could not be successfully proc
 
 ## Error Handling
 
+In case of an error, the resulting answer will carry an error attribute and a description in human-readable form.
 All errors have the following format: ```name``` and ```description```.
 
 Here you will find some examples of the error messages.
