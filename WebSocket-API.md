@@ -5,7 +5,7 @@
 - JavaScript/HTML
 - etc
 
-Connect your WebSocket implementation to `http://localhost:16384/`.
+Install KeyChain and connect to the demo page here `http://localhost:16384/`.
 
 ## Demo pages in JavaScript
 
@@ -82,8 +82,6 @@ Before you proceed with the integration, you need to download and [install KeyCh
 
 After installing KeyChain, open the browser and connect to the demo page via http://localhost:16384/. 
 
-1. If you are using **Windows**
-
 When the connection is established, you will see the following KeyChain page:
 
 ![prtscr](https://github.com/arrayio/array-io-keychain/blob/master/img/right_demo1.jpg)
@@ -91,24 +89,6 @@ When the connection is established, you will see the following KeyChain page:
 If you click on one of the commands on the left panel, you will see its json request and response in the white boxes below:
 
 ![prtscr](https://github.com/arrayio/array-io-keychain/blob/master/img/right_demo2.jpg)
-
-2. If you are using **MacOs**
-
-After connecting to localhost, you will see the following page:
-
-![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket1.png)
-
-Click on the tick to the left of the address bar to activate the window.
-
-![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket2.png)
-
-To start working (e.g. to test the commands), you will need to create a passphrase for your key.
-
-![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket3.png)
-
-Then you can send one of the commands that you can find in the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol) to see how it works.
-
-![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket4.png)
 
 #### Test from a terminal application:
 
