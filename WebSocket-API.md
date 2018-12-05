@@ -110,7 +110,9 @@ Then you can send one of the commands that you can find in the [Protocol](https:
 
 ![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket4.png)
 
+If the request was successfully proccessed, you will see the result:
 
+![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket_res.png)
 
 #### Test from a terminal application:
 
