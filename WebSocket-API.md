@@ -82,7 +82,7 @@ Before you proceed with the integration, you need to download and [install KeyCh
 
 After installing KeyChain, open the browser and connect to the demo page via http://localhost:16384/. 
 
-1. Success scenario
+1. If you are using **Windows**
 
 When the connection is established, you will see the following KeyChain page:
 
@@ -92,19 +92,25 @@ If you click on one of the commands on the left panel, you will see its json req
 
 ![prtscr](https://github.com/arrayio/array-io-keychain/blob/master/img/right_demo2.jpg)
 
-2. Something went wrong
+2. If you are using **MacOs**
 
-Contact us via:
+After connecting to localhost, you will see the following page:
 
-- [Twitter](https://twitter.com/ProjectArray)
+![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket1.png)
 
-- [Facebook](https://www.facebook.com/Array.IO/)
+Click on the tick to the left of the address bar to activate the window.
 
-- [Telegram](https://t.me/arrayio)
+![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket2.png)
 
-- [Stackoverflow](https://stackoverflow.com/users/10429540/array-io)
+To start working (e.g. to test the commands), you will need to create a passphrase for your key.
 
-- Or you can write us an email to support@array.io
+![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket3.png)
+
+Then you can send one of the commands that you can find in the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol) to see how it works.
+
+![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket4.png)
+
+
 
 #### Test from a terminal application:
 
