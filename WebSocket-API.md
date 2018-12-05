@@ -110,10 +110,6 @@ Then you can send one of the commands that you can find in the [Protocol](https:
 
 ![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket4.png)
 
-If the request was successfully proccessed, you will see the result:
-
-![img](https://github.com/arrayio/array-io-keychain/blob/master/img/websocket_res.png)
-
 #### Test from a terminal application:
 
 You can see if the installation was successful by going to the terminal app, opening KeyChain and trying one of the commands that you can take from the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol):
