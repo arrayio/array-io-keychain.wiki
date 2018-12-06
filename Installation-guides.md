@@ -1,12 +1,12 @@
-Download KeyChain and run the graphic installer for [Windows](#windows) or [MacOs](#macos). [Linux](#linux) installer is coming soon.
+Download KeyChain and run the graphic installer for [Windows](#windows) or [macOS](#macos). [Linux](#linux) installer is coming soon.
 
-## MacOs
+## macOS
 
 #### System requirements
 
-- MacOs 10.12 or newer.
+- macOS 10.12 or newer.
 
-#### Download MacOs installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.8/KeyChain.Installer.v0.8.zip).
+#### Download macOS installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.8/KeyChain.Installer.v0.8.zip).
 
 Follow the steps of the graphic installer. 
 1. Click "next" to start installation
