@@ -7,7 +7,9 @@
 
 You can integrate **KeyChain** as a service through `pipe` or `websocket` methods. 
 
-- For quick step-by-step guides, see [Pipe integration guide](https://github.com/arrayio/array-io-keychain/wiki/Pipe-API) and [WebSocket integration guide](https://github.com/arrayio/array-io-keychain/wiki/WebSocket-API) that you can find in the corresponding API. 
+- See [How to sign Ethereum transaction via KeyChain](https://github.com/arrayio/array-io-keychain/wiki/How-to-sign-Ethereum-transaction-via-KeyChain) section to get strait to signing transactions.
+
+- For quick step-by-step guides, see [Pipe integration guide](https://github.com/arrayio/array-io-keychain/wiki/Pipe-API#pipe-integration-guide) and [WebSocket integration guide](https://github.com/arrayio/array-io-keychain/wiki/WebSocket-API#websocket-integration-guide) that you can find in the corresponding API. 
 
 - To get a detailed tutorial on how to install KeyChain, go to installation guides for [Windows](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Windows), [macOS](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-macOS), and [Linux](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Linux).
 
@@ -16,3 +18,7 @@ You can integrate **KeyChain** as a service through `pipe` or `websocket` method
 - The section [KeyChain sample commands](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-sample-commands) gives you a shortcut to interacting with KeyChain. There you can find only the examples of the commands with short descriptions.
 
 - To learn more about how KeyChain ensures high level of security, go to [Security](https://github.com/arrayio/array-io-keychain/wiki/Security) section.
+
+- [Troubleshooting](https://github.com/arrayio/array-io-keychain/wiki/Troubleshooting) will help you deal with errors and solve other problems that may occur while using KeyChain.
+
+- In [Useful reference](https://github.com/arrayio/array-io-keychain/wiki/Useful-reference), you can find external links to useful materials on security, key storage, and cryptography.
