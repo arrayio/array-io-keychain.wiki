@@ -8,7 +8,7 @@
 Follow the steps of the graphic installer. 
 1. Click "next" to start installation
 
-![text](https://github.com/arrayio/array-io-keychain/blob/master/img/keychain%20mac.png)
+![text](https://github.com/arrayio/array-io-keychain/blob/master/img/6.png)
 
 2. Choose a folder and click "next"
 
