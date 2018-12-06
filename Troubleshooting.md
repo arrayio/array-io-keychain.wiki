@@ -37,7 +37,7 @@ error|`string`|simple error message|`Parse Error`
 
 If you are experiencing any trouble working with KeyChain, here you can find locations of the log files:
 
-For MacOs and Linux:
+For macOS and Linux:
 
 ```/var/keychain/logs```
 
