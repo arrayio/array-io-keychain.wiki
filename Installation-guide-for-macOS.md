@@ -3,7 +3,7 @@
 
 - macOS 10.12 or newer.
 
-## Download macOS installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.8/KeyChain.Installer.v0.8.zip).
+## Download macOS installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.9/KeyChain.Installer.v0.9.app.zip).
 
 Follow the steps of the graphic installer. 
 1. Click "next" to start installation
