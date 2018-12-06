@@ -11,7 +11,7 @@ You can integrate **KeyChain** as a service through `pipe` or `websocket` method
 
 - For quick step-by-step guides, see [Pipe integration guide](https://github.com/arrayio/array-io-keychain/wiki/Pipe-API#pipe-integration-guide) and [WebSocket integration guide](https://github.com/arrayio/array-io-keychain/wiki/WebSocket-API#websocket-integration-guide) that you can find in the corresponding API. 
 
-- To get a detailed tutorial on how to install KeyChain, go to installation guides for [Windows](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Windows), [macOS](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-macOS), and [Linux](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Linux).
+- To get a detailed tutorial on how to install KeyChain, go to installation guides for [macOS](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-macOS), [Windows](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Windows), and [Linux](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Linux).
 
 - Read full [KeyChain Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol) with comprehensive descriptions of json requests broken down into simple commands and parameters. 
 
