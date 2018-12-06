@@ -4,7 +4,7 @@ For detailed description of the process, see [Three security layers](https://git
 
 ## Message format
 
-Each Pipe API message is a JSON serialized object containing a command with the corresponding parameters.
+Each Pipe API message is a json serialized object containing a command with the corresponding parameters.
 
 For full comprehensive descriptions of the commands, acceptable parameters and values, go to the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol).
 
