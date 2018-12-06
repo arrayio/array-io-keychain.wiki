@@ -5,7 +5,7 @@
 - JavaScript/HTML
 - etc
 
-Install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-macOS), [Windows](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Windows), or [Linux](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Linux) and connect to the demo page here `http://localhost:16384/`.
+Install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.9/KeyChain.Installer.v0.9.app.zip), Windows, or Linux and connect to the demo page here `http://localhost:16384/`.
 
 ## Demo pages in JavaScript
 
