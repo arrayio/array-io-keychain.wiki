@@ -5,7 +5,7 @@
 
 **KeyChain** is a standalone app for signing transactions and generating key pairs. 
 
-Go to [README](https://github.com/arrayio/array-io-keychain/blob/master/README.md) to get acquainted with KeyChain and see how to get started fast and easy.
+#### Go to [README](https://github.com/arrayio/array-io-keychain/blob/master/README.md) to get acquainted with KeyChain and see how to get started fast and easy.
 
 You can integrate **KeyChain** as a service through `pipe` or `websocket` methods. 
 
