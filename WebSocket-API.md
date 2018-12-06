@@ -5,7 +5,7 @@
 - JavaScript/HTML
 - etc
 
-Install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.9/KeyChain.Installer.v0.9.app.zip), Windows, or Linux and connect to the demo page here `http://localhost:16384/`.
+Install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.9/KeyChain.Installer.v0.9.app.zip), Windows, or Linux and connect to the demo page here http://localhost:16384/.
 
 ## Demo pages in JavaScript
 
@@ -119,7 +119,7 @@ result|`JSON array of strings`|list of key names|```"my key@47f926e22f376478","m
 
 Save this to the folder  where you will be running the `websocket` command.
 
-Open this page via localhost: `http://localhost:16384/`
+Open this page via localhost: http://localhost:16384/
 
 ----
 You can find the code for the demo page and the page itself up in the [Demo pages in JavaScript](#demo-pages-in-javascript) section.
