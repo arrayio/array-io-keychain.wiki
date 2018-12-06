@@ -26,3 +26,8 @@ Run the installer and follow the steps.
 
 ![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/windows6.png)
 
+## Check if the installation was successful
+
+After installation, connect to the demo-page: `http://localhost:16384/` to check if the installation was successful and to test the KeyChain commands. In case everything went well, you will see the following page and you will be able to see responses to the commands in the "Response" box when you click on them.
+
+![img](https://github.com/arrayio/array-io-keychain/blob/master/img/right_demo2.jpg)
