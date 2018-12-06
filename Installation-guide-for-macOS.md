@@ -12,11 +12,11 @@ Follow the steps of the graphic installer.
 
 2. Choose a folder and click "next"
 
-![text](https://github.com/arrayio/array-io-keychain/blob/master/img/keychain%202.png)
+![text](https://github.com/arrayio/array-io-keychain/blob/master/img/5.png)
 
 3. Click "install" for installation to start
 
-![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/keychain%20install.png)
+![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/3%20(2).png)
 
 4. Wait until the setup is done
 
@@ -24,4 +24,4 @@ Follow the steps of the graphic installer.
 
 5. Congratulations! You have installed KeyChain.
 
-![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/keychain%20complete.png)
+![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/2%20(2).png)
