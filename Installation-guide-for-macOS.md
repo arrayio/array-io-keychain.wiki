@@ -20,7 +20,7 @@ Follow the steps of the graphic installer.
 
 4. Wait until the setup is done
 
-![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/keychain%20direct.png)
+![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/1.png)
 
 5. Congratulations! You have installed KeyChain.
 
