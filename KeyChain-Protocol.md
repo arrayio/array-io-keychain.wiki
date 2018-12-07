@@ -261,37 +261,3 @@ result|`bool`|bool result|`true`
 ```javascript
 {"result":"true"}
 ```
-
-#### Set active timeout 
-
-The keys are locked by default. However, you can unlock them for a particular time. This time can be specified under ‘set_unlock_command’. 
-
-```javascript
-{
-  "command": "set_unlock_time"
-  "params":
-  {
-    "seconds": "300"
-  }
-}
-```
-
-###### Command
-
-set_unlock_time
-
-###### Query parameters
-
-**Parameter**|**Type**|**Description**|**Value example**
----|---|---|---
-seconds|```integer```|Specifies the time of active key mode in seconds|```300```
-
-###### Response format
-**Field name**|**Type**|**Description**|**Value example**
----|---|---|---
-result|`bool`|bool result|`true`
-
-###### Response example
-```javascript
-{"result":"true"}
-```
