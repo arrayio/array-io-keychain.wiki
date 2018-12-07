@@ -10,7 +10,7 @@ KeyChain encrypts private keys using AES256 algorithm and stores the keys in an 
 
 ## Three security layers of KeyChain
 
-![Three-layer security](https://github.com/arrayio/array-io-keychain/blob/master/img/Diagram%20Keychain%20fin%201.png)
+![diagram keychain fin 1](https://user-images.githubusercontent.com/34011337/49658582-719acc80-fa53-11e8-97bc-e957ef604075.png)
 
 Apps or websites send requests to the KeyChain through two types of communication - standard I/O streams (mostly called pipes), and the WebSocket. 
 The architecture of the KeyChain software consists of the three independent layers:
