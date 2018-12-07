@@ -69,4 +69,4 @@ You can find an example of the code [here](https://gist.github.com/cypherpunk99/
 
 ### 7. [Check Etherscan](https://ropsten.etherscan.io/address/0x1ba05dad1abe91fdea3afffe9676b59076ce0ece)
 
-![text](https://github.com/arrayio/array-io-keychain/blob/master/img/Screen%20Shot%202018-11-30%20at%2019.19.52.png)
+![screen shot 2018-11-30 at 19 19 52](https://user-images.githubusercontent.com/34011337/49658738-d35b3680-fa53-11e8-9d49-7739492ecab7.png)
