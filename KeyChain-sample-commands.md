@@ -34,8 +34,7 @@ Possible values for blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
     "blockchain_type": "array",
-    "keyname": "my key@be5f6e75878b84ba",
-    "unlock_time": 45 
+    "keyname": "my key@be5f6e75878b84ba"
   }
 }
 ```
@@ -90,8 +89,7 @@ Prefix `RSV`/`VRS` means signature struct:
   "command": "unlock", 
   "params": 
   { 
-    "keyname": "my key@e08a1dee52cc68ee",
-    "unlock_time": 45
+    "keyname": "my key@e08a1dee52cc68ee"
   }
 }
 ```
