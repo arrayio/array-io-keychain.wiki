@@ -19,12 +19,18 @@ You can integrate **KeyChain** as a service through `pipe` or `websocket` method
 
 - To get a detailed tutorial on how to install KeyChain, go to installation guides for [macOS](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-macOS), [Windows](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Windows), and [Linux](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Linux).
 
+#### KeyChain commands
+
 - Read full [KeyChain Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol) with comprehensive descriptions of json requests broken down into simple commands and parameters. 
 
 - The section [KeyChain sample commands](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-sample-commands) gives you a shortcut to interacting with KeyChain. There you can find only the examples of the commands with short descriptions.
 
+- [Troubleshooting](https://github.com/arrayio/array-io-keychain/wiki/Troubleshooting) will help you deal with errors and solve other problems that may occur while using KeyChain.
+
+#### About KeyChain
+
 - To learn more about how KeyChain ensures high level of security, go to [Security](https://github.com/arrayio/array-io-keychain/wiki/Security) section.
 
-- [Troubleshooting](https://github.com/arrayio/array-io-keychain/wiki/Troubleshooting) will help you deal with errors and solve other problems that may occur while using KeyChain.
+- Learn about our our [key features](https://github.com/arrayio/array-io-keychain/wiki/Key-Features).
 
 - In [Useful links](https://github.com/arrayio/array-io-keychain/wiki/Useful-links), you can find external links to useful materials on security, key storage, and cryptography.
