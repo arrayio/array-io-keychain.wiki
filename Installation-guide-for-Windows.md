@@ -12,23 +12,23 @@ Run the installer and follow the steps.
 
 1. Click "next" to prepare installation
 
-![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/windows1.png)
+![windows1](https://user-images.githubusercontent.com/34011337/49658900-2339fd80-fa54-11e8-90e3-6cb662768894.png)
 
 2. Accept the terms of the License and click "next"
 
-![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/windows3.png)
+![windows3](https://user-images.githubusercontent.com/34011337/49658937-2fbe5600-fa54-11e8-8718-21dace52810f.png)
 
 3. Choose a folder, click "next"
 
-![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/windows4.png)
+![windows4](https://user-images.githubusercontent.com/34011337/49658995-4f557e80-fa54-11e8-9997-080e6d768a54.png)
 
 4. Click "install" for installation to start
 
-![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/windows5.png)
+![windows5](https://user-images.githubusercontent.com/34011337/49659042-698f5c80-fa54-11e8-8250-c2d928003e5d.png)
 
 5. Wait until the setup is done
 
-![alt text](https://github.com/arrayio/array-io-keychain/blob/master/img/windows6.png)
+![windows6](https://user-images.githubusercontent.com/34011337/49659069-74e28800-fa54-11e8-8810-7974cd85ae14.png)
 
 ## Check if the installation was successful
 
