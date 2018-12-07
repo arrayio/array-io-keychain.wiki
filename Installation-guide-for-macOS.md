@@ -8,7 +8,7 @@
 Follow the steps of the graphic installer. 
 1. Click "next" to start installation
 
-![text](https://github.com/arrayio/array-io-keychain/blob/master/img/6.png)
+<img width="562" alt="screenshot 2018-12-07 at 14 19 13" src="https://user-images.githubusercontent.com/7316602/49648305-59688480-fa36-11e8-9f89-1dec70d183b6.png">
 
 2. Choose a folder and click "next"
 
