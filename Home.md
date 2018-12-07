@@ -9,6 +9,8 @@
 
 You can integrate **KeyChain** as a service through `pipe` or `websocket` methods. 
 
+- [Contact us](https://github.com/arrayio/array-io-keychain/wiki/Contact) if you have any questions or enquiries about KeyChain.
+
 - See [How to sign Ethereum transaction via KeyChain](https://github.com/arrayio/array-io-keychain/wiki/How-to-sign-Ethereum-transaction-via-KeyChain) section to get strait to signing transactions.
 
 - For quick step-by-step guides, see [Pipe integration guide](https://github.com/arrayio/array-io-keychain/wiki/Pipe-API#pipe-integration-guide) and [WebSocket integration guide](https://github.com/arrayio/array-io-keychain/wiki/WebSocket-API#websocket-integration-guide) that you can find in the corresponding API. 
