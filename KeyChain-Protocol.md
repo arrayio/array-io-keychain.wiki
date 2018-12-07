@@ -68,7 +68,8 @@ For example, for Ethereum transaction, you do not need to pass `chain-id` as a p
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
     "blockchain_type": "array",
-    "keyname": "my key@f9a1554e3f5e30c8"
+    "keyname": "my key@f9a1554e3f5e30c8",
+    "unlock_time": 45 
   }
 }
 ```
@@ -81,6 +82,7 @@ chainid|```string```|Optional parameter for Array and Bitshares-like blockchains
 transaction|```string```|Hex representation of the transaction|```871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000```
 blockchain_type|```string```|Inserts the name of blockchain you’re using. Possible options: Array, Bitcoin, Ethereum, Bitshares.|```array```
 keyname|```string```|Inserts the mnemonic label of your key|```my key@f9a1554e3f5e30c8``` 
+unlock_time|```integer```|This parameter is experimental and optional! If this parameter is defined and if it is greater than zero, it unlocks the key for a set number of seconds. While the key is unlocked, the pass entry window will not appear and the transactions will be signed without the user's approval. This kind of KeyChain behavior is not secure and can be harmful. If `unlock_time` is greater than zero, you will see an insecure action warning. We do not recommend to use it. Although it might be needed if you want to speed up signing transactions.|```>0```
 
 ###### Response format
 **Field name**|**Type**|**Description**|**Value example**
@@ -218,7 +220,10 @@ result|`bool`|bool result|`true`
 ```
 
 #### Unlock private key
-Unlock your key when you are ready to use it. It will stay active for a certain time which you can specify under ‘set_unlock_time’ command (see below). The active mode set by ‘set_unlock_time’ command allows to make transactions without entering a passphrase only within the same visit. This is done separately for each particular key.
+
+Unlock your key when you are ready to use it. It will stay active for a certain time which you can specify under ‘set_unlock_time’ command (see below). The active mode set by ‘set_unlock_time’ command allows to make transactions without entering a passphrase only within the same visit. This is done separately for each particular key. 
+
+**NB:** This parameter is experimental! Allowing the user to sign transactions without extra authorization is not secure and can be harmful. If `unlock_time` is greater than zero, you will see an insecure action warning. We do not recommend to use it. Although it might be needed if you want to speed up signing transactions.
 
 **NB:** ‘Sign_hex’ and ‘sign_hash’ commands assume implicit unlocking of your keys. 
 
@@ -230,7 +235,8 @@ Unlock your key when you are ready to use it. It will stay active for a certain 
   "command": "unlock"
   "params":
   {
-    "keyname": "my key@be5f6e75878b84ba"
+    "keyname": "my key@be5f6e75878b84ba",
+    "unlock_time": 45
   }
 }
 ```
@@ -243,6 +249,7 @@ unlock
 **Parameter**|**Type**|**Description**|**Value example**
 ---|---|---|---
 keyname|```string```|Inserts the name of the key you want to unlock|```my key@f9a1554e3f5e30c8```
+unlock_time|```integer```|When this parameter is specified, it unlocks the key for a set number of seconds. While the key is unlocked, the pass entry window will not appear and the transactions will be signed without the user's approval.|```>0```
 
 ###### Response format
 **Field name**|**Type**|**Description**|**Value example**
