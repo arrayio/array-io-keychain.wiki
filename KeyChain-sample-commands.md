@@ -83,22 +83,6 @@ Prefix `RSV`/`VRS` means signature struct:
 }
 ```
 
-### `Set_unlock_time` command
-
-```json
-{
-  "command": "set_unlock_time", 
-  "params": 
-  {
-    "seconds": 100
-  }
-}
-```
-
-This command sets the timeout for the unlocked keys. 
-After passphrase entry, the decrypted private key is stored in the memory during this time.
-Default unlock time = 0.
-
 ### `Unlock` command
 
 ```json
@@ -111,6 +95,7 @@ Default unlock time = 0.
   }
 }
 ```
+
 Unlock private key. This allows to sign a transaction without passphrase entry.
 First, you must perform `set_unlock_time` command to set nonzero unlock time.
 Note that implicit unlocking will be performed after the commands `sign_hex` and `sign_hash`.
