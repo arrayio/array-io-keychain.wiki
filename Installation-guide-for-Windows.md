@@ -34,4 +34,4 @@ Run the installer and follow the steps.
 
 After installation, connect to the demo-page: http://localhost:16384/ to check if the installation was successful and to test the KeyChain commands. In case everything went well, you will see the following page and you will be able to see responses to the commands in the "Response" box when you click on them.
 
-![img](https://github.com/arrayio/array-io-keychain/blob/master/img/right_demo2.jpg)
+![new-key-demo-list](https://user-images.githubusercontent.com/34011337/49649968-d1857900-fa3b-11e8-97c1-a78cf5b6febe.png)
