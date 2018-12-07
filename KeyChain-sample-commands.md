@@ -96,8 +96,7 @@ Prefix `RSV`/`VRS` means signature struct:
 }
 ```
 
-Unlock private key. This allows to sign a transaction without passphrase entry.
-First, you must perform `set_unlock_time` command to set nonzero unlock time.
+Unlock private key. This allows to sign a transaction without passphrase entry. 
 Note that implicit unlocking will be performed after the commands `sign_hex` and `sign_hash`.
 
 ### `Lock` command
