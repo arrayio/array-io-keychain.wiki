@@ -12,7 +12,7 @@ For full comprehensive descriptions of the commands, acceptable parameters and v
 
 Before you proceed with the integration, you need to install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.9/KeyChain.Installer.v0.9.app.zip), [Windows](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Windows), [Linux](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Linux).
 
-When the installation is complete, you can open stream input to start sending JSON requests through STDIN - STDOUT pipes.
+When the installation is complete, you can open stream input to start sending json requests through STDIN - STDOUT pipes.
  
 Here you will find an example of KeyChain integration using Node.js
 
