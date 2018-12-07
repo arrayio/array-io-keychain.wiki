@@ -9,7 +9,7 @@ All errors have the following format:
 {"error": ..description.. }
 ```
 
-Here you will find some examples of the error messages.
+Below you will find some examples of the error messages.
 
 #### Error examples
 
@@ -17,20 +17,20 @@ Here you will find some examples of the error messages.
 
 **Field name**|**Type**|**Description**|**Value example**
 ---|---|---|---
-error|`string`|simple error message|`Error: keyfile could not found by keyname`
+error|`string`|simple error message|`Error: keyfile could not be found by this keyname`
 
 ```javascript
-{"error":"Error: keyfile could not found by keyname"}
+{"error":"Error: keyfile could not be found by this keyname"}
 ```
 
 2. Syntactic error - unsupported symbols. 
 
 **Field name**|**Type**|**Description**|**Value example**
 ---|---|---|---
-error|`string`|simple error message|`Parse Error`
+error|`string`|simple error message|`Parsing Error`
 
 ```javascript
-{"error":"Parse Error"}
+{"error":"Parsing Error"}
 ```
 
 ## Log files
