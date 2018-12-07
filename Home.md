@@ -23,4 +23,4 @@ You can integrate **KeyChain** as a service through `pipe` or `websocket` method
 
 - [Troubleshooting](https://github.com/arrayio/array-io-keychain/wiki/Troubleshooting) will help you deal with errors and solve other problems that may occur while using KeyChain.
 
-- In [Useful reference](https://github.com/arrayio/array-io-keychain/wiki/Useful-reference), you can find external links to useful materials on security, key storage, and cryptography.
+- In [Useful links](https://github.com/arrayio/array-io-keychain/wiki/Useful-links), you can find external links to useful materials on security, key storage, and cryptography.
