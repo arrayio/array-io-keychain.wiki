@@ -9,20 +9,20 @@
 
 You can integrate **KeyChain** as a service through `pipe` or `websocket` methods. 
 
-####### [Contact us](https://github.com/arrayio/array-io-keychain/wiki/Contact) if you have any questions or enquiries about KeyChain.
+- [Contact us](https://github.com/arrayio/array-io-keychain/wiki/Contact) if you have any questions or enquiries about KeyChain.
 
-####### See [How to sign Ethereum transaction via KeyChain](https://github.com/arrayio/array-io-keychain/wiki/How-to-sign-Ethereum-transaction-via-KeyChain) section to get strait to signing transactions.
+- See [How to sign Ethereum transaction via KeyChain](https://github.com/arrayio/array-io-keychain/wiki/How-to-sign-Ethereum-transaction-via-KeyChain) section to get strait to signing transactions.
 
-####### For quick step-by-step guides, see [Pipe integration guide](https://github.com/arrayio/array-io-keychain/wiki/Pipe-API#pipe-integration-guide) and [WebSocket integration guide](https://github.com/arrayio/array-io-keychain/wiki/WebSocket-API#websocket-integration-guide) that you can find in the corresponding API. 
+- For quick step-by-step guides, see [Pipe integration guide](https://github.com/arrayio/array-io-keychain/wiki/Pipe-API#pipe-integration-guide) and [WebSocket integration guide](https://github.com/arrayio/array-io-keychain/wiki/WebSocket-API#websocket-integration-guide) that you can find in the corresponding API. 
 
-####### To get a detailed tutorial on how to install KeyChain, go to installation guides for [macOS](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-macOS), [Windows](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Windows), and [Linux](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Linux).
+- To get a detailed tutorial on how to install KeyChain, go to #### installation guides for [macOS](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-macOS), [Windows](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Windows), and [Linux](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Linux).
 
-####### Read full [KeyChain Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol) with comprehensive descriptions of json requests broken down into simple commands and parameters. 
+- Read full [KeyChain Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol) with comprehensive descriptions of json requests broken down into simple commands and parameters. 
 
-####### The section [KeyChain sample commands](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-sample-commands) gives you a shortcut to interacting with KeyChain. There you can find only the examples of the commands with short descriptions.
+- The section [KeyChain sample commands](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-sample-commands) gives you a shortcut to interacting with KeyChain. There you can find only the examples of the commands with short descriptions.
 
-####### To learn more about how KeyChain ensures high level of security, go to [Security](https://github.com/arrayio/array-io-keychain/wiki/Security) section.
+- To learn more about how KeyChain ensures high level of security, go to [Security](https://github.com/arrayio/array-io-keychain/wiki/Security) section.
 
-####### [Troubleshooting](https://github.com/arrayio/array-io-keychain/wiki/Troubleshooting) will help you deal with errors and solve other problems that may occur while using KeyChain.
+- [Troubleshooting](https://github.com/arrayio/array-io-keychain/wiki/Troubleshooting) will help you deal with errors and solve other problems that may occur while using KeyChain.
 
-####### In [Useful links](https://github.com/arrayio/array-io-keychain/wiki/Useful-links), you can find external links to useful materials on security, key storage, and cryptography.
+- In [Useful links](https://github.com/arrayio/array-io-keychain/wiki/Useful-links), you can find external links to useful materials on security, key storage, and cryptography.
