@@ -221,11 +221,11 @@ result|`bool`|bool result|`true`
 
 #### Unlock private key
 
-Unlock your key when you are ready to use it. It will stay active for a certain time which you can specify under ‘set_unlock_time’ command (see below). The active mode set by ‘set_unlock_time’ command allows to make transactions without entering a passphrase only within the same visit. This is done separately for each particular key. 
+Unlock your key when you are ready to use it. It will stay active for a certain time which you can specify under `set_unlock_time` command (see below). The active mode set by `set_unlock_time` command allows to make transactions without entering a passphrase only within the same visit. This is done separately for each particular key. 
 
 **NB:** This parameter is experimental! Allowing the user to sign transactions without extra authorization is not secure and can be harmful. If `unlock_time` is greater than zero, you will see an insecure action warning. We do not recommend to use it. Although it might be needed if you want to speed up signing transactions.
 
-**NB:** ‘Sign_hex’ and ‘sign_hash’ commands assume implicit unlocking of your keys. 
+**NB:** `Sign_hex` and `sign_hash` commands assume implicit unlocking of your keys. 
 
 **NB:** Please remember that you need to **insert your own key name** in the parameters when copying the requests!
 
