@@ -29,7 +29,7 @@ You can integrate **KeyChain** as a service through `pipe` or `websocket` method
 
 #### About KeyChain
 
-- To learn more about how KeyChain ensures high level of security, go to [Security](https://github.com/arrayio/array-io-keychain/wiki/Security) section.
+- To learn more about how KeyChain ensures high level of security, go to [KeyChain Security](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-security) section.
 
 - Learn about our our [key features](https://github.com/arrayio/array-io-keychain/wiki/Key-Features).
 
