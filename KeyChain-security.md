@@ -32,7 +32,7 @@ The user enters the passphrase into the window => X-server catches the passphras
 The user enters the passphrase => KeyChain catches the keyboard’s events directly
 ```
 
-The shorter the path, the fewer weak point can be found. We exclude the weakest link (X-server) from the process of entering the passphrase. Thus, for the third party to compromise the passphrase, they will need to intercept it right at the keyboard level, which requires to have root access and hence makes it almost impossible.
+The shorter the path, the fewer weak points can be found. We exclude the weakest link (X-server) from the process of entering the passphrase. Thus, for the third party to compromise the passphrase, they will need to intercept it right at the keyboard level, which requires to have root access and hence makes it almost impossible.
 
 You might be asking yourself: if KeyChain functions without connecting to the X-server, why does the user see the dialogue window?
 
