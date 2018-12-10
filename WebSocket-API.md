@@ -84,7 +84,7 @@ After installing KeyChain, open the browser and connect to the demo page via htt
 
 When the connection is established, you will see the following KeyChain page. If you click on one of the commands on the left panel, you will see its json request and response in the white boxes below:
 
-![73](https://user-images.githubusercontent.com/34011337/49731615-f3296f00-fc8c-11e8-9acb-fcc4c0e37f85.png)
+![screenshot from 2018-12-10 15-57-27](https://user-images.githubusercontent.com/34011337/49734247-be211a80-fc94-11e8-8d85-c70b738ecae3.png)
 
 #### Test from a terminal application:
 
