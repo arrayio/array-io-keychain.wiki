@@ -82,13 +82,9 @@ Before you proceed with the integration, you need to install KeyChain for [macOS
 
 After installing KeyChain, open the browser and connect to the demo page via http://localhost:16384/. 
 
-When the connection is established, you will see the following KeyChain page:
+When the connection is established, you will see the following KeyChain page. If you click on one of the commands on the left panel, you will see its json request and response in the white boxes below:
 
-![new-key-demo_try](https://user-images.githubusercontent.com/34011337/49649769-2bd20a00-fa3b-11e8-8f57-102bed0c62f6.png)
-
-If you click on one of the commands on the left panel, you will see its json request and response in the white boxes below:
-
-![new-key-demo-list](https://user-images.githubusercontent.com/34011337/49649968-d1857900-fa3b-11e8-97c1-a78cf5b6febe.png)
+![71](https://user-images.githubusercontent.com/34011337/49728428-c6248e80-fc83-11e8-93e9-d6b7ec6fb5b0.png)
 
 #### Test from a terminal application:
 
