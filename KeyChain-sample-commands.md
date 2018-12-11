@@ -89,7 +89,8 @@ Prefix `RSV`/`VRS` means signature struct:
   "command": "unlock", 
   "params": 
   { 
-    "keyname": "my key@e08a1dee52cc68ee"
+    "keyname": "my key@e08a1dee52cc68ee",
+    "unlock_time": 30
   }
 }
 ```
