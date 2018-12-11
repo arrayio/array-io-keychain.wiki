@@ -36,7 +36,7 @@ The shorter the path, the fewer weak points can be found. We exclude the weakest
 
 You might be asking yourself: if KeyChain functions without connecting to the X-server, why does the user see the dialogue window?
 
-The answer is simple and is motivated by our concern with the user experience. Work through the command line is rather inconvenient for most people. That is why we use an emulator program that imitates the process of inputting the passphrase by receiving events from the KeyChain daemon. Note that no secret data goes into the emulator – like a mirror that only reflects light without absorbing any of it. This allows KeyChain to minimize the risks to the minimum.
+The answer is simple and is motivated by our concern with the user experience. Working through the command line is rather inconvenient for most people. That is why we use an emulator program that imitates the process of inputting the passphrase by receiving events from the KeyChain daemon. Note that no secret data goes into the emulator – like a mirror that only reflects light without absorbing any of it. This allows KeyChain to minimize the risks to the minimum.
 
 
 ## Three security layers of KeyChain
