@@ -261,3 +261,36 @@ result|`bool`|bool result|`true`
 ```javascript
 {"result":"true"}
 ```
+#### Get information about the KeyChain version
+
+You can request the details of the current KeyChain version you are using.
+
+###### JSON Request
+```javascript
+{"command":"about"}
+```
+
+###### Command
+
+about
+
+###### Query parameters
+- 
+
+###### Response format
+**Field name**|**Type**|**Description**|**Value example**
+---|---|---|---
+result|``|version details|(see below)
+version|``|number of the current version|`0.9.114`
+git_revision_sha|``|hash of the commit|`59861769dca634d08d5442cb0074d40d8f544e66`
+git_revision_age|``|age of the commit|`9 minutes ago`
+compile_date|``|time of compilation|`compiled on Dec 12 2018 at 08:11:44`
+boost_version|``|required version of the boost library|`1.66`
+openssl_version|``|required openssl version|`OpenSSL 1.1.1  11 Sep 2018`
+build|``|required operating system|`linux 64-bit`
+
+###### Response example
+
+```javascript
+{"result":{"version":"0.9.114","git_revision_sha":"59861769dca634d08d5442cb0074d40d8f544e66","git_revision_age":"9 minutes ago","compile_date":"compiled on Dec 12 2018 at 08:11:44","boost_version":"1.66","openssl_version":"OpenSSL 1.1.1  11 Sep 2018","build":"linux 64-bit"}}
+```
