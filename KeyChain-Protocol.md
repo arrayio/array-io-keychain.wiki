@@ -107,7 +107,7 @@ This request is suited best for advanced users who are eager to work on a low le
   "command": "sign_hash",
   "params":
   {
-    "sign_type": "VRS_canonical",//default RSV_noncanonical
+    "sign_type": "VRS_canonical",
     "hash": "fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "keyname": "my key@f9a1554e3f5e30c8"
   }
