@@ -280,7 +280,7 @@ about
 ###### Response format
 **Field name**|**Type**|**Description**|**Value example**
 ---|---|---|---
-result|`json object`|version details as a json object|(see below)
+result|`json object`|version details as a json object with the following parameters|(see below)
 version|`string`|number of the current version|`0.9.114`
 git_revision_sha|`string`|hash of the commit|`59861769dca634d08d5442cb0074d40d8f544e66`
 git_revision_age|`string`|age of the commit|`9 minutes ago`
