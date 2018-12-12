@@ -110,12 +110,16 @@ Locks all unlocked keys.
 ### `About` command
 
 ```json
-{"command":"about"}
+{
+  "command":"about"
+}
 ```
 Requests the details of the current KeyChain version you are using.
 
 ### `Version` command
 ```json
-{"command":"version"}
+{
+  "command":"version"
+}
 ```
 Requests the number of the current version you are using.
