@@ -12,23 +12,27 @@ Run the installer and follow the steps.
 
 1. Click "next" to prepare installation
 
-![windows1](https://user-images.githubusercontent.com/34011337/49658900-2339fd80-fa54-11e8-90e3-6cb662768894.png)
+![79](https://user-images.githubusercontent.com/34011337/49864523-b76ce180-fe13-11e8-8fa9-7e1421295bd9.png)
 
 2. Accept the terms of the License and click "next"
 
-![windows3](https://user-images.githubusercontent.com/34011337/49658937-2fbe5600-fa54-11e8-8718-21dace52810f.png)
+![80](https://user-images.githubusercontent.com/34011337/49864529-b89e0e80-fe13-11e8-814d-71b2723a41d0.png)
 
 3. Choose a folder, click "next"
 
-![windows4](https://user-images.githubusercontent.com/34011337/49658995-4f557e80-fa54-11e8-9997-080e6d768a54.png)
+![81](https://user-images.githubusercontent.com/34011337/49864528-b89e0e80-fe13-11e8-8671-11845874f077.png)
 
 4. Click "install" for installation to start
 
-![windows5](https://user-images.githubusercontent.com/34011337/49659042-698f5c80-fa54-11e8-8250-c2d928003e5d.png)
+![82](https://user-images.githubusercontent.com/34011337/49864527-b8057800-fe13-11e8-910c-914dbcf6d8b3.png)
 
-5. Wait until the setup is done
+5. Wait until the setup is complete
 
-![windows6](https://user-images.githubusercontent.com/34011337/49659069-74e28800-fa54-11e8-8810-7974cd85ae14.png)
+![84](https://user-images.githubusercontent.com/34011337/49864526-b8057800-fe13-11e8-88cf-64f722b9b277.png)
+
+6. Congratulaions! You have installed KeyChain.
+
+![85](https://user-images.githubusercontent.com/34011337/49864525-b76ce180-fe13-11e8-9034-c6aaec14fcf4.png)
 
 ## Check if the installation was successful
 
