@@ -145,7 +145,7 @@ All full key names of the private keys that are kept on your computer.
 ###### Command
 list
 ###### Query parameters
--
+No
 
 ###### Response format
 
@@ -206,7 +206,7 @@ This command protects you from any hostile intervention into the KeyChain while 
 ###### Command
 lock
 ###### Query parameters
--
+No
 ###### Response format
 
 **Field name**|**Type**|**Description**|**Value example**
@@ -261,7 +261,7 @@ result|`bool`|bool result|`true`
 ```javascript
 {"result":"true"}
 ```
-#### Get information about the KeyChain version
+#### Get information about the current KeyChain version
 
 You can request the details of the current KeyChain version you are using.
 
@@ -280,17 +280,39 @@ about
 ###### Response format
 **Field name**|**Type**|**Description**|**Value example**
 ---|---|---|---
-result|``|version details|(see below)
-version|``|number of the current version|`0.9.114`
-git_revision_sha|``|hash of the commit|`59861769dca634d08d5442cb0074d40d8f544e66`
-git_revision_age|``|age of the commit|`9 minutes ago`
-compile_date|``|time of compilation|`compiled on Dec 12 2018 at 08:11:44`
-boost_version|``|required version of the boost library|`1.66`
-openssl_version|``|required openssl version|`OpenSSL 1.1.1  11 Sep 2018`
-build|``|required operating system|`linux 64-bit`
+result|`json object`|version details as a json object|(see below)
+version|`string`|number of the current version|`0.9.114`
+git_revision_sha|`string`|hash of the commit|`59861769dca634d08d5442cb0074d40d8f544e66`
+git_revision_age|`string`|age of the commit|`9 minutes ago`
+compile_date|`string`|time of compilation|`compiled on Dec 12 2018 at 08:11:44`
+boost_version|`string`|required version of the boost library|`1.66`
+openssl_version|`string`|required openssl version|`OpenSSL 1.1.1  11 Sep 2018`
+build|`string`|required operating system|`linux 64-bit`
 
 ###### Response example
 
 ```javascript
 {"result":{"version":"0.9.114","git_revision_sha":"59861769dca634d08d5442cb0074d40d8f544e66","git_revision_age":"9 minutes ago","compile_date":"compiled on Dec 12 2018 at 08:11:44","boost_version":"1.66","openssl_version":"OpenSSL 1.1.1  11 Sep 2018","build":"linux 64-bit"}}
 ```
+#### Get the number of the current KeyChain version
+
+You can request the number of the current version you are using.
+
+###### JSON Request
+```javascript
+{"command":"version"}
+```
+
+###### Command
+version
+
+###### Query parameters
+No
+
+###### Response format
+**Field name**|**Type**|**Description**|**Value example**
+---|---|---|---
+result|`string`|current version number which has the form of "[major].[minor].[build number]"|`0.9.114`
+
+###### Response example
+{"result":"0.9.114"}
