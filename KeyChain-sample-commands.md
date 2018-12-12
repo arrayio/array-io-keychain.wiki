@@ -107,3 +107,15 @@ Note that implicit unlocking will be performed after the commands `sign_hex` and
 ```
 Locks all unlocked keys.
 
+### `About` command
+
+```json
+{"command":"about"}
+```
+Requests the details of the current KeyChain version you are using.
+
+### `Version` command
+```json
+{"command":"version"}
+```
+Requests the number of the current version you are using.
