@@ -86,9 +86,9 @@ keyname | ```string```|Inserts the mnemonic label of your key|
 unlock_time  | ```integer```|This parameter is experimental and optional! If this parameter is defined and if it is greater than zero, it unlocks the key for a set number of seconds. While the key is unlocked, the transactions will be signed without the user's approval.
 
 ###### Response format
-**Field name**|**Type**|**Description**|**Value example**
----|---|---|---
-result|`hex string`|65-byte singature in hex-string format|`6cc47faa3778d15efeb470cd4154fdceb80633beaed15f0816d93951ffd7629a5fae3fe83c030f5f8a0cea82c1907f85418b93e820ea3b043c116053afae20a300`
+**Field name**|**Type**|**Description**
+---|---|---
+result|`hex string`|65-byte singature in hex-string format
 
 ###### Response example
 
