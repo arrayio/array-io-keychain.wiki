@@ -77,13 +77,13 @@ For example, for Ethereum transaction, you do not need to pass `chain-id` as a p
 ###### Command
 sign_hex
 ###### Query parameters
-**Parameter / `Type`**|**Description**
+**Parameter    `Type`**|**Description**
 ---|---
-chainid  ```string```|Optional parameter for Array and Bitshares-like blockchains. Chainid is the hash of a genesis file used to identify the chain.
-transaction  ```string```|Hex representation of the transaction.
-blockchain_type  ```string```|Inserts the name of blockchain you’re using. Possible options: Array, Bitcoin, Ethereum, Bitshares.
-keyname  ```string```|Inserts the mnemonic label of your key|
-unlock_time  ```integer```|This parameter is experimental and optional! If this parameter is defined and if it is greater than zero, it unlocks the key for a set number of seconds. While the key is unlocked, the transactions will be signed without the user's approval.
+chainid     ```string```|Optional parameter for Array and Bitshares-like blockchains. Chainid is the hash of a genesis file used to identify the chain.
+transaction   ```string```|Hex representation of the transaction.
+blockchain_type   ```string```|Inserts the name of blockchain you’re using. Possible options: Array, Bitcoin, Ethereum, Bitshares.
+keyname   ```string```|Inserts the mnemonic label of your key|
+unlock_time    ```integer```|This parameter is experimental and optional! If this parameter is defined and if it is greater than zero, it unlocks the key for a set number of seconds. While the key is unlocked, the transactions will be signed without the user's approval.
 
 ###### Response format
 **Field name**|**Type**|**Description**|**Value example**
