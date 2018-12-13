@@ -42,9 +42,9 @@ cipher|```string```|Specifies encryption type (we use ```aes```) and the size of
 
 When you pass a short key name in the create command, you get an exended name which consists of the prefix and first 8 bytes of the hash. After that, you will need to pass it as a value for the ```keyname``` parameter.
 
-**Field name**|**Type**|**Description**|**Value example**
+**Field name**|**Type**|**Description**
 ---|---|---|---
-result|`string`|extended key name|`my key@f9a1554e3f5e30c8`
+result|`string`|extended key name.
 
 ###### Response example
 
@@ -88,7 +88,7 @@ unlock_time  | ```integer```|This parameter is experimental and optional! If thi
 ###### Response format
 **Field name**|**Type**|**Description**
 ---|---|---
-result|`hex string`|65-byte singature in hex-string format
+result|`hex string`|65-byte singature in hex-string format.
 
 ###### Response example
 
@@ -119,13 +119,13 @@ This request is suited best for advanced users who are eager to work on a low le
 sign_hash
 ###### Query parameters
 **Parameter**|**Type**|**Description**
----|---|---|---
+---|---|---
 sign-type |```string```|Customizes the way secp256 library is used by choosing one of its arguments through sign-type parameter. It has two possible value options: RSV_noncanonical and VRS_canonical. Default value is RSV_noncanonical. Prefix RSV/VRS means signature struct: [R, S, v] or [v, R, S].
 hash |```string```|Hash calculated from the transaction. It can be the result of the first calculation or the second - depending on the type of the blockchain. For example, Bitcoin uses two calculations: to sign a bitcoin transaction you need to transmit the final (second) hash. Ethereum and Array make only one calculation to get the hash.
 keyname|```string```|Inserts the mnemonic label of your key 
 
 ###### Response format
-**Field name**|**Type**|**Description**
+**Field name**|**Type**|**Description** 
 ---|---|---
 result|`hex string`|65-byte signature in hex format.
 
@@ -217,7 +217,7 @@ No
 
 **Field name**|**Type**|**Description**
 ---|---|---
-result|`bool`|bool result
+result|`bool`|bool result.
 
 ###### Response example
 
@@ -259,9 +259,9 @@ keyname|```string```|Inserts the name of the key you want to unlock
 unlock_time|```integer```|When this parameter is specified, it unlocks the key for a set number of seconds. While the key is unlocked, the pass entry window will not appear and the transactions will be signed without the user's approval.
 
 ###### Response format
-**Field name**|**Type**|**Description**|**Value example**
----|---|---|---
-result|`bool`|bool result|`true`
+**Field name**|**Type**|**Description**
+---|---|---
+result|`bool`|bool result
 
 ###### Response example
 
@@ -285,7 +285,7 @@ You can request the details of the current KeyChain version you are using.
 about
 
 ###### Query parameters
-- 
+No
 
 ###### Response format
 **Field name**|**Type**|**Description**
@@ -323,9 +323,9 @@ version
 No
 
 ###### Response format
-**Field name**|**Type**|**Description**|**Value example**
+**Field name**|**Type**|**Description**
 ---|---|---|---
-result|`string`|current version number which has the form of "[major].[minor].[build number]"|`0.9.114`
+result|`string`|current version number which has the form of "[major].[minor].[build number]"
 
 ###### Response example
 {"result":"0.9.114"}
