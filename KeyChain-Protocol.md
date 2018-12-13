@@ -43,7 +43,7 @@ cipher|```string```|Specifies encryption type (we use ```aes```) and the size of
 When you pass a short key name in the create command, you get an exended name which consists of the prefix and first 8 bytes of the hash. After that, you will need to pass it as a value for the ```keyname``` parameter.
 
 **Field name**|**Type**|**Description**
----|---|---|---
+---|---|---
 result|`string`|extended key name.
 
 ###### Response example
