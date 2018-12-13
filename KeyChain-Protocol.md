@@ -77,7 +77,7 @@ For example, for Ethereum transaction, you do not need to pass `chain-id` as a p
 ###### Command
 sign_hex
 ###### Query parameters
-**Parameter  Type**|**Description**
+**Parameter / `Type`**|**Description**
 ---|---
 chainid  ```string```|Optional parameter for Array and Bitshares-like blockchains. Chainid is the hash of a genesis file used to identify the chain.
 transaction  ```string```|Hex representation of the transaction.
