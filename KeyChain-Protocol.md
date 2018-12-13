@@ -155,7 +155,7 @@ No
 
 **Field name**|**Type**|**Description**
 ---|---|---
-result|`JSON array of strings`|list of key names.
+result|`JSON array of strings`|lists all your key names.
 
 ###### Response example
 
