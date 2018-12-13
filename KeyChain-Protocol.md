@@ -51,6 +51,7 @@ result|`string`|extended key name|`my key@f9a1554e3f5e30c8`
 ```javascript
 {"result":"my key@f9a1554e3f5e30c8"}
 ```
+----
 
 #### Sign transaction in hex format
 
@@ -94,6 +95,7 @@ result|`hex string`|65-byte singature in hex-string format|`6cc47faa3778d15efeb4
 ```javascript
 {"result":"6cc47faa3778d15efeb470cd4154fdceb80633beaed15f0816d93951ffd7629a5fae3fe83c030f5f8a0cea82c1907f85418b93e820ea3b043c116053afae20a300"}
 ```
+-----
 
 #### Sign hash of transaction
 
@@ -131,6 +133,7 @@ result|`hex string`|65-byte signature in hex format|`62826b9c7b6bbfcd89456c1e806
 ```javascript
 {"result":"62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01"}
 ```
+---------
 
 #### List all key names
 
@@ -158,6 +161,7 @@ result|`JSON array of strings`|list of key names|```"my key@47f926e22f376478","m
 ```javascript
 {"result":"my key@47f926e22f376478","my key@e67871253c263de0","my key@e755d5b98b6ed747","my key@f9a1554e3f5e30c8"}
 ```
+------------
 
 #### Calculate public key from private key
 
@@ -193,6 +197,7 @@ result|`hex string`| 64-byte public key |`a7aea4bd112706655cb7014282d2a54658924e
 ```javascript
 {"result":"a7aea4bd112706655cb7014282d2a54658924e69c68f5a54f2cd5f35c6fcba9b610d6ae8549f960ae96e23ffc017f305c1d8664978c8ba8a1cc656fd9d068ef5"}
 ```
+---------
 
 #### Lock all unlocked keys 
 This command protects you from any hostile intervention into the KeyChain while you have left your computer without supervision.
@@ -218,6 +223,7 @@ result|`bool`|bool result|`true`
 ```javascript
 {"result":"true"}
 ```
+--------
 
 #### Unlock private key
 
@@ -261,6 +267,9 @@ result|`bool`|bool result|`true`
 ```javascript
 {"result":"true"}
 ```
+
+--------
+
 #### Get information about the current KeyChain version
 
 You can request the details of the current KeyChain version you are using.
@@ -294,6 +303,9 @@ build|`string`|required operating system|`linux 64-bit`
 ```javascript
 {"result":{"version":"0.9.114","git_revision_sha":"59861769dca634d08d5442cb0074d40d8f544e66","git_revision_age":"9 minutes ago","compile_date":"compiled on Dec 12 2018 at 08:11:44","boost_version":"1.66","openssl_version":"OpenSSL 1.1.1  11 Sep 2018","build":"linux 64-bit"}}
 ```
+
+-----
+
 #### Get the number of the current KeyChain version
 
 You can request the number of the current version you are using.
