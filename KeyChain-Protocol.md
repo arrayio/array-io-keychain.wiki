@@ -31,12 +31,12 @@ You can find error descriptions in the [Troubleshooting](https://github.com/arra
 ###### Command
 create
 ###### Query parameters
-**Parameter**|**Type**|**Description**|**Value example**
----|---|---|---
-encrypted|```string```|Requests encryption of the key|```true```
-curve|```string```|Keychain uses elliptic curve algorithm|```secp256k1```
-keyname|```string```|Create a name for your key. This will be a mnemonic label of the key - not the actual key|```my key```
-cipher|```string```|Specifies encryption type (we use ```aes```) and the size of the key in bits|```aes256``` 
+**Parameter**|**Type**|**Description**|
+---|---|---
+encrypted|```string```|Requests encryption of the key.
+curve|```string```|Keychain uses elliptic curve algorithm.
+keyname|```string```|Create a name for your key. This will be a mnemonic label of the key - not the actual key.
+cipher|```string```|Specifies encryption type (we use ```aes```) and the size of the key in bits. 
 
 ###### Response format
 
@@ -118,15 +118,16 @@ This request is suited best for advanced users who are eager to work on a low le
 ###### Command
 sign_hash
 ###### Query parameters
-**Parameter**|**Type**|**Description**|**Value example**
+**Parameter**|**Type**|**Description**
 ---|---|---|---
-sign-type |```string```|Customizes the way secp256 library is used by choosing one of its arguments through sign-type parameter. It has two possible value options: RSV_noncanonical and VRS_canonical. Default value is RSV_noncanonical. Prefix RSV/VRS means signature struct: [R, S, v] or [v, R, S].|```VRS_canonical```
-hash |```string```|Hash calculated from the transaction. It can be the result of the first calculation or the second - depending on the type of the blockchain. For example, Bitcoin uses two calculations: to sign a bitcoin transaction you need to transmit the final (second) hash. Ethereum and Array make only one calculation to get the hash.|```fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1```keyname|```string```|Inserts the mnemonic label of your key|```my key@f9a1554e3f5e30c8``` 
+sign-type |```string```|Customizes the way secp256 library is used by choosing one of its arguments through sign-type parameter. It has two possible value options: RSV_noncanonical and VRS_canonical. Default value is RSV_noncanonical. Prefix RSV/VRS means signature struct: [R, S, v] or [v, R, S].
+hash |```string```|Hash calculated from the transaction. It can be the result of the first calculation or the second - depending on the type of the blockchain. For example, Bitcoin uses two calculations: to sign a bitcoin transaction you need to transmit the final (second) hash. Ethereum and Array make only one calculation to get the hash.
+keyname|```string```|Inserts the mnemonic label of your key 
 
 ###### Response format
-**Field name**|**Type**|**Description**|**Value example**
----|---|---|---
-result|`hex string`|65-byte signature in hex format|`62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01`
+**Field name**|**Type**|**Description**
+---|---|---
+result|`hex string`|65-byte signature in hex format.
 
 ###### Response example
 
@@ -152,9 +153,9 @@ No
 
 ###### Response format
 
-**Field name**|**Type**|**Description**|**Value example**
+**Field name**|**Type**|**Description**
 ---|---|---|---
-result|`JSON array of strings`|list of key names|```"my key@47f926e22f376478","my key@e67871253c263de0","my key@e755d5b98b6ed747","my key@f9a1554e3f5e30c8"```
+result|`JSON array of strings`|list of key names.
 
 ###### Response example
 
@@ -180,17 +181,17 @@ result|`JSON array of strings`|list of key names|```"my key@47f926e22f376478","m
 ###### Command
 public_key
 ###### Query parameters
-**Parameter**|**Type**|**Description**|**Value example**
----|---|---|---
-keyname|```string```|Inserts the name of the key from which you want to calculate|```my key@f9a1554e3f5e30c8```
+**Parameter**|**Type**|**Description**
+---|---|---
+keyname|```string```|Inserts the name of the key from which you want to calculate
 
 ###### Response format
 
 64-byte public key. The length of the public key depends on the type of the blockchain. For example, in Ethereum, the length of a public key is 64 bytes.
 
-**Field name**|**Type**|**Description**|**Value example**
----|---|---|---
-result|`hex string`| 64-byte public key |`a7aea4bd112706655cb7014282d2a54658924e69c68f5a54f2cd5f35c6fcba9b610d6ae8549f960ae96e23ffc017f305c1d8664978c8ba8a1cc656fd9d068ef5`
+**Field name**|**Type**|**Description**
+---|---|---
+result|`hex string`| 64-byte public key.
 
 ###### Response example
 
@@ -214,9 +215,9 @@ lock
 No
 ###### Response format
 
-**Field name**|**Type**|**Description**|**Value example**
----|---|---|---
-result|`bool`|bool result|`true`
+**Field name**|**Type**|**Description**
+---|---|---
+result|`bool`|bool result
 
 ###### Response example
 
@@ -252,10 +253,10 @@ unlock
 
 ###### Query parameters
 
-**Parameter**|**Type**|**Description**|**Value example**
+**Parameter**|**Type**|**Description**
 ---|---|---|---
-keyname|```string```|Inserts the name of the key you want to unlock|```my key@f9a1554e3f5e30c8```
-unlock_time|```integer```|When this parameter is specified, it unlocks the key for a set number of seconds. While the key is unlocked, the pass entry window will not appear and the transactions will be signed without the user's approval.|```>0```
+keyname|```string```|Inserts the name of the key you want to unlock
+unlock_time|```integer```|When this parameter is specified, it unlocks the key for a set number of seconds. While the key is unlocked, the pass entry window will not appear and the transactions will be signed without the user's approval.
 
 ###### Response format
 **Field name**|**Type**|**Description**|**Value example**
@@ -287,16 +288,16 @@ about
 - 
 
 ###### Response format
-**Field name**|**Type**|**Description**|**Value example**
----|---|---|---
-result|`json object`|version details as a json object with the following parameters|(see below)
-version|`string`|number of the current version|`0.9.114`
-git_revision_sha|`string`|hash of the commit|`59861769dca634d08d5442cb0074d40d8f544e66`
-git_revision_age|`string`|age of the commit|`9 minutes ago`
-compile_date|`string`|time of compilation|`compiled on Dec 12 2018 at 08:11:44`
-boost_version|`string`|required version of the boost library|`1.66`
-openssl_version|`string`|required openssl version|`OpenSSL 1.1.1  11 Sep 2018`
-build|`string`|required operating system|`linux 64-bit`
+**Field name**|**Type**|**Description**
+---|---|---
+result|`json object`|version details as a json object with the following parameters.
+version|`string`|number of the current version.
+git_revision_sha|`string`|hash of the commit.
+git_revision_age|`string`|age of the commit.
+compile_date|`string`|time of compilation.
+boost_version|`string`|required version of the boost library.
+openssl_version|`string`|required openssl version.
+build|`string`|required operating system.
 
 ###### Response example
 
