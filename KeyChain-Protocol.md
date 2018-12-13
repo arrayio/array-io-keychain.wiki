@@ -11,9 +11,9 @@ Here you can find installation guides for [macOS](https://github.com/arrayio/arr
 
 You can find error descriptions in the [Troubleshooting](https://github.com/arrayio/array-io-keychain/wiki/Troubleshooting) section.
 
-## Protocol
+# Protocol
 --------------------------------------------------------------------------------------------------------------------------------
-#### Generate a key pair
+## Generate a key pair
  
 ###### JSON Request
 ```javascript
@@ -53,7 +53,7 @@ result|`string`|extended key name|`my key@f9a1554e3f5e30c8`
 ```
 ----
 
-#### Sign transaction in hex format
+## Sign transaction in hex format
 
 **NB:** You can sign transactions in hex or hash format. 
 For example, for Ethereum transaction, you do not need to pass `chain-id` as a parameter because it is incorporated in the hex. 
@@ -97,7 +97,7 @@ result|`hex string`|65-byte singature in hex-string format|`6cc47faa3778d15efeb4
 ```
 -----
 
-#### Sign hash of transaction
+## Sign hash of transaction
 
 This request is suited best for advanced users who are eager to work on a low level. You should have knowledge of how to calculate hash of transaction, given the type of blockchain, and know the type of signature and its packaging.
 
@@ -135,7 +135,7 @@ result|`hex string`|65-byte signature in hex format|`62826b9c7b6bbfcd89456c1e806
 ```
 ---------
 
-#### List all key names
+## List all key names
 
 All full key names of the private keys that are kept on your computer.
 
@@ -163,7 +163,7 @@ result|`JSON array of strings`|list of key names|```"my key@47f926e22f376478","m
 ```
 ------------
 
-#### Calculate public key from private key
+## Calculate public key from private key
 
 **NB:** Please remember that you need to **insert your own key name** in the parameters when copying the requests!
 
@@ -199,7 +199,7 @@ result|`hex string`| 64-byte public key |`a7aea4bd112706655cb7014282d2a54658924e
 ```
 ---------
 
-#### Lock all unlocked keys 
+## Lock all unlocked keys 
 This command protects you from any hostile intervention into the KeyChain while you have left your computer without supervision.
 
 ###### JSON Request
@@ -225,7 +225,7 @@ result|`bool`|bool result|`true`
 ```
 --------
 
-#### Unlock private key
+## Unlock private key
 
 Unlock your key when you are ready to use it. 
 
@@ -270,7 +270,7 @@ result|`bool`|bool result|`true`
 
 --------
 
-#### Get information about the current KeyChain version
+## Get information about the current KeyChain version
 
 You can request the details of the current KeyChain version you are using.
 
@@ -306,7 +306,7 @@ build|`string`|required operating system|`linux 64-bit`
 
 -----
 
-#### Get the number of the current KeyChain version
+## Get the number of the current KeyChain version
 
 You can request the number of the current version you are using.
 
