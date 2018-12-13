@@ -56,7 +56,7 @@ result|`string`|extended key name|`my key@f9a1554e3f5e30c8`
 ## Sign transaction in hex format
 
 **NB:** You can sign transactions in hex or hash format. 
-For example, for Ethereum transaction, you do not need to pass `chain-id` as a parameter because it is incorporated in the hex. 
+For example, for Ethereum transaction, you do not need to pass `chainid` as a parameter because it is incorporated in the hex. 
 
 **NB:** Please remember that you need to **insert your own key name** in the parameters when copying the requests!
 
