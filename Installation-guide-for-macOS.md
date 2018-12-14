@@ -9,23 +9,27 @@ Follow the steps of the graphic installer.
 
 1. Click "next" to start installation.
 
-<img width="562" alt="mac-1" src="https://user-images.githubusercontent.com/34011337/49649374-0d1f4380-fa3a-11e8-9c14-40815de53682.png">
+<img width="562" alt="2018-12-13 19 42 06" src="https://user-images.githubusercontent.com/34011337/50005299-fbe6b180-ffba-11e8-97a9-0d8fc5145db8.png">
 
-2. Choose a folder and click "next".
+2. Accept the terms of the License Agreement.
 
-<img width="562" alt="mac-2" src="https://user-images.githubusercontent.com/34011337/49649375-0db7da00-fa3a-11e8-92f9-f13a0ce397cf.png">
+<img width="562" alt="2018-12-13 19 42 08" src="https://user-images.githubusercontent.com/34011337/50005305-fee1a200-ffba-11e8-9373-409a58a8f8a6.png">
 
-3. Click "install" for installation to start.
+3. Choose a folder and click "next".
 
-<img width="562" alt="mac-3" src="https://user-images.githubusercontent.com/34011337/49649376-0db7da00-fa3a-11e8-9e1c-e0ecfc50e2d8.png">
+<img width="562" alt="2018-12-13 19 42 10" src="https://user-images.githubusercontent.com/34011337/50005310-030dbf80-ffbb-11e8-967c-d5eadf1cfec0.png">
 
-4. You will need to authorize the installation.
+4. Click "install" for installation to start.
+
+<img width="562" alt="2018-12-13 19 42 13" src="https://user-images.githubusercontent.com/34011337/50005315-0608b000-ffbb-11e8-8dea-0fd9375b4aa7.png">
+
+5. You will need to authorize the installation.
 
 <img width="555" alt="mac-4" src="https://user-images.githubusercontent.com/34011337/49649378-0db7da00-fa3a-11e8-95b3-3ae9f8152204.png">
 
 5. Wait until the setup is complete.
 
-<img width="562" alt="mac-5" src="https://user-images.githubusercontent.com/34011337/49649379-0db7da00-fa3a-11e8-91ba-e864d72ebf19.png">
+<img width="518" alt="2018-12-13 19 42 24" src="https://user-images.githubusercontent.com/34011337/50005317-086b0a00-ffbb-11e8-8d81-7ecebd54dabb.png">
 
 6. Congratulations! You have installed KeyChain.
 
