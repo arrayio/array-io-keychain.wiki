@@ -27,11 +27,11 @@ Follow the steps of the graphic installer.
 
 <img width="555" alt="mac-4" src="https://user-images.githubusercontent.com/34011337/49649378-0db7da00-fa3a-11e8-95b3-3ae9f8152204.png">
 
-5. Wait until the setup is complete.
+6. Wait until the setup is complete.
 
 <img width="518" alt="2018-12-13 19 42 24" src="https://user-images.githubusercontent.com/34011337/50005317-086b0a00-ffbb-11e8-8d81-7ecebd54dabb.png">
 
-6. Congratulations! You have installed KeyChain.
+7. Congratulations! You have installed KeyChain.
 
 <img width="532" alt="mac-6" src="https://user-images.githubusercontent.com/34011337/49649380-0e507080-fa3a-11e8-8645-b86dbd139dbc.png">
 
