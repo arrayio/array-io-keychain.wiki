@@ -16,7 +16,7 @@ Run the installer and follow the steps.
 
 2. Accept the terms of the License and click "next"
 
-![80](https://user-images.githubusercontent.com/34011337/49864529-b89e0e80-fe13-11e8-814d-71b2723a41d0.png)
+![119](https://user-images.githubusercontent.com/34011337/50425585-4bff2700-088b-11e9-965e-bd62a8b216da.png)
 
 3. Choose a folder, click "next"
 
