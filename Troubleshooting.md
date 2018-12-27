@@ -24,14 +24,15 @@ All errors have the following format:
 
 **Error code**|**Error name**|**Comment**
 ---|---|---
-1|rpc_command_parse_code|cannot parse json rpc command
-2|command_not_implemented_code|command is not implemented
-3|command_depreciated_code|command is depreciates
-4|invalid_arg_exception_code|invalid command arguments
-5|privkey_not_found_code|private key not found by keyname
-6|privkey_invalid_unlock_code|cannot unlock private key, possible wrong password
-7|password_input_error_code|error while getting password
-8|internal_error_code|some unspecified internal error
+1|json_parse_error_code|error in json format of rpc command
+2|rpc_command_parse_code|error while parsing the structure of rpc command (invalid set of fields or invalid value type)|
+3|command_not_implemented_code|command is not implemented
+4|command_depreciated_code|command is depreciates
+5|invalid_arg_exception_code|invalid command arguments: occurs in case a parameter's type or value was passed incorrectly
+6|privkey_not_found_code|private key could not be found by this keyname
+7|privkey_invalid_unlock_code|cannot unlock private key: occurs when the user provided a wrong password from a private key
+8|password_input_error_code|error while getting password: all the other errors that occur while receiving a password from a user
+9|internal_error_code|some unspecified internal error: might occur if there are error in the program. If you get this error, it is advisable to contact support.
 
 ### Internal errors
 
@@ -55,8 +56,8 @@ All errors have the following format:
 
 **Error code**|**Error name**|**Comments**
 ---|---|---
-23|unhandled_exception_code|for unhandled 3rd party exceptions
-24|std_exception_code|for std::exceptions (3rd party)
+23|std_exception_code|for std::exceptions (3rd party): standard exceptions that occurred in the third party components
+24|unhandled_exception_code|for unhandled 3rd party exceptions: all the other exceptions that occurred in the third patry components
 
 
 ## Error example
@@ -98,7 +99,13 @@ For macOS and Linux:
 
 For Windows, log file will be located in the same directory as KeyChain:
 
-```./logs```
+```
+Win10: %USERPROFILE%\AppData\Local\Keychain\Logs //where %USERPROFILE% is a user's folder, e.g. C:\Users\Alice
+```
+
+```
+Win7: %SystemRoot%\Logs\Keychain\Logs //where %SystemRoot% — the folder where the system is installed; usually it is C:\Windows
+```
 
 ## Developer Debug Information
  
