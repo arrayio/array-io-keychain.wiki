@@ -63,6 +63,8 @@ All errors have the following format:
 
 ### Parsing error - the command was incorrect.
 
+Error format
+
 **Field name**|**Type**|**Description**
 ---|---|---
 error|`json object`|error specifics|
