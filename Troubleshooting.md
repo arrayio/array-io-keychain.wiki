@@ -2,7 +2,7 @@ If you receive an error message, then the request could not be successfully proc
 
 ## Error Handling
 
-In case of an error, the resulting answer will carry an error attribute and the code of an error together with other parameters listed below. When you receive an error code, you can look the error up in the [table](#list-of-errors).
+In case of an error, the resulting answer will carry an error attribute and the code of an error together with other parameters listed below. When you receive an error code, you can look the error up in the [table](#exception-codes).
 
 All errors have the following format: 
 
@@ -18,7 +18,7 @@ All errors have the following format:
 {"level":"error","file":..file name.. ,"line": ..line number.. ,"method": ..name of the function from the source code which carries the error.. ,"timestamp": ..exact time of the error.. }]
 }}
 ```
-## List of errors (exception codes)
+## Exception codes
 
 ### KeyChain exceptions
 
@@ -63,13 +63,13 @@ All errors have the following format:
 
 ### Parsing error - the command was incorrect.
 
-**Field name**|**Type**|**Description**|**Value example**
----|---|---|---
-error|`json object`|error specifics|(see below)
-code|`integer`|error code number|9
-name|`string`|error name|parse_error_exception_code
-message|`string`|description of the error starting at the lower level where it occured and showing the higher level|Parse Error: invalid index '123' in enum 'keychain_app::command_te' => cannot parse command
-trace|`list of arrays`|trace of the error, starting from the lower level and moving to the higher levels|[{"level":"error","file":"exception.cpp","line":230,"method":"fc_light::throw_bad_enum_cast","timestamp":"2018-12-25T16:38:41"},{"level":"error","file":"keychain.cpp","line":90,"method":"keychain_app::keychain::operator ()","timestamp":"2018-12-25T16:38:41"}]|
+**Field name**|**Type**|**Description**
+---|---|---
+error|`json object`|error specifics|
+code|`integer`|error code number
+name|`string`|error name
+message|`string`|description of the error starting at the lower level where it occured and showing the higher level
+trace|`list of arrays`|trace of the error, starting from the lower level and moving to the higher levels
 
 JSON example
 
