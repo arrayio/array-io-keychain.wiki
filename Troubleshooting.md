@@ -97,15 +97,19 @@ For macOS and Linux:
 
 ```/var/keychain/logs```
 
-For Windows, log file will be located in the same directory as KeyChain:
+For Windows:
 
 ```
-Win10: %USERPROFILE%\AppData\Local\Keychain\Logs //where %USERPROFILE% is a user's folder, e.g. C:\Users\Alice
+Win10: %USERPROFILE%\AppData\Local\Keychain\Logs 
 ```
 
+//where %USERPROFILE% is a user's folder, e.g. C:\Users\Alice
+
 ```
-Win7: %SystemRoot%\Logs\Keychain\Logs //where %SystemRoot% — the folder where the system is installed; usually it is C:\Windows
+Win7: %SystemRoot%\Logs\Keychain\Logs 
 ```
+
+//where %SystemRoot% — the folder where the system is installed; usually it is C:\Windows
 
 ## Developer Debug Information
  
