@@ -27,12 +27,12 @@ All errors have the following format:
 1|json_parse_error_code|error in json format of rpc command
 2|rpc_command_parse_code|error while parsing the structure of rpc command (invalid set of fields or invalid value type)|
 3|command_not_implemented_code|command is not implemented
-4|command_depreciated_code|command is depreciates
+4|command_depreciated_code|command is depreciated
 5|invalid_arg_exception_code|invalid command arguments: occurs in case a parameter's type or value was passed incorrectly
 6|privkey_not_found_code|private key could not be found by this keyname
 7|privkey_invalid_unlock_code|cannot unlock private key: occurs when the user provided a wrong password from a private key
 8|password_input_error_code|error while getting password: all the other errors that occur while receiving a password from a user
-9|internal_error_code|some unspecified internal error: might occur if there are error in the program. If you get this error, it is advisable to contact support.
+9|internal_error_code|some unspecified internal error: might occur if there are errors in the program. If you get this error, it is advisable to contact support.
 
 ### Internal errors
 
