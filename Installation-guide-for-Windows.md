@@ -1,12 +1,8 @@
-Windows installer will be accessible at v.1.0. 
-
-We are passionate about KeyChain and seek to make it as soon as possible, so that you could enjoy its wonderful features on any operating system you like. 
-
 ## System requirements
 
 - Windows 7 or newer.
 
-## Download Windows installer
+## Download Windows installer [here](https://github.com/arrayio/array-io-keychain/releases/tag/0.13)
 
 Run the installer and follow the steps. 
 
