@@ -2,7 +2,7 @@
 
 - Windows 7 or newer.
 
-## Download Windows installer [here](https://github.com/arrayio/array-io-keychain/releases/tag/0.13)
+## Download Windows installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.13/keychain.msi)
 
 Run the installer and follow the steps. 
 
