@@ -11,7 +11,7 @@ Please remember that you need to **insert your own key name** in the parameters 
   "command": "create",
   "params":
    {
-      "keyname": "my key",
+      "keyname": "my_key",
       "encrypted": true,
       "curve": "secp256k1",
       "cipher": "aes256"
@@ -34,7 +34,7 @@ Possible values for blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
     "blockchain_type": "array",
-    "keyname": "my key@be5f6e75878b84ba"
+    "keyname": "my_key"
   }
 }
 ```
@@ -48,7 +48,7 @@ Possible values for blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`
   {
     "sign_type": "VRS_canonical",//default RSV_noncanonical
     "hash": "fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
-    "keyname": "my key@be5f6e75878b84ba"
+    "keyname": "my_key"
   }
 }
 ```
@@ -77,7 +77,7 @@ Prefix `RSV`/`VRS` means signature struct:
   "command": "public_key",
   "params": 
   {
-    "keyname": "my key@be5f6e75878b84ba"
+    "keyname": "my_key"
   }
 }
 ```
@@ -89,7 +89,7 @@ Prefix `RSV`/`VRS` means signature struct:
   "command": "unlock", 
   "params": 
   { 
-    "keyname": "my key@e08a1dee52cc68ee",
+    "keyname": "my_key",
     "unlock_time": 30
   }
 }
