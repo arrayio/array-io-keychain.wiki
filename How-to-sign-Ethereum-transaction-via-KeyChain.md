@@ -5,7 +5,7 @@ Here you can find an instruction on how to sign an Ethereum transaction with Key
 
 [Here](https://arrayio.github.io/array-io-keychain/eth_signer/) you can try out signing Ethereum transactions with KeyChain.
 
-### 1. Download and install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.11/KeyChain.Installer.v0.11.zip) or [Windows](https://github.com/arrayio/array-io-keychain/releases/download/0.13/keychain.msi)
+### 1. Download and install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.13/KeyChain.Installer.maOS.zip) or [Windows](https://github.com/arrayio/array-io-keychain/releases/download/0.13/keychain.msi)
 
 ### 2. Generate the key 
 
