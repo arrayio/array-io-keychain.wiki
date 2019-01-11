@@ -40,16 +40,14 @@ cipher|```string```|Specifies encryption type (we use ```aes```) and the size of
 
 ###### Response format
 
-When you pass a short key name in the create command, you get an exended name which consists of the prefix and first 8 bytes of the hash. After that, you will need to pass it as a value for the ```keyname``` parameter.
-
 **Field name**|**Type**|**Description**
 ---|---|---
-result|`string`|extended key name.
+result|`string`|key name.
 
 ###### Response example
 
 ```javascript
-{"result":"my key@f9a1554e3f5e30c8"}
+{"result":"my key"}
 ```
 ----
 
@@ -69,7 +67,7 @@ For example, for Ethereum transaction, you do not need to pass `chainid` as a pa
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
     "blockchain_type": "array",
-    "keyname": "my key@f9a1554e3f5e30c8",
+    "keyname": "my key",
     "unlock_time": 45 
   }
 }
@@ -111,7 +109,7 @@ This request is suited best for advanced users who are eager to work on a low le
   {
     "sign_type": "VRS_canonical",
     "hash": "fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
-    "keyname": "my key@f9a1554e3f5e30c8"
+    "keyname": "my key"
   }
 }
 ```
@@ -160,7 +158,7 @@ result|`JSON array of strings`|lists all your key names.
 ###### Response example
 
 ```javascript
-{"result":"my key@47f926e22f376478","my key@e67871253c263de0","my key@e755d5b98b6ed747","my key@f9a1554e3f5e30c8"}
+{"result":"my key","my key1","my key2","my key3"}
 ```
 ------------
 
@@ -174,7 +172,7 @@ result|`JSON array of strings`|lists all your key names.
   "command": "public_key",
   "params": 
   {
-    "keyname": "my key@f9a1554e3f5e30c8"
+    "keyname": "my key"
   }
 }
 ```
@@ -242,7 +240,7 @@ Unlock your key when you are ready to use it.
   "command": "unlock"
   "params":
   {
-    "keyname": "my key@be5f6e75878b84ba",
+    "keyname": "my key",
     "unlock_time": 45
   }
 }
