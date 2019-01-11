@@ -24,11 +24,10 @@ and send the `create` command to generate the key
   }
 }
 ```
-You will get an **extended name** of the key which consists of the name you have given it as a prefix and the first 8 bytes of the hash. Note that from now on you should insert the extended key! 
 
 ### NB: 
 
-**Insert your own extended name of the key!** Do not copy the following code together with the key name that we use because it is specified here only as an example of how your key name might look like. **Use your own key name!**
+**Insert your own key name!** Do not copy the following code together with the key name that we use because it is specified here only as an example of how your key name might look like.
 
 Then request a public key via
 
@@ -37,7 +36,7 @@ Then request a public key via
   "command": "public_key",
   "params": 
   {
-    "keyname": "my key@f9a1554e3f5e30c8"
+    "keyname": "my key"
   }
 }
 ```
