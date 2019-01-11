@@ -7,7 +7,7 @@ Here is the contents of 76de427d42c38be4.json:
 ```json
 {
   "filetype": "TYPE_KEY",
-  "keyname": "test1@76de427d42c38be4",
+  "keyname": "test1",
   "description": "",
   "keychain_version": "0.9",
   "keyinfo": {
