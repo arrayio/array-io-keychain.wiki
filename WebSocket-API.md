@@ -101,12 +101,12 @@ A successful response will take the following format:
 
 **Field name**|**Type**|**Description**|**Value example**
 ---|---|---|---
-result|`JSON array of strings`|list of key names|```"my key@47f926e22f376478","my key@e67871253c263de0","my key@e755d5b98b6ed747","my key@f9a1554e3f5e30c8"```
+result|`JSON array of strings`|list of key names|```"my key","my key1","my key2","my key3"```
 
 ###### Response example
 
 ```javascript
-{"result":"my key@47f926e22f376478","my key@e67871253c263de0","my key@e755d5b98b6ed747","my key@f9a1554e3f5e30c8"}
+{"result":"my key","my key1","my key2","my key3"}
 ```
 
 #### Build a page that connects to WebSocket
