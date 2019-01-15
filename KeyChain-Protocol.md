@@ -158,7 +158,15 @@ result|`JSON array of strings`|lists all your key names.
 ###### Response example
 
 ```javascript
-{"result":"my key","my key1","my key2","my key3"}
+{
+  "id": 0,
+  "result": [
+    "my key",
+    "my key1",
+    "my key2",
+    "my key3"
+  ]
+}
 ```
 ------------
 
