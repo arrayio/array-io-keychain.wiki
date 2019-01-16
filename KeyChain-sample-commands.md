@@ -62,14 +62,6 @@ Prefix `RSV`/`VRS` means signature struct:
 `[R, S, v]` or `[v, R, S]`
 
 
-### `List` command
-
-```json
-{
-  "command": "list"
-}
-```
-
 ### `Public_key` command
 
 ```json
