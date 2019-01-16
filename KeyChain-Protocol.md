@@ -132,42 +132,7 @@ result|`hex string`|65-byte signature in hex format.
 ```javascript
 {"result":"62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01"}
 ```
----------
 
-## List all key names
-
-All full key names of the private keys that are kept on your computer.
-
-###### JSON Request
-```javascript
-{
-  "command": "list"
-}
-```
-###### Command
-list
-###### Query parameters
-No
-
-###### Response format
-
-**Field name**|**Type**|**Description**
----|---|---
-result|`JSON array of strings`|lists all your key names.
-
-###### Response example
-
-```javascript
-{
-  "id": 0,
-  "result": [
-    "my key",
-    "my key1",
-    "my key2",
-    "my key3"
-  ]
-}
-```
 ------------
 
 ## Calculate public key from private key
