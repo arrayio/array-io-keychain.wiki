@@ -13,43 +13,6 @@ You can find error descriptions in the [Troubleshooting](https://github.com/arra
 
 # Protocol
 --------------------------------------------------------------------------------------------------------------------------------
-## Generate a key pair
- 
-###### JSON Request
-```javascript
-{
-  "command": "create",
-  "params":
-   {
-      "keyname": "my key",
-      "encrypted": true,
-      "curve": "secp256k1",
-      "cipher": "aes256"
-  }
-}
-```
-###### Command
-create
-###### Query parameters
-**Parameter**|**Type**|**Description**|
----|---|---
-encrypted|```string```|Requests encryption of the key.
-curve|```string```|Keychain uses elliptic curve algorithm.
-keyname|```string```|Create a name for your key. This will be a mnemonic label of the key - not the actual key.
-cipher|```string```|Specifies encryption type (we use ```aes```) and the size of the key in bits. 
-
-###### Response format
-
-**Field name**|**Type**|**Description**
----|---|---
-result|`string`|key name.
-
-###### Response example
-
-```javascript
-{"result":"my key"}
-```
-----
 
 ## Sign transaction in hex format
 
