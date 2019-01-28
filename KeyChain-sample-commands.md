@@ -3,27 +3,6 @@ This is a shortcut to the commands that help you interact with KeyChain. You can
 ### NB: 
 Please remember that you need to **insert your own key name** in the parameters when copying the requests!
 
-### `Create` command
-
-```json
-
-{
-  "command": "create",
-  "params":
-   {
-      "keyname": "my_key",
-      "encrypted": true,
-      "curve": "secp256k1",
-      "cipher": "aes256"
-  }
-}
-
-```
-
-Parameters `curve` and `cipher` are saved in the key file during creation. Later, when the key file is used, compatibility of `curve` with `kind` is compared during `sign`, `public_key` commands, etc.
-
-Possible values for blockchain_type: `bitshares`, `array`, `ethereum`, `bitcoin`.
-
 
 ### `Sign_hex` command
 ```json
