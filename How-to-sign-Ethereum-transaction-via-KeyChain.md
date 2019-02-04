@@ -10,7 +10,6 @@ Here you can find an instruction on how to sign an Ethereum transaction with Key
 ### 2. Request public key
 
 Start with the command `wscat -c ws://localhost:16384/`
-and send the `create` command to generate the key
 
 Request a public key via
 
