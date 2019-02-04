@@ -98,7 +98,8 @@ result|`string`|current version number which has the form of "[major].[minor].[b
 ###### Response example
 
 ```javascript
-{"result":"0.9.114"}```
+{"result":"0.9.114"}
+```
 
 #### Build a page that connects to WebSocket
 
