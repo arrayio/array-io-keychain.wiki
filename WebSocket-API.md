@@ -25,19 +25,10 @@ Install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releas
 
 Each WebSocket API message is a json serialized object containing a command with the corresponding parameters.
 
-For example, here is a request for generating keys: 
+For example, here is a request for the current version: 
 
 ```javascript
-{
-  "command": "create",
-  "params":
-   {
-      "keyname": "my key",
-      "encrypted": true,
-      "curve": "secp256k1",
-      "cipher": "aes256"
-  }
-}
+{"command":"version"}
 ```
 
 For full comprehensive descriptions of the commands, acceptable parameters and values, go to the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol). 
@@ -56,7 +47,7 @@ A simple call would take the form:
 
 ```
 $ wscat -c ws://127.0.0.1:16384
-> { "command": "list"}
+> { "command": "version"}
 ```
 
 #### Successful Calls
@@ -84,7 +75,7 @@ After installing KeyChain, open the browser and connect to the demo page via htt
 
 When the connection is established, you will see the following KeyChain page. If you click on one of the commands on the left panel, you will see its json request and response in the white boxes below:
 
-![screenshot from 2018-12-10 15-57-27](https://user-images.githubusercontent.com/34011337/49734247-be211a80-fc94-11e8-8d85-c70b738ecae3.png)
+![image_2019-02-01_18-12-11](https://user-images.githubusercontent.com/34011337/52132689-c40df900-2650-11e9-94cf-90b151d0c3e8.png)
 
 #### Test from a terminal application:
 
@@ -93,21 +84,20 @@ You can see if the installation was successful by going to the terminal app, ope
 ```
 c:\Users\User-1>cd "C: Program Files\WsKeychain"
 c:\Program Files\WSKeychain>keychain 
-{"command":"list"}
+{"command":"version"}
 ```
 A successful response will take the following format:
 
 ###### Response format
 
-**Field name**|**Type**|**Description**|**Value example**
----|---|---|---
-result|`JSON array of strings`|list of key names|```"my key","my key1","my key2","my key3"```
+**Field name**|**Type**|**Description**
+---|---|---
+result|`string`|current version number which has the form of "[major].[minor].[build number]".
 
 ###### Response example
 
 ```javascript
-{"result":"my key","my key1","my key2","my key3"}
-```
+{"result":"0.9.114"}```
 
 #### Build a page that connects to WebSocket
 
