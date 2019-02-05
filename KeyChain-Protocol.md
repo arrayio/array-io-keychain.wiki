@@ -98,26 +98,18 @@ result|`hex string`|65-byte signature in hex format.
 
 ------------
 
-## Calculate public key from private key
-
-**NB:** Please remember that you need to **insert your own key name** in the parameters when copying the requests!
+## Select a key
 
 ###### JSON Request
 ```javascript
 { 
-  "command": "public_key",
-  "params": 
-  {
-    "keyname": "my key"
-  }
+  "command": "select_key"
 }
 ```
 ###### Command
-public_key
+select_key
 ###### Query parameters
-**Parameter**|**Type**|**Description**
----|---|---
-keyname|```string```|Inserts the name of the key from which you want to calculate a public key.
+No
 
 ###### Response format
 
