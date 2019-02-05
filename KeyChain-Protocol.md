@@ -19,8 +19,6 @@ You can find error descriptions in the [Troubleshooting](https://github.com/arra
 **NB:** You can sign transactions in hex or hash format. 
 For example, for Ethereum transaction, you do not need to pass `chainid` as a parameter because it is incorporated in the hex. 
 
-**NB:** Please remember that you need to **insert your own key name** in the parameters when copying the requests!
-
 ###### JSON Request
 ```javascript
 {
@@ -30,7 +28,7 @@ For example, for Ethereum transaction, you do not need to pass `chainid` as a pa
     "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
     "blockchain_type": "array",
-    "keyname": "my key",
+    "public_key": "62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01",
     "unlock_time": 45 
   }
 }
@@ -40,10 +38,10 @@ sign_hex
 ###### Query parameters
 **Parameter**|**Type**|**Description**
 ---|---|---
-chainid | ```string```|Optional parameter for Array and Bitshares-like blockchains. Chainid is the hash of a genesis file used to identify the chain.
-transaction | ```string```|Hex representation of the transaction.
-blockchain_type | ```string```|Inserts the name of blockchain you’re using. Possible options: Array, Bitcoin, Ethereum, Bitshares.
-keyname | ```string```|Inserts the mnemonic label of your key.
+chainid | ```hex string```|Optional parameter for Array and Bitshares-like blockchains. Chainid is the hash of a genesis file used to identify the chain.
+transaction | ```hex string```|Hex representation of the transaction.
+blockchain_type | ```enumeration string```|Inserts the name of blockchain you’re using. Possible options: Array, Bitcoin, Ethereum, Bitshares.
+public_key | ```hex string```|64-byte public key in hex format
 unlock_time  | ```integer```|This parameter is experimental and optional! If this parameter is defined and if it is greater than zero, it unlocks the key for a set number of seconds. While the key is unlocked, the transactions will be signed without the user's approval.
 
 ###### Response format
@@ -62,7 +60,6 @@ result|`hex string`|65-byte singature in hex-string format.
 
 This request is suited best for advanced users who are eager to work on a low level. You should have knowledge of how to calculate hash of transaction, given the type of blockchain, and know the type of signature and its packaging.
 
-**NB:** Please remember that you need to **insert your own key name** in the parameters when copying the requests!
 
 ###### JSON Request
 ```javascript
@@ -72,7 +69,7 @@ This request is suited best for advanced users who are eager to work on a low le
   {
     "sign_type": "VRS_canonical",
     "hash": "fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
-    "keyname": "my key"
+    "public_key": "62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01"
   }
 }
 ```
@@ -81,9 +78,9 @@ sign_hash
 ###### Query parameters
 **Parameter**|**Type**|**Description**
 ---|---|---
-sign-type |```string```|Customizes the way secp256 library is used by choosing one of its arguments through sign-type parameter. It has two possible value options: RSV_noncanonical and VRS_canonical. Default value is RSV_noncanonical. Prefix RSV/VRS means signature struct: [R, S, v] or [v, R, S].
-hash |```string```|Hash calculated from the transaction. It can be the result of the first calculation or the second - depending on the type of the blockchain. For example, Bitcoin uses two calculations: to sign a bitcoin transaction you need to transmit the final (second) hash. Ethereum and Array make only one calculation to get the hash.
-keyname|```string```|Inserts the mnemonic label of your key. 
+sign-type |```hex string```|Customizes the way secp256 library is used by choosing one of its arguments through sign-type parameter. It has two possible value options: RSV_noncanonical and VRS_canonical. Default value is RSV_noncanonical. Prefix RSV/VRS means signature struct: [R, S, v] or [v, R, S].
+hash |```hex string```|Hash calculated from the transaction. It can be the result of the first calculation or the second - depending on the type of the blockchain. For example, Bitcoin uses two calculations: to sign a bitcoin transaction you need to transmit the final (second) hash. Ethereum and Array make only one calculation to get the hash.
+public_key|```hex string```|64-byte public key in hex format
 
 ###### Response format
 **Field name**|**Type**|**Description** 
@@ -160,7 +157,6 @@ Unlock your key when you are ready to use it.
 
 **NB:** `Sign_hex` and `sign_hash` commands assume implicit unlocking of your keys. 
 
-**NB:** Please remember that you need to **insert your own key name** in the parameters when copying the requests!
 
 ###### JSON Request
 ```javascript
@@ -168,7 +164,7 @@ Unlock your key when you are ready to use it.
   "command": "unlock"
   "params":
   {
-    "keyname": "my key",
+    "public_key": "62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01",
     "unlock_time": 45
   }
 }
@@ -181,7 +177,7 @@ unlock
 
 **Parameter**|**Type**|**Description**
 ---|---|---
-keyname|```string```|Inserts the name of the key you want to unlock.
+public_key|```hex string```|64-byte public key in hex format
 unlock_time|```integer```|When this parameter is specified, it unlocks the key for a set number of seconds. While the key is unlocked, the pass entry window will not appear and the transactions will be signed without the user's approval.
 
 ###### Response format
