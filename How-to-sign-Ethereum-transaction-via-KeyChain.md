@@ -7,19 +7,13 @@ Here you can find an instruction on how to sign an Ethereum transaction with Key
 
 ### 1. Download and install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.14/KeyChain.Installer.macOS.zip) or [Windows](https://github.com/arrayio/array-io-keychain/releases/download/0.13/keychain.msi)
 
-### 2. Request public key
+### 2. Select a key
 
-Start with the command `wscat -c ws://localhost:16384/`
-
-Request a public key via
+Start with the command `wscat -c ws://localhost:16384/, then select a key.
 
 ```javascript
 { 
-  "command": "public_key",
-  "params": 
-  {
-    "keyname": "my key"
-  }
+  "command": "select_key"
 }
 ```
 
