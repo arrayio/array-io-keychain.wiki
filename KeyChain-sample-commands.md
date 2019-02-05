@@ -45,7 +45,7 @@ Prefix `RSV`/`VRS` means signature struct:
 
 ```json
 { 
-  "command": "select_key",
+  "command": "select_key"
 }
 ```
 
