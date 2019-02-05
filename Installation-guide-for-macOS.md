@@ -3,7 +3,7 @@
 
 - macOS 10.12 or newer.
 
-## Download macOS installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.14/KeyChain.Installer.macOS.zip).
+## Download macOS installer [here](https://github.com/arrayio/array-io-keychain/wiki/How-to-sign-Ethereum-transaction-via-KeyChain).
 
 Follow the steps of the graphic installer. 
 
