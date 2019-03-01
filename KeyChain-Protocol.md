@@ -22,10 +22,9 @@ For example, for Ethereum transaction, you do not need to pass `chainid` as a pa
 ###### JSON Request
 ```javascript
 {
-  "command": "sign_hex",
+  "command": "sign_trx",
   "params":
   {
-    "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
     "blockchain_type": "array",
     "public_key": "62826b9c7b6bbfcd89456c1e8068e141d6a46b2c1c0166ed25ba8ad6ede320f4454ff116d13f4e679e8224fcca49f49d50c279ed88513a1db7185946e26811ab01",
@@ -34,11 +33,10 @@ For example, for Ethereum transaction, you do not need to pass `chainid` as a pa
 }
 ```
 ###### Command
-sign_hex
+sign_trx
 ###### Query parameters
 **Parameter**|**Type**|**Description**
 ---|---|---
-chainid | ```hex string```|Optional parameter for Array and Bitshares-like blockchains. Chainid is the hash of a genesis file used to identify the chain.
 transaction | ```hex string```|Hex representation of the transaction.
 blockchain_type | ```enumeration string```|Inserts the name of blockchain you’re using. Possible options: Array, Bitcoin, Ethereum, Bitshares.
 public_key | ```hex string```|64-byte public key in hex format
