@@ -17,7 +17,6 @@ You can find error descriptions in the [Troubleshooting](https://github.com/arra
 ## Sign transaction 
 
 **NB:** You can sign transactions in hex or hash format. 
-For example, for Ethereum transaction, you do not need to pass `chainid` as a parameter because it is incorporated in the hex. 
 
 ###### JSON Request
 ```javascript
