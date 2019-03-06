@@ -37,7 +37,7 @@ sign_trx
 **Parameter**|**Type**|**Description**
 ---|---|---
 transaction | ```hex string```|Hex representation of the transaction.
-blockchain_type | ```enumeration string```|Inserts the name of blockchain you’re using. Possible options: Array, Bitcoin, Ethereum, Bitshares.
+blockchain_type | ```enumeration string```|Inserts the name of blockchain you’re using. Possible options: array, bitcoin, ethereum, bitshares.
 public_key | ```hex string```|64-byte public key in hex format
 unlock_time  | ```integer```|This parameter is experimental and optional! If this parameter is defined and if it is greater than zero, it unlocks the key for a set number of seconds. While the key is unlocked, the transactions will be signed without the user's approval.
 
