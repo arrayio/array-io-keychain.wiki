@@ -12,7 +12,8 @@ Please remember that you need to **insert your own key name** in the parameters 
   {
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
     "blockchain_type": "array",
-    "keyname": "my_key"
+    "public_key": "512B996635F56C82B9D0387A5CFDDD69B7CDB18868828BA8FF4E2780E521879C117C83098CEF0461077140D84D570F99F3E717299F2BA504562D5B4BE5CDD708",
+    "unlock_time": 30
   }
 }
 ```
@@ -24,9 +25,9 @@ Please remember that you need to **insert your own key name** in the parameters 
   "command": "sign_hash",
   "params":
   {
-    "sign_type": "VRS_canonical",//default RSV_noncanonical
     "hash": "fe5e4a8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
-    "keyname": "my_key"
+    "sign_type": "VRS_canonical", //default RSV_noncanonical
+    "public_key": "512B996635F56C82B9D0387A5CFDDD69B7CDB18868828BA8FF4E2780E521879C117C83098CEF0461077140D84D570F99F3E717299F2BA504562D5B4BE5CDD708"
   }
 }
 ```
@@ -55,7 +56,7 @@ Prefix `RSV`/`VRS` means signature struct:
   "command": "unlock", 
   "params": 
   { 
-    "keyname": "my_key",
+    "public_key": "512B996635F56C82B9D0387A5CFDDD69B7CDB18868828BA8FF4E2780E521879C117C83098CEF0461077140D84D570F99F3E717299F2BA504562D5B4BE5CDD708",
     "unlock_time": 30
   }
 }
