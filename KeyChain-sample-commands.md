@@ -1,8 +1,5 @@
 This is a shortcut to the commands that help you interact with KeyChain. You can find full comprehensive descriptions of all the commands in the [Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol).
 
-### NB: 
-Please remember that you need to **insert your own key name** in the parameters when copying the requests!
-
 
 ### `Sign_trx` command
 ```json
