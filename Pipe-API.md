@@ -60,19 +60,20 @@ const unlockCommand = {
   "command": "unlock", 
   "params": 
   { 
-    "keyname": "test1"
+    "public_key": "512B996635F56C82B9D0387A5CFDDD69B7CDB18868828BA8FF4E2780E521879C117C83098CEF0461077140D84D570F99F3E717299F2BA504562D5B4BE5CDD708",
+    "unlock_time": 30
   }
 };
 keychain.stdin.write(JSON.stringify(unlockCommand));
 
 const signCommand = {
-  "command": "sign_hex",
+  "command": "sign_trx",
   "params":
   {
-    "chainid": "de5f4d8974715e20f47c8bb609547c9e66b0b9e31d521199b3d8d6af6da74cb1",
     "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
     "blockchain_type": "array",
-    "keyname": "test1"
+    "public_key": "512B996635F56C82B9D0387A5CFDDD69B7CDB18868828BA8FF4E2780E521879C117C83098CEF0461077140D84D570F99F3E717299F2BA504562D5B4BE5CDD708",
+    "unlock_time": 30
   }
 };
 
