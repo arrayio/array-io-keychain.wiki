@@ -152,7 +152,7 @@ Unlock your key when you are ready to use it.
 
 **NB:** This parameter is experimental! Allowing the user to sign transactions without extra authorization is not secure and can be harmful. If `unlock_time` is greater than zero, you will see an insecure action warning. We do not recommend to use it. Although it might be needed if you want to speed up signing transactions.
 
-**NB:** `Sign_hex` and `sign_hash` commands assume implicit unlocking of your keys. 
+**NB:** `Sign_trx` and `sign_hash` commands assume implicit unlocking of your keys. 
 
 
 ###### JSON Request
