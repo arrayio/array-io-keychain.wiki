@@ -13,77 +13,37 @@ For full comprehensive descriptions of the commands, acceptable parameters and v
 Before you proceed with the integration, you need to install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.20/KeyChain.Installer.zip).
 
 When the installation is complete, you can open stream input to start sending json requests through STDIN - STDOUT pipes.
- 
-Here you will find an example of KeyChain integration using Node.js
 
-```javascript
+###### Sign transaction
+
+```javascript 
 const { spawn } = require('child_process');
 const path = require('path');
 const keychain = spawn(path.join(__dirname, 'keychain'));
+const queue = [];
 
-keychain.stdout.on('data', (data) => {
-  console.log(`keychain data: ${data.toString()}`);
-});
-
-keychain.stderr.on('data', (data) => {
-  console.log(`keychain stderr: ${data}`);
-});
-
-keychain.on('close', (code) => {
-  if (code !== 0) {
-    console.log(`keychain process exited with code ${code}`);
-  }
-});
-```
-###### Select key
-
-```javascript
-{ 
-  "command": "select_key"
-}
-```
-
-###### Sign transaction
-To sign a transaction, first you need to set the timeout value for your key. While it is unlocked, you can sign the transaction without entering a passphrase during this visit. Upon finishing the transaction, lock your keys.
-
-```javascript 
-const unlockCommandTime = {
-  "command": "set_unlock_time", 
-  "params": 
-  {
-    "seconds": 10000
-  }
-}; 
-keychain.stdin.write(JSON.stringify(unlockCommandTime));
-
-const unlockCommand = {  
-  "command": "unlock", 
-  "params": 
-  { 
-    "public_key": "512B996635F56C82B9D0387A5CFDDD69B7CDB18868828BA8FF4E2780E521879C117C83098CEF0461077140D84D570F99F3E717299F2BA504562D5B4BE5CDD708",
-    "unlock_time": 30
-  }
-};
-keychain.stdin.write(JSON.stringify(unlockCommand));
-
-const signCommand = {
-  "command": "sign_trx",
-  "params":
-  {
-    "transaction": "871689d060721b5cec5a010080841e00000000000011130065cd1d0000000000000000",
-    "blockchain_type": "array",
-    "public_key": "512B996635F56C82B9D0387A5CFDDD69B7CDB18868828BA8FF4E2780E521879C117C83098CEF0461077140D84D570F99F3E717299F2BA504562D5B4BE5CDD708",
-    "unlock_time": 30
-  }
+const sendCommand = (command, callback) => {
+  keychain.stdin.write(JSON.stringify(command));
+  queue.push(callback)
 };
 
-keychain.stdin.write(JSON.stringify(signCommand));
+keychain.stdout.on('data', data => {
+  queue.shift()(JSON.parse(data))
+});
 
-const lockCommand = {  
-  "command": "lock"
-};
-keychain.stdin.write(JSON.stringify(lockCommand));
+sendCommand({command: 'select_key'}, response => {
+  const selectedKey = response.result;
+  console.log('Selected key: ', selectedKey);
+  const signCommand = {
+    command: 'sign_trx',
+    params: {
+      transaction: 'eb0885098bca5a00825208948ec6977b1255854169e5f9f8f163f371bcf1ffd287038d7ea4c6800080038080',
+      blockchain_type: 'ethereum',
+      public_key: selectedKey,
+    }
+  };
 
-keychain.stdin.write(JSON.stringify(signCommand));
+  sendCommand(signCommand, response => console.log('Sign result: ', response));
+});
 ``` 
 For descriptions of all the commands and parameters, see [KeyChain Protocol](https://github.com/arrayio/array-io-keychain/wiki/KeyChain-Protocol).
