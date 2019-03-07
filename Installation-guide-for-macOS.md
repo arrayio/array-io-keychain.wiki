@@ -3,7 +3,7 @@
 
 - macOS 10.12 or newer.
 
-## Download macOS installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.18/KeyChain.Installer.v18.zip).
+## Download macOS installer [here](https://github.com/arrayio/array-io-keychain/releases/download/0.20/KeyChain.Installer.zip).
 
 Follow the steps of the graphic installer. 
 
@@ -39,4 +39,4 @@ Follow the steps of the graphic installer.
 
 After installation, connect to the demo-page: http://localhost:16384/ to check if the installation was successful and to test the KeyChain commands. In case everything went well, you will see the following page and you will be able to see responses to the commands in the "Response" box when you click on them.
 
-![screenshot from 2018-12-10 15-57-27](https://user-images.githubusercontent.com/34011337/49734247-be211a80-fc94-11e8-8d85-c70b738ecae3.png)
+![screenshot from 2018-12-10 15-57-27](https://user-images.githubusercontent.com/34011337/49649380-0e507080-fa3a-11e8-8645-b86dbd139dbc.png)
