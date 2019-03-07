@@ -10,7 +10,7 @@ For full comprehensive descriptions of the commands, acceptable parameters and v
 
 ## Pipe integration guide
 
-Before you proceed with the integration, you need to install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.18/KeyChain.Installer.v18.zip), [Windows](https://github.com/arrayio/array-io-keychain/releases/download/0.13/keychain.msi), [Linux](https://github.com/arrayio/array-io-keychain/wiki/Installation-guide-for-Linux).
+Before you proceed with the integration, you need to install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.20/KeyChain.Installer.zip).
 
 When the installation is complete, you can open stream input to start sending json requests through STDIN - STDOUT pipes.
  
@@ -35,12 +35,14 @@ keychain.on('close', (code) => {
   }
 });
 ```
-###### See all your keys
+###### Select key
 
-```javascript 
-const listCommand = { command: "list" };
-keychain.stdin.write(JSON.stringify(listCommand));
+```javascript
+{ 
+  "command": "select_key"
+}
 ```
+
 ###### Sign transaction
 To sign a transaction, first you need to set the timeout value for your key. While it is unlocked, you can sign the transaction without entering a passphrase during this visit. Upon finishing the transaction, lock your keys.
 
