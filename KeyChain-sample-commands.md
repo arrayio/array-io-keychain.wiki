@@ -60,7 +60,7 @@ Prefix `RSV`/`VRS` means signature struct:
 ```
 
 Unlock private key. This allows to sign a transaction without passphrase entry. 
-Note that implicit unlocking will be performed after the commands `sign_hex` and `sign_hash`.
+Note that implicit unlocking will be performed after the commands `sign_trx` and `sign_hash`.
 
 ### `Lock` command
 
