@@ -20,7 +20,7 @@ Start with the command `wscat -c ws://localhost:16384/, then select a key.
 In case you work with ropsten - 
 https://faucet.ropsten.be/
 
-### 5. Check the balance on the address - it should have enough ether for a successful transfer.
+### 5. Check the balance on the address - it should have enough BTC for a successful transfer.
 
 
 
