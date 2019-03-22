@@ -17,16 +17,17 @@ Start with the command `wscat -c ws://localhost:16384/, then select a key.
 
 ### 4. Transfer money to the address corresponding to the public key
 
-In case you work with ropsten - 
-https://faucet.ropsten.be/
+In case you work with testnet - 
+https://coinfaucet.eu/en/btc-testnet/
 
 ### 5. Check the balance on the address - it should have enough BTC for a successful transfer.
 
 
 
-### 6. Sign transaction 
+### 6. Sign transaction with the key that you have generated
+
+You can find an example of the code [here](https://gist.github.com/dtaipov/819befc211f12c572783fbfeb2911768)
 
 
-
-### 7. Check Etherscan
+### 7. Check Insight
 
