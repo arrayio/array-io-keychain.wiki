@@ -5,7 +5,7 @@ Here you can find an instruction on how to sign an Ethereum transaction with Key
 
 [Here](https://arrayio.github.io/array-io-keychain/eth_signer/) you can try out signing Ethereum transactions with KeyChain.
 
-### 1. Download and install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.24/KeyChain.Installer.zip) 
+### 1. Download and install KeyChain for [macOS](https://github.com/arrayio/array-io-keychain/releases/download/0.26/KeyChain.Installer.0.26.zip) 
 
 ### 2. Select a key
 
@@ -22,7 +22,7 @@ Start with the command `wscat -c ws://localhost:16384/, then select a key.
 ```javascript
 const ethUtil = require('ethereumjs-util');
 const publicKey = 'YOUR_PUBLIC_KEY';
-const fromAdd = ethUtil.publicToAddress(publicKey).toString('hex');
+const address = ethUtil.publicToAddress(publicKey).toString('hex');
 ```
 
 ### 4. Transfer money to the address corresponding to the public key
@@ -33,14 +33,14 @@ https://faucet.ropsten.be/
 ### 5. Check the balance on the address - it should have enough ether for a successful transfer.
 
 ```javascript
-web3.eth.getBalance(fromAdd) 
+web3.eth.getBalance(address) 
 .then(console.log);
 
 ```
 
 ### 6. Sign transaction with the key that you have generated
 
-You can find an example of the code [here](https://gist.github.com/dtaipov/51e3091de4d1a4632f814bb4201e9a10)
+You can find an example of the code [here](https://github.com/arrayio/keychain.js/blob/master/example/signETH.js)
 
 ### 7. [Check Etherscan](https://ropsten.etherscan.io/address/0x1ba05dad1abe91fdea3afffe9676b59076ce0ece)
 
